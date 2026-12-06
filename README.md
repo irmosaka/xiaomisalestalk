@@ -14,6 +14,8 @@ https://irmosaka.github.io/xiaomisalestalk/
 - `sources.md`: فهرست منابع و یادداشت‌های راستی‌آزمایی
 
 ## انتشار خودکار با GitHub Pages
+
+وضعیت فعلی انتشار از شاخه `main` تنظیم شده است؛ برای مشاهده وضعیت آخرین Build به تب Actions مخزن مراجعه کنید.
 این مخزن از روش ساده **Deploy from a branch** استفاده می‌کند؛ نیازی به Workflow اختصاصی Actions نیست.
 
 در مخزن GitHub به مسیر **Settings → Pages** بروید و در بخش **Build and deployment** این موارد را انتخاب کنید:
