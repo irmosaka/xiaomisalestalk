@@ -136,7 +136,7 @@
     "group": "ابزار و لوازم جانبی",
     "category": "شارژر و برق‌رسانی",
     "skuCount": 1,
-    "imageUrl": null,
+    "imageUrl": "https://imgaz.staticbg.com/thumb/large/oaupload/banggood/images/05/92/ea76661c-6149-4144-8c15-5aa24df9fafc.jpg",
     "contentLevel": "starter"
   },
   {
@@ -386,7 +386,7 @@
     "group": "لوازم خانه",
     "category": "بهداشت و نظافت خانگی",
     "skuCount": 2,
-    "imageUrl": null,
+    "imageUrl": "https://simlimsquare.com.sg/image/images/img_68d156b4742b5.jpg",
     "contentLevel": "starter"
   },
   {
@@ -456,7 +456,7 @@
     "group": "دیجیتال و سرگرمی",
     "category": "عکاسی و تولید محتوا",
     "skuCount": 1,
-    "imageUrl": null,
+    "imageUrl": "https://down-th.img.susercontent.com/file/th-11134207-81ztc-mhzyupu83rwg06",
     "contentLevel": "starter"
   },
   {
@@ -636,7 +636,7 @@
     "group": "سفر، حرکت و فضای باز",
     "category": "چمدان و سفر",
     "skuCount": 2,
-    "imageUrl": null,
+    "imageUrl": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/6941812785904_1.jpg",
     "contentLevel": "starter"
   },
   {
@@ -1181,7 +1181,7 @@
   },
   {
     "id": "yeelight-yeelight-yeetag-ylyai",
-    "name": "Yeelight Yeetag YLYAI",
+    "name": "Yeelight Yeetag",
     "brand": "Yeelight",
     "group": "خانه هوشمند و روشنایی",
     "category": "روشنایی و خانه هوشمند",
