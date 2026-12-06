@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101d35"><meta name="description" content="راهنمای دانش محصول، مقایسه خانواده‌ها و مکالمه فروش">
+<meta name="theme-color" content="#101d35"><meta name="description" content="راهنمای محصول و Sales Talk برای خانواده‌های Xiaomi و Yeelight">
 <title>Xiaomi Sales Talk | Product Knowledge</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -12,15 +12,15 @@
 <header class="topbar"><div class="brandmark">X</div><div class="brand-copy"><strong>XIAOMI SALES TALK</strong><small>PRODUCT KNOWLEDGE · RETAIL ENABLEMENT</small></div><div class="internal-pill">نسخه عمومی · بدون داده مالی</div></header>
 <main class="shell">
   <section class="hero">
-    <div class="hero-copy"><span class="eyebrow">PRODUCT PLAYBOOK</span><h1>محصول را بشناس؛<br>درست پیشنهاد بده.</h1><p>راهنمای مکالمه فروش، دمو، پاسخ به اعتراض و تفاوت مدل‌ها؛ با تفکیک اطلاعات مستند از موارد در حال بررسی.</p></div>
-    <div class="hero-kpis"><div><strong id="skuCount">—</strong><span>SKU در منبع</span></div><div><strong id="familyCount">—</strong><span>خانواده محصول</span></div><div><strong id="readyCount">—</strong><span>راهنمای مستند</span></div></div>
+    <div class="hero-copy"><span class="eyebrow">PRODUCT PLAYBOOK</span><h1>محصول را بشناس؛<br>درست پیشنهاد بده.</h1><p>راهنمای کاربردی فروش، دمو، پاسخ به اعتراض و فروش مکمل برای محصولات منتخب.</p></div>
+    <div class="hero-kpis"><div><strong id="skuCount">—</strong><span>ردیف‌های کالا</span></div><div><strong id="familyCount">—</strong><span>خانواده محصول</span></div><div><strong id="readyCount">—</strong><span>Sales Talk</span></div></div>
   </section>
-  <section class="security-note"><span class="security-dot"></span><div><strong>راهنمای عمومی محصول و فروش</strong><p>این وب‌سایت عمومی است و برای مشاهده به ورود نیاز ندارد. اطلاعات قیمت خرید، قیمت بازار و موجودی در کاتالوگ منتشر نشده‌اند؛ مشخصات و راهنماها باید بر اساس منابع رسمی همان مدل بررسی شوند.</p></div></section>
-  <section class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="جست‌وجوی نام محصول، مدل یا EAN…"></label><button id="clearFilters" class="clear">پاک‌کردن فیلترها</button></section>
-  <section class="filters"><div class="filter-group"><span>برند</span><div id="brandFilters" class="chips"></div></div><div class="filter-group"><span>حوزه اصلی</span><div id="groupFilters" class="chips"></div></div><div class="filter-group"><span>دسته‌بندی دقیق</span><select id="categoryFilter" class="filter-select"></select></div><div class="filter-group"><span>وضعیت محتوا</span><div id="statusFilters" class="chips"></div></div></section>
+  <section class="security-note"><span class="security-dot"></span><div><strong>محدوده فعلی: ردیف‌های ۱ تا ۱۵۰ فایل کالا</strong><p>۱۲۰ خانواده محصول در این نسخه پوشش داده شده‌اند. ۱۱ راهنمای مستند و بقیه راهنماهای فروش اولیه‌اند که ادعاهای فنی تأییدنشده در آن‌ها درج نشده است.</p></div></section>
+  <section class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="جست‌وجوی نام محصول یا خانواده…"></label><button id="clearFilters" class="clear">پاک‌کردن فیلترها</button></section>
+  <section class="filters"><div class="filter-group"><span>برند</span><div id="brandFilters" class="chips"></div></div><div class="filter-group"><span>حوزه اصلی</span><div id="groupFilters" class="chips"></div></div><div class="filter-group"><span>دسته‌بندی دقیق</span><select id="categoryFilter" class="filter-select"></select></div><div class="filter-group"><span>سطح راهنما</span><div id="statusFilters" class="chips"></div></div></section>
   <section class="results-head"><div><h2 id="sectionTitle">خانواده‌های Xiaomi</h2><p id="resultCount">در حال بارگذاری…</p></div><select id="sort"><option value="ready">ابتدا راهنماهای مستند</option><option value="count">بیشترین تنوع SKU</option><option value="name">نام خانواده</option></select></section>
   <section id="familyGrid" class="family-grid"></section>
-  <footer class="footer"><span>نسخه توسعه‌ای 0.2</span><span>مبنای کاتالوگ: Trading List · بدون قیمت و موجودی</span></footer>
+  <footer class="footer"><span>نسخه توسعه‌ای 0.2</span><span>دامنه فعلی: ردیف‌های ۱ تا ۱۵۰ · بدون قیمت و موجودی</span></footer>
 </main>
 <div id="modal" class="modal hidden" aria-hidden="true"><div class="modal-backdrop" data-close></div><article class="modal-card" role="dialog" aria-modal="true"><button class="modal-close" data-close aria-label="بستن">×</button><div id="modalContent"></div></article></div>
 <script src="app.js"></script>
