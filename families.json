@@ -5,13 +5,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
-    "playbookStatus": "verified",
     "skuCount": 3,
-    "productNames": [
-      "Redmi Watch 6 Active Matte Silver 78277",
-      "Redmi Watch 6 Active Sunset Orange 78278",
-      "Redmi Watch 6 Active Midnight Black 78279"
-    ]
+    "imageUrl": "https://technave.com/data/files/article/202608211033054488.jpg",
+    "contentLevel": "verified"
   },
   {
     "id": "xiaomi-redmi-watch-6-lite-steel",
@@ -19,11 +15,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Redmi Watch 6 Lite Steel Gray 78275"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-redmi-watch-5-lite",
@@ -31,11 +25,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Redmi Watch 5 Lite Light Gold 57767"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-redmi-watch-6",
@@ -43,11 +35,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "REDMI Watch 6 Glacier Blue 68713"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-watch-s5-46",
@@ -55,13 +45,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
-    "playbookStatus": "verified",
     "skuCount": 3,
-    "productNames": [
-      "Xiaomi Watch S5 46mm Silver 70273",
-      "Xiaomi Watch S5 46mm Ceramic Blue 70274",
-      "Xiaomi Watch S5 46mm Jungle Green 70278"
-    ]
+    "imageUrl": "https://image.rakuten.co.jp/xiaomiofficial/cabinet/13183530/13261742/main.jpg",
+    "contentLevel": "verified"
   },
   {
     "id": "xiaomi-redmi-watch-6-lite",
@@ -69,11 +55,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Redmi Watch 6 Lite Black 78276"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-truclean-w30-pro-wet-dry-vacuum-brush",
@@ -81,11 +65,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "جارو و زمین‌شوی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Truclean W30 Pro Wet Dry Vacuum Brush 69573"
-    ]
+    "imageUrl": "https://mi-store.ch/media/e0/4d/c6/1770042548/pn104927-xiaomi-truclean-w30-pro-15.webp",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-dust-mite-vacuum-cleaner",
@@ -93,11 +75,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Dust Mite Vacuum Cleaner UK"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mijia-vacuum-cleaner-4-pro",
@@ -105,11 +85,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mijia Vacuum Cleaner 4 Pro EU 78155"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-dust-mite-vacuum-cleaner-pro",
@@ -117,11 +95,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Dust Mite Vacuum Cleaner Pro GB 58204"
-    ]
+    "imageUrl": "https://cdn1.sgliteasset.com/imt/images/product/product-6129669/PDhWz7L367b59a83ac358_1739954819.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-dust-mite-vacuum-cleaner-2-pro",
@@ -129,11 +105,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Dust Mite Vacuum Cleaner 2 Pro GB 71136"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-truclean-w20-wet-dry-vacuum",
@@ -141,11 +115,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Truclean W20 Wet Dry Vacuum UK 57785"
-    ]
+    "imageUrl": "https://i5.walmartimages.com/asr/ac94552f-ff28-4dd5-8380-b0da1118ff51.66d4180323143b7fd367efe4101a78ac.jpeg?odnBg=FFFFFF&odnHeight=612&odnWidth=612",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mijia-vacuum-cleaner-4-c",
@@ -153,11 +125,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mijia Vacuum Cleaner 4 C UK - 78150"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-65w-gan-charger",
@@ -165,11 +135,9 @@
     "brand": "Xiaomi",
     "group": "ابزار و لوازم جانبی",
     "category": "شارژر و برق‌رسانی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi 65W GaN Charger (Type-A + Type-C) UK 40095"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-4k-tv-stick-ob6",
@@ -177,12 +145,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "استریمینگ و TV Stick",
-    "playbookStatus": "pending",
     "skuCount": 2,
-    "productNames": [
-      "XIAOMI 4K TV STICK OB6-UK",
-      "Xiaomi 4K TV STICK OB6-EU"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-tv-stick-2k",
@@ -190,11 +155,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "استریمینگ و TV Stick",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi TV Stick 2K"
-    ]
+    "imageUrl": "https://cimg.cowave.kr/image/vendor_inventory/fca8/c1002a19ded6cff0b07d613cf5c34696ebd4bafa08c750698ebafa94b4fe.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-tv-box-s-3rd-gen",
@@ -202,12 +165,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "TV Box و پخش‌کننده",
-    "playbookStatus": "verified",
     "skuCount": 2,
-    "productNames": [
-      "Xiaomi TV Box S (3rd Gen) UK",
-      "Xiaomi TV Box S (3rd Gen)  EU"
-    ]
+    "imageUrl": "https://ae01.alicdn.com/kf/Sf9bb4f9237414b1392843bdae98387beY.jpg",
+    "contentLevel": "verified"
   },
   {
     "id": "xiaomi-tv-a-pro-32-2026",
@@ -215,11 +175,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
-    "playbookStatus": "verified",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi TV A Pro 32\" 2026 63963"
-    ]
+    "imageUrl": "https://i05.appmifile.com/198_item_hu/04/11/2025/b9c70a60718915731b2beb7725601486.png?q=85&thumb=1",
+    "contentLevel": "verified"
   },
   {
     "id": "xiaomi-xiaomi-tv-a-pro-75-2026",
@@ -227,11 +185,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi TV A Pro 75 2026 63729"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-tv-max-100-2025",
@@ -239,11 +195,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
-    "playbookStatus": "verified",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi TV Max 100 2025"
-    ]
+    "imageUrl": "https://www.andreashop.sk/files/Xiaomi%20TV%20Max%20100%202025%201.png",
+    "contentLevel": "verified"
   },
   {
     "id": "xiaomi-tv-s-mini-led-2026",
@@ -251,14 +205,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
-    "playbookStatus": "verified",
     "skuCount": 4,
-    "productNames": [
-      "Xiaomi TV S Mini LED 55 2026 70448",
-      "Xiaomi TV S Mini LED 65 2026 70472",
-      "Xiaomi TV S Mini LED 75 2026 70490",
-      "Xiaomi TV S Mini LED 85 2026 70508"
-    ]
+    "imageUrl": "https://media.nedigital.sg/fairprice/90251067_XL1_20260611123849_118c5314003932966a4d5b654e76867c.jpg",
+    "contentLevel": "verified"
   },
   {
     "id": "xiaomi-tv-a-43-2026",
@@ -266,11 +215,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
-    "playbookStatus": "verified",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi TV A 43U 2026"
-    ]
+    "imageUrl": null,
+    "contentLevel": "verified"
   },
   {
     "id": "xiaomi-xiaomi-smart-electric-toothbrush-t501-replacemen",
@@ -278,11 +225,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "بهداشت دهان و دندان",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Electric Toothbrush T501 Replacement Heads(White Pro) (Dark Gray)-50963"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-oscillation-electric-toothbrush-pro",
@@ -290,11 +235,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "بهداشت دهان و دندان",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Oscillation Electric Toothbrush Pro GL (purple) 66113"
-    ]
+    "imageUrl": "https://enation.com.my/images/com_hikashop/upload/12_1194246539.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-electric-toothbrush-t302",
@@ -302,11 +245,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "بهداشت دهان و دندان",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Electric Toothbrush T302 (Dark Blue)-50058"
-    ]
+    "imageUrl": "https://cdn.webshopapp.com/shops/285679/files/451204681/xiaomi-electric-toothbrush-t302-blue.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mijia-smart-servo-oscillation-electric-toothbrus",
@@ -314,12 +255,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "بهداشت دهان و دندان",
-    "playbookStatus": "pending",
     "skuCount": 2,
-    "productNames": [
-      "Mijia Smart Servo-oscillation Electric Toothbrush Pro GL White",
-      "Mijia Smart Servo-oscillation Electric Toothbrush Pro GL Blue"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mi-cordless-screwdriver",
@@ -327,11 +265,9 @@
     "brand": "Xiaomi",
     "group": "ابزار و لوازم جانبی",
     "category": "ابزار و تعمیرات",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mi Cordless Screwdriver"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mi-16-in-1-ratchet-screwdriver",
@@ -339,11 +275,9 @@
     "brand": "Xiaomi",
     "group": "ابزار و لوازم جانبی",
     "category": "ابزار و تعمیرات",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mi 16-in-1 Ratchet Screwdriver 30436"
-    ]
+    "imageUrl": "https://a.allegroimg.com/original/118d7c/0af6877147f0a247bded6154f5c9/WKRETAK-PRECYZYJNY-Xiaomi-Mi-16-in-1-Ratchet-Screwdriver-GRZECHOTKA-BITY",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-electric-precision-screwdriver",
@@ -351,11 +285,9 @@
     "brand": "Xiaomi",
     "group": "ابزار و لوازم جانبی",
     "category": "ابزار و تعمیرات",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Electric Precision Screwdriver -Grey- 36013"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mi-lcd-writing-tablet-13-5",
@@ -363,11 +295,9 @@
     "brand": "Xiaomi",
     "group": "ابزار و لوازم جانبی",
     "category": "لوازم نوشتاری و دیجیتال",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mi LCD Writing Tablet 13.5\" (Color Edition)-47303"
-    ]
+    "imageUrl": "https://salt.tikicdn.com/ts/product/5d/9d/8d/fdfef444956b117871d95544475446bd.png",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mi-wireless-switch",
@@ -375,11 +305,9 @@
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "کنترل خانه هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mi Wireless Switch -23952"
-    ]
+    "imageUrl": "https://xiaomistoreph.com/cdn/shop/products/MiWebsite-MiWirelessSwitch_2400x2400.png?v=1598249523",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-handheld-steam-iron-ek",
@@ -387,11 +315,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Handheld Steam Iron EK 58380"
-    ]
+    "imageUrl": "https://i03.appmifile.com/338_item_in/23/04/2024/9fc06e1625dc7d2f5d50460dc9857d9b.png?q=85&thumb=1&w=400",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-sport-water-bottle",
@@ -399,11 +325,9 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "ورزش و نوشیدنی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Sport Water Bottle-61337"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-jump-rope",
@@ -411,11 +335,9 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "ورزش و نوشیدنی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Jump Rope-44578"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-straw-mug",
@@ -423,11 +345,9 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "ورزش و نوشیدنی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Straw Mug 60321"
-    ]
+    "imageUrl": "https://cdn.atacadoconnect.com/produtos/1197082/copo-xiaomi-straw-mug-bhr9540gl-1l-branco-1197082-79982.webp",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-sound-outdoor",
@@ -435,12 +355,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "اسپیکر",
-    "playbookStatus": "verified",
     "skuCount": 2,
-    "productNames": [
-      "Xiaomi Sound Outdoor S29H-GL -Gold",
-      "S29D Xiaomi Sound Outdoor 30W (Blue)"
-    ]
+    "imageUrl": null,
+    "contentLevel": "verified"
   },
   {
     "id": "xiaomi-xiaomi-smart-speaker-lite",
@@ -448,11 +365,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "اسپیکر",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Speaker Lite"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mi-automatic-foaming-soap-dispenser",
@@ -460,11 +375,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "بهداشت و نظافت خانگی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mi Automatic Foaming Soap Dispenser-29349"
-    ]
+    "imageUrl": "https://i0.wp.com/mstore.ie/wp-content/uploads/2023/11/330610_155936.webp?fit=1000%2C1000&ssl=1",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-automatic-soap-dispenser",
@@ -472,12 +385,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "بهداشت و نظافت خانگی",
-    "playbookStatus": "pending",
     "skuCount": 2,
-    "productNames": [
-      "Xiaomi Automatic Soap Dispenser (Blue) -59631",
-      "Xiaomi Automatic Soap Dispenser (Pink) - 59493"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-camera-c201",
@@ -485,11 +395,9 @@
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "خانه هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Camera C201 71380"
-    ]
+    "imageUrl": "https://i02.appmifile.com/637_item_ph/14/04/2026/e64c5bb3fb4456d2080ea3f3b0925c14.png?q=85&thumb=1",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-doorbell-3s",
@@ -497,11 +405,9 @@
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "خانه هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Doorbell 3S 46068"
-    ]
+    "imageUrl": "https://down-id.img.susercontent.com/file/sg-11134301-7rd6e-m6qq765wvouyfc",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-pet-fountain-2",
@@ -509,11 +415,9 @@
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "خانه هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Pet Fountain 2 -60137"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-electric-shaver-s301",
@@ -521,11 +425,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "اصلاح و مراقبت شخصی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Electric Shaver S301 48654"
-    ]
+    "imageUrl": "https://cdn.wasserman.eu/generated/images/s240/3837173/xiaomi-electric-shaver-s301",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-electric-shaver-s101",
@@ -533,11 +435,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "اصلاح و مراقبت شخصی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Electric Shaver S101 48658"
-    ]
+    "imageUrl": "https://i02.appmifile.com/230_item_my/07/05/2024/63171b528b14c594a9094adaaef155c6.png",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mijia-electric-shaver-pro-portable",
@@ -545,12 +445,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "اصلاح و مراقبت شخصی",
-    "playbookStatus": "pending",
     "skuCount": 2,
-    "productNames": [
-      "Mijia Electric Shaver Pro Portable (Silver) - 77873",
-      "Mijia Electric Shaver Pro Portable (Blue) - 77871"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-zoom-floor-selfie-stick-tripod-62",
@@ -558,11 +455,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "عکاسی و تولید محتوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Zoom Floor Selfie Stick Tripod 62\" 66779"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-selfie-stick-tripod-mini",
@@ -570,11 +465,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "عکاسی و تولید محتوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Selfie Stick Tripod Mini 66759"
-    ]
+    "imageUrl": "https://mi-srbija.rs/storage/media/thumbs/2026/01/37313/772a3c2d-a6d9-470a-b985-07b63513480f-2000x.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-electric-scooter-fast-charger-2",
@@ -582,11 +475,9 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "لوازم جانبی اسکوتر",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Electric Scooter Fast Charger 2 73470"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-electric-scooter-5-plus",
@@ -594,23 +485,19 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "اسکوتر برقی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Electric Scooter 5 Plus GL 66227"
-    ]
+    "imageUrl": "https://www.e-scooteruaehub.com/cdn/shop/files/25.12.2025_18.42.59_REC_1200x1200.png?v=1766674102",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mi-electric-scooter-essential-25702",
-    "name": "Mi Electric Scooter Essential -25702",
+    "name": "Mi Electric Scooter Essential",
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "اسکوتر برقی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mi Electric Scooter Essential Black-25702-2025"
-    ]
+    "imageUrl": "https://cdn.ksyru0-fusion.fds.api.mi-img.com/b2c-mishop-pms-ru/pms_1595318898.66775354.png?height=400&width=400",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mi-smart-scale-s200",
@@ -618,12 +505,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ترازو و پایش سلامت",
-    "playbookStatus": "pending",
     "skuCount": 2,
-    "productNames": [
-      "Mi Smart Scale S200 (White) 59203",
-      "Mi Smart Scale S200 (Dark Grey) 59212"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-self-install-smart-lock",
@@ -631,11 +515,9 @@
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "قفل هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Self-Install Smart Lock EU 65462"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-robot-vacuum-s40",
@@ -643,12 +525,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "جارو رباتیک",
-    "playbookStatus": "verified",
     "skuCount": 2,
-    "productNames": [
-      "Xiaomi Robot Vacuum S40 UK 66891",
-      "Xiaomi Robot Vacuum S40 EU 66892"
-    ]
+    "imageUrl": "https://smartbuy-me.com/cdn/shop/files/XiaomiRobotVacuumS40-topback.png?v=1764161289",
+    "contentLevel": "verified"
   },
   {
     "id": "xiaomi-robot-vacuum-6pro",
@@ -656,12 +535,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "جارو رباتیک",
-    "playbookStatus": "pending",
     "skuCount": 2,
-    "productNames": [
-      "Xiaomi Robot Vacuum 6Pro EU 73704",
-      "Xiaomi Robot Vacuum 6Pro UK - 73703"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-robot-vacuum-h50-pro",
@@ -669,11 +545,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "جارو رباتیک",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Robot Vacuum H50 Pro UK - White -67950"
-    ]
+    "imageUrl": "https://precosnoparaguai.s3.amazonaws.com/product_images/1762588c-fcb8-4d1b-8a26-b5f8241439aa.png",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-robot-vacuum-6",
@@ -681,11 +555,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "جارو رباتیک",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Robot Vacuum 6 UK 74634"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-multifunctional-rice-cooker",
@@ -693,11 +565,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Multifunctional Rice Cooker UK 52777"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-portable-photo-printer-pro",
@@ -705,11 +575,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "عکاسی و چاپ همراه",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Portable Photo Printer Pro 66646"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-gaming-mouse-lite",
@@ -717,11 +585,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "ماوس و لوازم جانبی کامپیوتر",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Gaming Mouse Lite GL 57884"
-    ]
+    "imageUrl": "https://chiaki.vn/upload/news/content/2022/06/chuot-xiaomi-gaming-mouse-lite-yxsb01ym-chiaki-vn-2-png-1654226036-03062022101356.png",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-wireless-mouse-comfort-edition",
@@ -729,12 +595,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "ماوس و لوازم جانبی کامپیوتر",
-    "playbookStatus": "pending",
     "skuCount": 2,
-    "productNames": [
-      "Xiaomi Wireless Mouse Comfort Edition (Black)-59628",
-      "Xiaomi Wireless Mouse Comfort Edition (White)-59623"
-    ]
+    "imageUrl": "https://down-id.img.susercontent.com/file/sg-11134201-822yc-mhwxpogs0lc59b",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-wireless-mouse-3",
@@ -742,13 +605,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "ماوس و لوازم جانبی کامپیوتر",
-    "playbookStatus": "pending",
     "skuCount": 3,
-    "productNames": [
-      "Xiaomi Wireless Mouse 3 Black GL 57944",
-      "Xiaomi Wireless Mouse 3 Blue GL 57945",
-      "Xiaomi Wireless Mouse 3 White GL 57943"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-mini-led-gaming-monitor-g-pro-27i",
@@ -756,11 +615,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "مانیتور",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Mini LED Gaming Monitor G Pro 27i EU"
-    ]
+    "imageUrl": "https://xiaomiexclusive.ru/files/item/AnyConv.com__1%20%2823%29.jpeg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-massage-gun-mini-2",
@@ -768,11 +625,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ماساژ و ریکاوری",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Massage Gun mini 2 GL 60074"
-    ]
+    "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/107/MTA-182670892/xiaomi_xiaomi_alat_pijat_elektrik_pundak_punggung_massage_gun_mini_2_with_3_head_full03_i0qsuu4u.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-luggage-classic-pro-24",
@@ -780,12 +635,9 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "چمدان و سفر",
-    "playbookStatus": "pending",
     "skuCount": 2,
-    "productNames": [
-      "Xiaomi Luggage Classic Pro 24\" (Grey) 56889",
-      "Xiaomi Luggage Classic Pro 24\" (Black) 56890"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-luggage-classic-pro-20",
@@ -793,11 +645,9 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "چمدان و سفر",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Luggage Classic Pro 20\" (Grey) 56871"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-front-opening-luggage-20",
@@ -805,11 +655,9 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "چمدان و سفر",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Front Opening Luggage 20\" 57626"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-luggage-classic-pro-28",
@@ -817,12 +665,9 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "چمدان و سفر",
-    "playbookStatus": "pending",
     "skuCount": 2,
-    "productNames": [
-      "Xiaomi Luggage Classic Pro 28\" (Black) 56886",
-      "Xiaomi Luggage Classic Pro 28\" (Grey) 56872"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mijia-lint-remover-2",
@@ -830,11 +675,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "مراقبت لباس",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mijia Lint Remover 2 GL 72643"
-    ]
+    "imageUrl": "https://cdn.othoba.com/images/thumbs/1215545_xiaomi-mijia-lint-remover-2-clothes-fuzz-pellet-sweater-triimmer-machine-6-leaf-blade_400.jpeg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-lightstrip-pro",
@@ -842,23 +685,19 @@
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "روشنایی هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Lightstrip Pro-41939"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-night-light-3-gl58251",
-    "name": "Xiaomi Night Light 3 GL58251",
+    "name": "Xiaomi Night Light 3 GL",
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "روشنایی هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Night Light 3 GL58251"
-    ]
+    "imageUrl": "https://ph-live-01.slatic.net/p/0feb4477fa57f4b1967d837f1f8adf50.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-laser-measure",
@@ -866,11 +705,9 @@
     "brand": "Xiaomi",
     "group": "ابزار و لوازم جانبی",
     "category": "ابزار اندازه‌گیری",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Laser Measure Black -36764"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-electric-kettle-2",
@@ -878,11 +715,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Electric Kettle 2 UK 39192"
-    ]
+    "imageUrl": "https://data.planeo.sk/planeo/41/xiaomi/41016522/kanvica-xiaomi_1697723833.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-electric-kettle-2-lite",
@@ -890,11 +725,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Electric Kettle 2 Lite UK 58528"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mijia-smart-air-purifier-with-humidification-pro",
@@ -902,23 +735,19 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "تصفیه و رطوبت هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mijia Smart Air Purifier with Humidification Pro EU - 78321"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-temperature-and-humidity-monitor-clock359",
-    "name": "Xiaomi Temperature and Humidity Monitor Clock35911",
+    "name": "Xiaomi Temperature and Humidity Monitor Clock",
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "پایش محیط",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Temperature and Humidity Monitor Clock35911"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "redmi-headphones-neo",
@@ -926,13 +755,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "هدفون",
-    "playbookStatus": "pending",
     "skuCount": 3,
-    "productNames": [
-      "REDMI Headphones Neo Obsidian Black 73670",
-      "REDMI Headphones Neo Sand White 73667",
-      "Redmi Headphones Neo Mist Blue 73671"
-    ]
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/%400_mall/xiaomiofficial/cabinet/13183530/13240940/main.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mi-x-simpleway-foaming-hand-soap",
@@ -940,11 +765,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "بهداشت و نظافت خانگی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mi x Simpleway Foaming Hand Soap"
-    ]
+    "imageUrl": "https://home-xiaomi.ru/d/xiaomi-simpleway-automatic-soap-dispenser-2-800x800.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-cordless-hair-straightener-brush",
@@ -952,11 +775,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "مراقبت مو",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Cordless Hair Straightener Brush 63602"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-compact-hair-dryer-h101",
@@ -964,12 +785,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "مراقبت مو",
-    "playbookStatus": "pending",
     "skuCount": 2,
-    "productNames": [
-      "Xiaomi Compact Hair Dryer H101 (White) EU 48668",
-      "Xiaomi Compact Hair Dryer H101 (Pink) EU 48667"
-    ]
+    "imageUrl": "https://cdnpro.eraspace.com/pub/media/wysiwyg/Deskripsi_PDP/ImagePDP2023/Xiaomi_Compact_Hair_Dryera.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-hair-clipper-2",
@@ -977,11 +795,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "اصلاح و مراقبت شخصی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Hair Clipper 2-58351"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mijia-smart-audio-glasses-aviator",
@@ -989,11 +805,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "عینک صوتی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mijia Smart Audio Glasses Aviator 73608"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-water-flosser-replacement-tips",
@@ -1001,11 +815,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "بهداشت دهان و دندان",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Water Flosser Replacement Tips 62939"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-tower-fan-2",
@@ -1013,11 +825,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Tower Fan 2 UK"
-    ]
+    "imageUrl": "https://data.electroline.cy/uploads/product-images/6a0d6f6f3fb38_1779265391.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-standing-fan-2",
@@ -1025,11 +835,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Standing Fan 2 UK"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-standing-fan-2-pro",
@@ -1037,11 +845,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Standing Fan 2 Pro UK"
-    ]
+    "imageUrl": "https://www.grover.com/_next/image?q=75&url=https%3A%2F%2Fres.cloudinary.com%2Fgrover%2Fimage%2Fupload%2Fe_trim%2Fb_white%2Cc_pad%2Cdpr_2.0%2Ch_500%2Cw_520%2Ff_auto%2Cq_auto%2Fv1685720410%2Fae7pv7v0ua5c1h60vfg8.png&w=3840",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-standing-air-circulation-fan",
@@ -1049,11 +855,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Standing Air Circulation Fan UK"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-rechargeable-mini-fan",
@@ -1061,11 +865,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Rechargeable Mini Fan GL"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-desktop-air-circulation-fan",
@@ -1073,11 +875,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Desktop Air Circulation Fan GB 62471"
-    ]
+    "imageUrl": "https://i05.appmifile.com/871_item_es/16/07/2025/3e143f22f37236df45a13ed675515bb3.png?q=85&thumb=1&w=500",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mijia-semi-automatic-espresso-machine",
@@ -1085,11 +885,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mijia Semi-automatic Espresso Machine UK 73113"
-    ]
+    "imageUrl": "https://i02.appmifile.com/43_operatorx_operatorx_opx/28/01/2026/7fab19205f0fd6887fda214565e5a599.png?q=85&thumb=1",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-water-dispenser",
@@ -1097,11 +895,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "آب‌سردکن و آب‌ریز",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Water Dispenser (Hot and Cold) GB 58627"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-scent-diffuser-refill",
@@ -1109,11 +905,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "رایحه و خوشبوکننده",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Scent Diffuser Refill ( Rose and Iychee)  60069"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-electric-pressure-cooker-4-8l",
@@ -1121,11 +915,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Electric Pressure Cooker 4.8L UK 58225"
-    ]
+    "imageUrl": "https://www.xiaomishop.hu/img/52931/TF00169774/TF00169774.webp",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-portable-electric-air-compressor-2-pro",
@@ -1133,11 +925,9 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "کمپرسور و ابزار خودرو",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Portable Electric Air Compressor 2 Pro"
-    ]
+    "imageUrl": "https://down-ph.img.susercontent.com/file/ph-11134208-7rasi-m2qge2gdfe9e80",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-portable-electric-air-compressor-2",
@@ -1145,11 +935,9 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "کمپرسور و ابزار خودرو",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Portable Electric Air Compressor 2 46422"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mijia-compact-portable-electric-air-compressor",
@@ -1157,11 +945,9 @@
     "brand": "Xiaomi",
     "group": "سفر، حرکت و فضای باز",
     "category": "کمپرسور و ابزار خودرو",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mijia Compact Portable Electric Air Compressor 73359"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-50w-wireless-charging-stand",
@@ -1169,11 +955,9 @@
     "brand": "Xiaomi",
     "group": "ابزار و لوازم جانبی",
     "category": "شارژر و برق‌رسانی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi 50W Wireless Charging Stand-40460"
-    ]
+    "imageUrl": "https://img.gsmnet.ro/800x800/products/198890/incarcator-retea-wireless-xiaomi-1-1734015414.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-20w-power-strip",
@@ -1181,11 +965,9 @@
     "brand": "Xiaomi",
     "group": "ابزار و لوازم جانبی",
     "category": "شارژر و برق‌رسانی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi 20W Power Strip(2C1A)UK 64875"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-camera-c500-dual",
@@ -1193,11 +975,9 @@
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "دوربین و نظارت هوشمند",
-    "playbookStatus": "verified",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Camera C500 Dual UK 57612"
-    ]
+    "imageUrl": "https://bizweb.dktcdn.net/thumb/grande/100/450/414/products/camera-quan-sat-xiaomi-c500-dual-eu-2.jpg?v=1753001598833",
+    "contentLevel": "verified"
   },
   {
     "id": "xiaomi-camera-c100",
@@ -1205,11 +985,9 @@
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "دوربین و نظارت هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Camera C100 65013"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-outdoor-camera-cw100-dual",
@@ -1217,11 +995,9 @@
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "دوربین و نظارت هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Outdoor Camera CW100 Dual UK 64873"
-    ]
+    "imageUrl": "https://erp-image.sgliteasset.com/_next/image?q=100&url=https%3A%2F%2Fcdn1.sgliteasset.com%2Fimt%2Fimages%2Fproduct%2Fproduct-6895899%2FL4Vg4ELr68a0380822b09_1755330568.jpg&w=3840",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-outdoor-camera-bw500",
@@ -1229,11 +1005,9 @@
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "دوربین و نظارت هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Outdoor Camera BW500 55302"
-    ]
+    "imageUrl": "https://www.castroelectronica.pt/Imgs/produtos/product_283853/BHR8301GL.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-outdoor-camera-bw300",
@@ -1241,11 +1015,9 @@
     "brand": "Xiaomi",
     "group": "خانه هوشمند و روشنایی",
     "category": "دوربین و نظارت هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Outdoor Camera BW300 55304"
-    ]
+    "imageUrl": "https://i02.appmifile.com/350_item_ae/06/06/2025/9919b4151ffc6f8cbe433da0a8ad78b7.png?q=85&thumb=1",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-67w-car-charger",
@@ -1253,11 +1025,9 @@
     "brand": "Xiaomi",
     "group": "ابزار و لوازم جانبی",
     "category": "شارژر و برق‌رسانی",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi 67W Car Charger (USB-A + Type-C)-43907"
-    ]
+    "imageUrl": "https://media.veli.store/media/product/6941812704226.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-buds-5",
@@ -1265,11 +1035,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Buds 5-Graphite Black  54399"
-    ]
+    "imageUrl": "https://crecos2.vtexassets.com/arquivos/ids/184130/Buds-5-1.jpg?v=639070714888830000",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-buds-5-pro-bt",
@@ -1277,11 +1045,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Buds 5 Pro BT-White 61091"
-    ]
+    "imageUrl": "https://static2.pisapapeles.net/uploads/2025/02/image-140.png",
+    "contentLevel": "starter"
   },
   {
     "id": "redmi-buds-8-lite",
@@ -1289,13 +1055,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
-    "playbookStatus": "pending",
     "skuCount": 3,
-    "productNames": [
-      "REDMI Buds 8 Lite (White) 71619",
-      "REDMI Buds 8 Lite (Blue) 71617",
-      "REDMI Buds 8 Lite (Black) 71620"
-    ]
+    "imageUrl": "https://cdn1.sgliteasset.com/imt/images/product/product-7376104/VsCLhvFG6979bd09cb2cf_1769585929.jpg",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-redmi-buds-5-pro",
@@ -1303,12 +1065,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
-    "playbookStatus": "pending",
     "skuCount": 2,
-    "productNames": [
-      "Redmi Buds 5 Pro Moonlight White-50140",
-      "Redmi Buds 5 Pro Aurora Purple- 50977"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "redmi-buds-8-pro",
@@ -1316,11 +1075,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "REDMI Buds 8 Pro Glacier Blue 69547"
-    ]
+    "imageUrl": "https://mistore.se/cdn/shop/files/69547_cda2faea-1a9c-485e-9acf-4a4cc3225888.png?v=1779256691&width=1500",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-buds-6",
@@ -1328,14 +1085,9 @@
     "brand": "Xiaomi",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
-    "playbookStatus": "verified",
     "skuCount": 4,
-    "productNames": [
-      "Xiaomi Buds 6 Graphite Black - 71608",
-      "Xiaomi Buds 6 Ceramic White - 71611",
-      "Xiaomi Buds 6 Titan Gray - 71612",
-      "Xiaomi Buds 6 Nebula Purple - 79113"
-    ]
+    "imageUrl": null,
+    "contentLevel": "verified"
   },
   {
     "id": "xiaomi-xiaomi-smart-band-9-active",
@@ -1343,11 +1095,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "دستبند هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Band 9 Active Purple 70785"
-    ]
+    "imageUrl": "https://item-shopping.c.yimg.jp/i/n/mobile-fan-outlet_bhr9441gl_1_d_20241114213734",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-band-11-active",
@@ -1355,11 +1105,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "دستبند هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Band 11 Active Black - 77971"
-    ]
+    "imageUrl": "https://item-shopping.c.yimg.jp/i/n/xiaomijapanofficial_779710_1_d_20260827005156",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-xiaomi-smart-band-10-ceramic-edition",
@@ -1367,11 +1115,9 @@
     "brand": "Xiaomi",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "دستبند هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Band 10 Ceramic Edition Pearl White - 65687"
-    ]
+    "imageUrl": "https://item-shopping.c.yimg.jp/i/n/mobile-fan-outlet_bhr07y5gl_5_d_20250629133342",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-air-purifier-4-pro",
@@ -1379,11 +1125,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "تصفیه هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Air Purifier 4 Pro White -UK 33666"
-    ]
+    "imageUrl": "https://texnohome.az/image/catalog/Xiaomi%20Smart%20Air%20Purifier%204%20PRO/tm-mt-bmt-1198-ag-0058_2.png",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-air-purifier-6",
@@ -1391,11 +1135,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "تصفیه هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Air Purifier 6 UK 71307"
-    ]
+    "imageUrl": "https://a.allegroimg.com/s720/29437d/3cfa5bf94e84bd27ea5c2c7a8b09/Oczyszczacz-powietrza-Xiaomi-Smart-Air-Purifier-6-bialy",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-air-purifier-elite",
@@ -1403,11 +1145,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "تصفیه هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Xiaomi Smart Air Purifier Elite UK -41588"
-    ]
+    "imageUrl": "https://www.ixbt.com/img/n1/news/2023/2/1/pms_1678086844.18327731_large.png",
+    "contentLevel": "starter"
   },
   {
     "id": "mijia-air-purifier-6-plus",
@@ -1415,11 +1155,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "تصفیه هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mijia Smart Air Purifier 6 Plus UK 79101"
-    ]
+    "imageUrl": "https://erp-image.sgliteasset.com/_next/image?q=85&url=https%3A%2F%2Fcdn1.sgliteasset.com%2Fimt%2Fimages%2Fproduct%2Fproduct-8103772%2FD1eObdSV6abf853d01ad0_1790936381.jpg&w=640",
+    "contentLevel": "starter"
   },
   {
     "id": "mijia-air-purifier-max",
@@ -1427,11 +1165,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "تصفیه هوا",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mijia Smart Air Purifier Max EU 73997"
-    ]
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0540/1762/2189/files/Screenshot_2026-03-20_at_16.37.46.png?v=1773996020",
+    "contentLevel": "starter"
   },
   {
     "id": "xiaomi-mijia-smart-steam-air-fryer-7l",
@@ -1439,11 +1175,9 @@
     "brand": "Xiaomi",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Mijia Smart Steam Air Fryer 7L UK - 73366"
-    ]
+    "imageUrl": null,
+    "contentLevel": "starter"
   },
   {
     "id": "yeelight-yeelight-yeetag-ylyai",
@@ -1451,11 +1185,9 @@
     "brand": "Yeelight",
     "group": "خانه هوشمند و روشنایی",
     "category": "روشنایی و خانه هوشمند",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Yeelight Yeetag  YLYAI-0018"
-    ]
+    "imageUrl": "https://store.yeelight.com/cdn/shop/files/yeetag_9.jpg?v=1718349000",
+    "contentLevel": "starter"
   },
   {
     "id": "yeelight-yeelight-wireless-charging-nightlight",
@@ -1463,793 +1195,8 @@
     "brand": "Yeelight",
     "group": "خانه هوشمند و روشنایی",
     "category": "چراغ شب و سنسوردار",
-    "playbookStatus": "pending",
     "skuCount": 1,
-    "productNames": [
-      "Yeelight wireless charging nightlight"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-ultra-thin-induction-cabinet-light-a50",
-    "name": "Yeelight Ultra-Thin Induction Cabinet Light A50",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Ultra-Thin Induction Cabinet Light A50-15115"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-ultra-thin-induction-cabinet-light-a30",
-    "name": "Yeelight Ultra-Thin Induction Cabinet Light A30",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Ultra-Thin Induction Cabinet Light A30 (15114)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-ultra-thin-il-cabinet-light",
-    "name": "Yeelight Ultra-Thin IL Cabinet Light",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Ultra-Thin IL Cabinet Light -Gray (17043)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-smart-light-panels-extension",
-    "name": "Yeelight Smart Light Panels Extension",
-    "brand": "Yeelight",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Smart Light Panels Extension White (90010)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-smart-led-filament-bulb-dp231-golden",
-    "name": "Yeelight Smart LED Filament Bulb-DP231-Golden",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "لامپ هوشمند",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Smart LED Filament Bulb-DP231-Golden"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-smart-led-filament-bulb-dp1201",
-    "name": "Yeelight Smart LED Filament Bulb-DP1201",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "لامپ هوشمند",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Smart LED Filament Bulb-DP1201-White"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-smart-led-bulb-w4l",
-    "name": "Yeelight Smart LED Bulb W4L",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "لامپ هوشمند",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Smart LED Bulb W4L (Multicolor) White (13085)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-rgbic-led-basic-strip-lights-6metres",
-    "name": "Yeelight RGBIC LED Basic Strip Lights 6metres",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight RGBIC LED Basic Strip Lights 6metres"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-rgbic-led-basic-strip-lights-12metres",
-    "name": "Yeelight RGBIC LED Basic Strip Lights 12metres",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight RGBIC LED Basic Strip Lights 12metres"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-remote-control",
-    "name": "Yeelight Remote Control",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "روشنایی و خانه هوشمند",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Remote Control White (YLYK0101)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-rechargeble-atmosphere-lamp",
-    "name": "Yeelight Rechargeble Atmosphere Lamp",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Rechargeble Atmosphere Lamp Gray (13102)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-rechargeable-atmosphere-light",
-    "name": "Yeelight Rechargeable Atmosphere light",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "روشنایی و خانه هوشمند",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Rechargeable Atmosphere light-white"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-razer-led-smart-lamp-d2",
-    "name": "Yeelight Razer LED Smart Lamp D2",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Razer LED Smart Lamp D2 White -12355"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-pura-monitor-light-bar-pro",
-    "name": "Yeelight Pura Monitor Light Bar Pro",
-    "brand": "Yeelight",
-    "group": "دیجیتال و سرگرمی",
-    "category": "چراغ مانیتور",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Pura Monitor Light Bar Pro (Black) - 16773"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-pura-monitor-light-bar",
-    "name": "Yeelight Pura Monitor Light Bar",
-    "brand": "Yeelight",
-    "group": "دیجیتال و سرگرمی",
-    "category": "چراغ مانیتور",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Pura Monitor Light Bar (Black) - 16772"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-pura-lite-monitor-light-bar-lite",
-    "name": "Yeelight Pura Lite Monitor Light Bar Lite",
-    "brand": "Yeelight",
-    "group": "دیجیتال و سرگرمی",
-    "category": "چراغ مانیتور",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Pura Lite Monitor Light Bar Lite (Black) - 16774"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-obsid-rgbic-lightstrip",
-    "name": "Yeelight Obsid RGBIC Lightstrip",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Obsid RGBIC Lightstrip Black (14217)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-motion-sensor-night-light",
-    "name": "Yeelight Motion Sensor Night Light",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ شب و سنسوردار",
-    "playbookStatus": "pending",
-    "skuCount": 2,
-    "productNames": [
-      "Yeelight Motion Sensor Night Light White (15117)",
-      "Yeelight Motion Sensor Night Light- 12379"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-motion-sensor-closet-light-a60-ydqa1520",
-    "name": "Yeelight Motion Sensor Closet Light A60 -YDQA1520007BKGL",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Motion Sensor Closet Light A60 Black-YDQA1520007BKGL"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-motion-sensor-closet-light-a60",
-    "name": "Yeelight Motion Sensor Closet Light A60",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Motion Sensor Closet Light A60 Black (11975)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-motion-sensor-closet-light-a40",
-    "name": "Yeelight Motion Sensor Closet Light A40",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Motion Sensor Closet Light A40 Black (11974)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-motion-sensor-closet-light-a20-ydqa1720",
-    "name": "Yeelight Motion Sensor Closet Light A20 -YDQA1720007BKGL",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Motion Sensor Closet Light A20 Black-YDQA1720007BKGL"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-mosquito-repellant-lamp-gj044",
-    "name": "Yeelight Mosquito Repellant Lamp-GJ044",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Mosquito Repellant Lamp-GJ044-White"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-mercury-e-sensor-ceiling-light-c300",
-    "name": "Yeelight Mercury E Sensor Ceiling Light C300",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سقفی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Mercury E Sensor Ceiling Light C300 White-17118"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-lightstrip-pro",
-    "name": "Yeelight Lightstrip Pro",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Lightstrip Pro White- 12256"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-led-sensor-drawer-light",
-    "name": "Yeelight LED Sensor Drawer Light",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "playbookStatus": "pending",
-    "skuCount": 2,
-    "productNames": [
-      "Yeelight LED Sensor Drawer Light (00168)",
-      "Yeelight LED Sensor Drawer Light (00163)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-led-screen-light-bar-pro",
-    "name": "Yeelight LED Screen Light bar Pro",
-    "brand": "Yeelight",
-    "group": "دیجیتال و سرگرمی",
-    "category": "چراغ مانیتور",
-    "playbookStatus": "pending",
-    "skuCount": 2,
-    "productNames": [
-      "Yeelight LED Screen Light bar Pro Grey-12278",
-      "Yeelight LED Screen Light bar Pro -Grey- 00409"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-led-obsid-rgbic-striplight-extension-ca",
-    "name": "Yeelight LED Obsid RGBIC Striplight Extension Cable",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight LED Obsid RGBIC Striplight Extension Cable"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-led-neck-book-light",
-    "name": "Yeelight LED Neck Book Light",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight LED Neck Book Light Black  (16797)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-led-lightstrip-pro-extension",
-    "name": "Yeelight LED Lightstrip Pro Extension",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight LED Lightstrip Pro Extension White-12257"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-gu10-smart-bulb-w1-4-pack",
-    "name": "Yeelight GU10 Smart Bulb W1 4-Pack",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "لامپ هوشمند",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight GU10 Smart Bulb W1 (Multicolor)4-Pack White (00306)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-folding-table-lamp",
-    "name": "Yeelight folding table lamp",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight folding table lamp white"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-folding-desk-lamp-z1",
-    "name": "Yeelight Folding Desk Lamp Z1",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Folding Desk Lamp Z1 Red"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-folding-desk-lamp-z1-pro-yltd141",
-    "name": "Yeelight Folding Desk Lamp Z1 Pro - YLTD141",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Folding Desk Lamp Z1 Pro White- YLTD141"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-curtain-lights",
-    "name": "Yeelight Curtain Lights",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "نورپردازی مناسبتی و پرده‌ای",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Curtain Lights (1.5*2 metres)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-cube-smart-lamp-spot-extention",
-    "name": "Yeelight Cube Smart Lamp Spot Extention",
-    "brand": "Yeelight",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Cube Smart Lamp Spot Extention Black-12282"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-cube-smart-lamp-spot",
-    "name": "Yeelight Cube Smart Lamp Spot",
-    "brand": "Yeelight",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Cube Smart Lamp Spot -Black -13225"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-cube-smart-lamp-panel",
-    "name": "Yeelight Cube Smart Lamp Panel",
-    "brand": "Yeelight",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Cube Smart Lamp Panel -Black -13224"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-cube-smart-lamp-matrix-extension",
-    "name": "Yeelight Cube Smart Lamp Matrix Extension",
-    "brand": "Yeelight",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Cube Smart Lamp Matrix Extension Black-12284"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-cube-smart-lamp-lite",
-    "name": "Yeelight Cube Smart Lamp Lite",
-    "brand": "Yeelight",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Cube Smart Lamp Lite-Black-16758"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-cube-smart-lamp",
-    "name": "Yeelight Cube Smart Lamp",
-    "brand": "Yeelight",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Cube Smart Lamp ( 4-Matrix Pack) - 16577"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-christmas-string-lights-20metres",
-    "name": "Yeelight Christmas String Lights 20metres",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "نورپردازی مناسبتی و پرده‌ای",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Christmas String Lights 20metres"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-christmas-string-lights-10metres",
-    "name": "Yeelight Christmas String Lights 10metres",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "نورپردازی مناسبتی و پرده‌ای",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Christmas String Lights 10metres"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-charging-table-lamp",
-    "name": "Yeelight Charging Table Lamp",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Charging Table Lamp White (14459)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-ceiling-fan-light-c480",
-    "name": "Yeelight Ceiling Fan Light C480",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سقفی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Ceiling Fan Light C480- White (17232)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-candela-lamp-champagne",
-    "name": "Yeelight Candela Lamp Champagne",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Candela Lamp Champagne Gold--13391"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-camping-lamp-with-speaker-golden",
-    "name": "Yeelight Camping Lamp With Speaker-Golden",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Camping Lamp With Speaker-Golden (16118)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-camping-lamp-with-speaker",
-    "name": "Yeelight Camping Lamp With Speaker",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Camping Lamp With Speaker-Black (16119)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-beam-rgbic-light-bar",
-    "name": "Yeelight Beam RGBIC Light Bar",
-    "brand": "Yeelight",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Beam RGBIC Light Bar Black (13877)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-automatic-curtain-opener-2o",
-    "name": "Yeelight Automatic Curtain Opener 2O",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "موتور پرده هوشمند",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Automatic Curtain Opener 2O  White (12752)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-automatic-curtain-opener-2c",
-    "name": "Yeelight Automatic Curtain Opener 2C",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "موتور پرده هوشمند",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Automatic Curtain Opener 2C  White (12754)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-automatic-curtain-opener-1o",
-    "name": "Yeelight Automatic Curtain Opener 1O",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "موتور پرده هوشمند",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Automatic Curtain Opener 1O White (12751)"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-arwen-celling-light-d600",
-    "name": "Yeelight Arwen Celling light D600",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "روشنایی و خانه هوشمند",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Arwen Celling light D600 White- 16032"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-arwen-celling-light-d500",
-    "name": "Yeelight Arwen Celling Light D500",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "روشنایی و خانه هوشمند",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Arwen Celling Light D500 White - 16031"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-aries-monitor-light-bar",
-    "name": "Yeelight Aries Monitor Light Bar",
-    "brand": "Yeelight",
-    "group": "دیجیتال و سرگرمی",
-    "category": "چراغ مانیتور",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight Aries Monitor Light Bar-Dark Grey-17071"
-    ]
-  },
-  {
-    "id": "yeelight-yeelight-4-in-1-rechargeable-desk-lamp-blackgold",
-    "name": "Yeelight 4-in-1 Rechargeable Desk Lamp BlackGold-1",
-    "brand": "Yeelight",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Yeelight 4-in-1 Rechargeable Desk Lamp BlackGold-1"
-    ]
-  },
-  {
-    "id": "kingsmith-kingsmith-walkingpad-treadmill-z3-hybrid-wp400q4",
-    "name": "KINGSMITH WalkingPad Treadmill/Z3 Hybrid+ WP400Q42",
-    "brand": "Kingsmith",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "KINGSMITH WalkingPad Treadmill/Z3 Hybrid+ WP400Q42 -Black"
-    ]
-  },
-  {
-    "id": "kingsmith-kingsmith-neck-massage-msk1a",
-    "name": "KINGSMITH NECK MASSAGE -MSK1A",
-    "brand": "Kingsmith",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "KINGSMITH NECK MASSAGE -MSK1A"
-    ]
-  },
-  {
-    "id": "kingsmith-etsfi21-color-table",
-    "name": "ETSFI21 Color Table",
-    "brand": "Kingsmith",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "ETSFI21 White Color Table"
-    ]
-  },
-  {
-    "id": "kingsmith-etsfi21-antique-wood-color-table",
-    "name": "ETSFI21 Antique wood color Table",
-    "brand": "Kingsmith",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "ETSFI21 Antique wood color Table"
-    ]
-  },
-  {
-    "id": "kingsmith-etd2-color-table",
-    "name": "ETD2 Color Table",
-    "brand": "Kingsmith",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "ETD2 White Color Table"
-    ]
-  },
-  {
-    "id": "kingsmith-etd2-walnut-color-table",
-    "name": "ETD2 Walnut color Table",
-    "brand": "Kingsmith",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "ETD2  Walnut color Table"
-    ]
-  },
-  {
-    "id": "dreo-dreo-humidifier-420s-dr-hhm010s",
-    "name": "DREO Humidifier 420S DR-HHM010S",
-    "brand": "DREO",
-    "group": "لوازم خانه",
-    "category": "رطوبت‌ساز",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "DREO Humidifier 420S DR-HHM010S"
-    ]
-  },
-  {
-    "id": "dreo-dreo-smart-ultimate-turbopolyfan-with-rgb-light-",
-    "name": "DREO Smart Ultimate TurboPolyFan with RGB Light DR-HPF025S",
-    "brand": "DREO",
-    "group": "لوازم خانه",
-    "category": "پنکه و گردش هوا",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "DREO Smart Ultimate TurboPolyFan with RGB Light DR-HPF025S"
-    ]
-  },
-  {
-    "id": "dreo-filter-for-hap005s-dr-hpa025",
-    "name": "Filter for HAP005S DR-HPA025",
-    "brand": "DREO",
-    "group": "لوازم خانه",
-    "category": "تصفیه هوا",
-    "playbookStatus": "pending",
-    "skuCount": 1,
-    "productNames": [
-      "Filter for HAP005S(1pc/box) DR-HPA025"
-    ]
+    "imageUrl": "https://www.yeelight.com/yeelight201904/i/image/fuji/en-02.jpg",
+    "contentLevel": "starter"
   }
 ]
