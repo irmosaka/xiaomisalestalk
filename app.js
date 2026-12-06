@@ -38,7 +38,7 @@ function card(f){
 }
 function openFamily(id){
  const f=families.find(x=>x.id===id);if(!f)return;const pb=playbooks.find(x=>x.id===id),ps=products.filter(x=>x.familyId===id),verified=pb?.contentLevel==='verified';
- $('#modalContent').innerHTML+='<div class="modal-heading"><div><span class="category-tag">'+esc(f.category)+'</span><h2>'+esc(f.name)+'</h2><p>'+esc(f.brand)+' · '+num(ps.length)+' تنوع در فهرست</p><span class="status '+(verified?'ready':'pending')+'">'+(verified?'محتوای مستند':'راهنمای فروش اولیه')+'</span></div></div>'+galleryHtml(f)+(pb?playbookHtml(pb):'<div class="pending-panel">راهنمای این خانواده در حال تکمیل است.</div>');
+ $('#modalContent').innerHTML='<div class="modal-heading"><div><span class="category-tag">'+esc(f.category)+'</span><h2>'+esc(f.name)+'</h2><p>'+esc(f.brand)+' · '+num(ps.length)+' تنوع در فهرست</p><span class="status '+(verified?'ready':'pending')+'">'+(verified?'محتوای مستند':'راهنمای فروش اولیه')+'</span></div></div>'+galleryHtml(f)+(pb?playbookHtml(pb):'<div class="pending-panel">راهنمای این خانواده در حال تکمیل است.</div>');
  $('#modal').classList.remove('hidden');$('#modal').setAttribute('aria-hidden','false');document.body.classList.add('modal-open');
 }
 function galleryHtml(f){
