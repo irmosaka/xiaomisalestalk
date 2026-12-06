@@ -1,2618 +1,1202 @@
 [
   {
-    "id": "xiaomi-6932554406059",
     "brand": "Xiaomi",
-    "name": "Redmi Watch 6 Active Matte Silver 78277",
-    "ean": "6932554406059",
-    "sourceCategory": "XIA-Watch",
+    "name": "Redmi Watch 6 Active Matte Silver",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
     "familyId": "redmi-watch-6-active",
-    "familyName": "REDMI Watch 6 Active",
-    "playbookStatus": "verified"
+    "familyName": "REDMI Watch 6 Active"
   },
   {
-    "id": "xiaomi-6932554406080",
     "brand": "Xiaomi",
-    "name": "Redmi Watch 6 Active Sunset Orange 78278",
-    "ean": "6932554406080",
-    "sourceCategory": "XIA-Watch",
+    "name": "Redmi Watch 6 Active Sunset Orange",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
     "familyId": "redmi-watch-6-active",
-    "familyName": "REDMI Watch 6 Active",
-    "playbookStatus": "verified"
+    "familyName": "REDMI Watch 6 Active"
   },
   {
-    "id": "xiaomi-6932554406103",
     "brand": "Xiaomi",
-    "name": "Redmi Watch 6 Active Midnight Black 78279",
-    "ean": "6932554406103",
-    "sourceCategory": "XIA-Watch",
+    "name": "Redmi Watch 6 Active Midnight Black",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
     "familyId": "redmi-watch-6-active",
-    "familyName": "REDMI Watch 6 Active",
-    "playbookStatus": "verified"
+    "familyName": "REDMI Watch 6 Active"
   },
   {
-    "id": "xiaomi-6932554406004",
     "brand": "Xiaomi",
-    "name": "Redmi Watch 6 Lite Steel Gray 78275",
-    "ean": "6932554406004",
-    "sourceCategory": "XIA-Watch",
+    "name": "Redmi Watch 6 Lite Steel Gray",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
     "familyId": "xiaomi-redmi-watch-6-lite-steel",
-    "familyName": "Redmi Watch 6 Lite Steel",
-    "playbookStatus": "pending"
+    "familyName": "Redmi Watch 6 Lite Steel"
   },
   {
-    "id": "xiaomi-6941812791554",
     "brand": "Xiaomi",
-    "name": "Redmi Watch 5 Lite Light Gold 57767",
-    "ean": "6941812791554",
-    "sourceCategory": "XIA-Watch",
+    "name": "Redmi Watch 5 Lite Light Gold",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
     "familyId": "xiaomi-redmi-watch-5-lite",
-    "familyName": "Redmi Watch 5 Lite",
-    "playbookStatus": "pending"
+    "familyName": "Redmi Watch 5 Lite"
   },
   {
-    "id": "xiaomi-6932554452667",
     "brand": "Xiaomi",
-    "name": "REDMI Watch 6 Glacier Blue 68713",
-    "ean": "6932554452667",
-    "sourceCategory": "XIA-Watch",
+    "name": "REDMI Watch 6 Glacier Blue",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
     "familyId": "xiaomi-redmi-watch-6",
-    "familyName": "REDMI Watch 6",
-    "playbookStatus": "pending"
+    "familyName": "REDMI Watch 6"
   },
   {
-    "id": "xiaomi-6932554463366",
     "brand": "Xiaomi",
-    "name": "Xiaomi Watch S5 46mm Silver 70273",
-    "ean": "6932554463366",
-    "sourceCategory": "XIA-Watch",
+    "name": "Xiaomi Watch S5 46mm Silver",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
     "familyId": "xiaomi-watch-s5-46",
-    "familyName": "Xiaomi Watch S5 46mm",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Watch S5 46mm"
   },
   {
-    "id": "xiaomi-6932554463373",
     "brand": "Xiaomi",
-    "name": "Xiaomi Watch S5 46mm Ceramic Blue 70274",
-    "ean": "6932554463373",
-    "sourceCategory": "XIA-Watch",
+    "name": "Xiaomi Watch S5 46mm Ceramic Blue",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
     "familyId": "xiaomi-watch-s5-46",
-    "familyName": "Xiaomi Watch S5 46mm",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Watch S5 46mm"
   },
   {
-    "id": "xiaomi-6932554463410",
     "brand": "Xiaomi",
-    "name": "Xiaomi Watch S5 46mm Jungle Green 70278",
-    "ean": "6932554463410",
-    "sourceCategory": "XIA-Watch",
+    "name": "Xiaomi Watch S5 46mm Jungle Green",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
     "familyId": "xiaomi-watch-s5-46",
-    "familyName": "Xiaomi Watch S5 46mm",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Watch S5 46mm"
   },
   {
-    "id": "xiaomi-6932554406042",
     "brand": "Xiaomi",
-    "name": "Redmi Watch 6 Lite Black 78276",
-    "ean": "6932554406042",
-    "sourceCategory": "XIA-Watch",
+    "name": "Redmi Watch 6 Lite Black",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ساعت هوشمند",
     "familyId": "xiaomi-redmi-watch-6-lite",
-    "familyName": "Redmi Watch 6 Lite",
-    "playbookStatus": "pending"
+    "familyName": "Redmi Watch 6 Lite"
   },
   {
-    "id": "xiaomi-6932554458256",
     "brand": "Xiaomi",
-    "name": "Xiaomi Truclean W30 Pro Wet Dry Vacuum Brush 69573",
-    "ean": "6932554458256",
-    "sourceCategory": "XIA-Vacuum-B",
+    "name": "Xiaomi Truclean W30 Pro Wet Dry Vacuum Brush",
     "group": "لوازم خانه",
     "category": "جارو و زمین‌شوی",
     "familyId": "xiaomi-xiaomi-truclean-w30-pro-wet-dry-vacuum-brush",
-    "familyName": "Xiaomi Truclean W30 Pro Wet Dry Vacuum Brush",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Truclean W30 Pro Wet Dry Vacuum Brush"
   },
   {
-    "id": "xiaomi-6941812774502",
     "brand": "Xiaomi",
     "name": "Xiaomi Dust Mite Vacuum Cleaner UK",
-    "ean": "6941812774502",
-    "sourceCategory": "XIA-Vacuum",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
     "familyId": "xiaomi-xiaomi-dust-mite-vacuum-cleaner",
-    "familyName": "Xiaomi Dust Mite Vacuum Cleaner",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Dust Mite Vacuum Cleaner"
   },
   {
-    "id": "xiaomi-6932554446543",
     "brand": "Xiaomi",
-    "name": "Mijia Vacuum Cleaner 4 Pro EU 78155",
-    "ean": "6932554446543",
-    "sourceCategory": "XIA-Vacuum",
+    "name": "Mijia Vacuum Cleaner 4 Pro EU",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
     "familyId": "xiaomi-mijia-vacuum-cleaner-4-pro",
-    "familyName": "Mijia Vacuum Cleaner 4 Pro",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Vacuum Cleaner 4 Pro"
   },
   {
-    "id": "xiaomi-6941812795279",
     "brand": "Xiaomi",
-    "name": "Xiaomi Dust Mite Vacuum Cleaner Pro GB 58204",
-    "ean": "6941812795279",
-    "sourceCategory": "XIA-Vacuum",
+    "name": "Xiaomi Dust Mite Vacuum Cleaner Pro GB",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
     "familyId": "xiaomi-xiaomi-dust-mite-vacuum-cleaner-pro",
-    "familyName": "Xiaomi Dust Mite Vacuum Cleaner Pro",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Dust Mite Vacuum Cleaner Pro"
   },
   {
-    "id": "xiaomi-6932554468194",
     "brand": "Xiaomi",
-    "name": "Xiaomi Dust Mite Vacuum Cleaner 2 Pro GB 71136",
-    "ean": "6932554468194",
-    "sourceCategory": "XIA-Vacuum",
+    "name": "Xiaomi Dust Mite Vacuum Cleaner 2 Pro GB",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
     "familyId": "xiaomi-xiaomi-dust-mite-vacuum-cleaner-2-pro",
-    "familyName": "Xiaomi Dust Mite Vacuum Cleaner 2 Pro",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Dust Mite Vacuum Cleaner 2 Pro"
   },
   {
-    "id": "xiaomi-6941812791882",
     "brand": "Xiaomi",
-    "name": "Xiaomi Truclean W20 Wet Dry Vacuum UK 57785",
-    "ean": "6941812791882",
-    "sourceCategory": "XIA-Vacuum",
+    "name": "Xiaomi Truclean W20 Wet Dry Vacuum UK",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
     "familyId": "xiaomi-xiaomi-truclean-w20-wet-dry-vacuum",
-    "familyName": "Xiaomi Truclean W20 Wet Dry Vacuum",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Truclean W20 Wet Dry Vacuum"
   },
   {
-    "id": "xiaomi-6932554461645",
     "brand": "Xiaomi",
-    "name": "Mijia Vacuum Cleaner 4 C UK - 78150",
-    "ean": "6932554461645",
-    "sourceCategory": "XIA-Vacuum",
+    "name": "Mijia Vacuum Cleaner 4 C UK",
     "group": "لوازم خانه",
     "category": "جاروبرقی و جارو شارژی",
     "familyId": "xiaomi-mijia-vacuum-cleaner-4-c",
-    "familyName": "Mijia Vacuum Cleaner 4 C",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Vacuum Cleaner 4 C"
   },
   {
-    "id": "xiaomi-6934177784859",
     "brand": "Xiaomi",
-    "name": "Xiaomi 65W GaN Charger (Type-A + Type-C) UK 40095",
-    "ean": "6934177784859",
-    "sourceCategory": "XIA-Type",
+    "name": "Xiaomi 65W GaN Charger (Type-A + Type-C) UK",
     "group": "ابزار و لوازم جانبی",
     "category": "شارژر و برق‌رسانی",
     "familyId": "xiaomi-xiaomi-65w-gan-charger",
-    "familyName": "Xiaomi 65W GaN Charger",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi 65W GaN Charger"
   },
   {
-    "id": "xiaomi-6941948707115",
     "brand": "Xiaomi",
     "name": "XIAOMI 4K TV STICK OB6-UK",
-    "ean": "6941948707115",
-    "sourceCategory": "XIA-TV Stick",
     "group": "دیجیتال و سرگرمی",
     "category": "استریمینگ و TV Stick",
     "familyId": "xiaomi-xiaomi-4k-tv-stick-ob6",
-    "familyName": "XIAOMI 4K TV STICK OB6",
-    "playbookStatus": "pending"
+    "familyName": "XIAOMI 4K TV STICK OB6"
   },
   {
-    "id": "xiaomi-6941948708297",
     "brand": "Xiaomi",
     "name": "Xiaomi TV Stick 2K",
-    "ean": "6941948708297",
-    "sourceCategory": "XIA-TV Stick",
     "group": "دیجیتال و سرگرمی",
     "category": "استریمینگ و TV Stick",
     "familyId": "xiaomi-tv-stick-2k",
-    "familyName": "Xiaomi TV Stick 2K",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi TV Stick 2K"
   },
   {
-    "id": "xiaomi-6941948707108",
     "brand": "Xiaomi",
     "name": "Xiaomi 4K TV STICK OB6-EU",
-    "ean": "6941948707108",
-    "sourceCategory": "XIA-TV Stick",
     "group": "دیجیتال و سرگرمی",
     "category": "استریمینگ و TV Stick",
     "familyId": "xiaomi-xiaomi-4k-tv-stick-ob6",
-    "familyName": "Xiaomi 4K TV STICK OB6",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi 4K TV STICK OB6"
   },
   {
-    "id": "xiaomi-6941948704923",
     "brand": "Xiaomi",
     "name": "Xiaomi TV Box S (3rd Gen) UK",
-    "ean": "6941948704923",
-    "sourceCategory": "XIA-TV BOX",
     "group": "دیجیتال و سرگرمی",
     "category": "TV Box و پخش‌کننده",
     "familyId": "xiaomi-tv-box-s-3rd-gen",
-    "familyName": "Xiaomi TV Box S (3rd Gen)",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi TV Box S (3rd Gen)"
   },
   {
-    "id": "xiaomi-6941948704916",
     "brand": "Xiaomi",
-    "name": "Xiaomi TV Box S (3rd Gen)  EU",
-    "ean": "6941948704916",
-    "sourceCategory": "XIA-TV BOX",
+    "name": "Xiaomi TV Box S (3rd Gen) EU",
     "group": "دیجیتال و سرگرمی",
     "category": "TV Box و پخش‌کننده",
     "familyId": "xiaomi-tv-box-s-3rd-gen",
-    "familyName": "Xiaomi TV Box S (3rd Gen)",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi TV Box S (3rd Gen)"
   },
   {
-    "id": "xiaomi-63963",
     "brand": "Xiaomi",
-    "name": "Xiaomi TV A Pro 32\" 2026 63963",
-    "ean": "63963",
-    "sourceCategory": "XIA-TV",
+    "name": "Xiaomi TV A Pro 32\" 2026",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
     "familyId": "xiaomi-tv-a-pro-32-2026",
-    "familyName": "Xiaomi TV A Pro 32 (2026)",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi TV A Pro 32 (2026)"
   },
   {
-    "id": "xiaomi-6941948705029",
     "brand": "Xiaomi",
-    "name": "Xiaomi TV A Pro 75 2026 63729",
-    "ean": "6941948705029",
-    "sourceCategory": "XIA-TV",
+    "name": "Xiaomi TV A Pro 75 2026",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
     "familyId": "xiaomi-xiaomi-tv-a-pro-75-2026",
-    "familyName": "Xiaomi TV A Pro 75 2026",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi TV A Pro 75 2026"
   },
   {
-    "id": "xiaomi-6941948703834",
     "brand": "Xiaomi",
     "name": "Xiaomi TV Max 100 2025",
-    "ean": "6941948703834",
-    "sourceCategory": "XIA-TV",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
     "familyId": "xiaomi-tv-max-100-2025",
-    "familyName": "Xiaomi TV Max 100 (2025)",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi TV Max 100 (2025)"
   },
   {
-    "id": "xiaomi-70448",
     "brand": "Xiaomi",
-    "name": "Xiaomi TV S Mini LED 55 2026 70448",
-    "ean": "70448",
-    "sourceCategory": "XIA-TV",
+    "name": "Xiaomi TV S Mini LED 55 2026",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
     "familyId": "xiaomi-tv-s-mini-led-2026",
-    "familyName": "Xiaomi TV S Mini LED 2026",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi TV S Mini LED 2026"
   },
   {
-    "id": "xiaomi-70472",
     "brand": "Xiaomi",
-    "name": "Xiaomi TV S Mini LED 65 2026 70472",
-    "ean": "70472",
-    "sourceCategory": "XIA-TV",
+    "name": "Xiaomi TV S Mini LED 65 2026",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
     "familyId": "xiaomi-tv-s-mini-led-2026",
-    "familyName": "Xiaomi TV S Mini LED 2026",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi TV S Mini LED 2026"
   },
   {
-    "id": "xiaomi-6941948708730",
     "brand": "Xiaomi",
-    "name": "Xiaomi TV S Mini LED 75 2026 70490",
-    "ean": "6941948708730",
-    "sourceCategory": "XIA-TV",
+    "name": "Xiaomi TV S Mini LED 75 2026",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
     "familyId": "xiaomi-tv-s-mini-led-2026",
-    "familyName": "Xiaomi TV S Mini LED 2026",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi TV S Mini LED 2026"
   },
   {
-    "id": "xiaomi-6941948708822",
     "brand": "Xiaomi",
-    "name": "Xiaomi TV S Mini LED 85 2026 70508",
-    "ean": "6941948708822",
-    "sourceCategory": "XIA-TV",
+    "name": "Xiaomi TV S Mini LED 85 2026",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
     "familyId": "xiaomi-tv-s-mini-led-2026",
-    "familyName": "Xiaomi TV S Mini LED 2026",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi TV S Mini LED 2026"
   },
   {
-    "id": "xiaomi-64100",
     "brand": "Xiaomi",
     "name": "Xiaomi TV A 43U 2026",
-    "ean": "64100",
-    "sourceCategory": "XIA-TV",
     "group": "دیجیتال و سرگرمی",
     "category": "تلویزیون",
     "familyId": "xiaomi-tv-a-43-2026",
-    "familyName": "Xiaomi TV A 43 (2026)",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi TV A 43 (2026)"
   },
   {
-    "id": "xiaomi-6941812751978",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Electric Toothbrush T501 Replacement Heads(White Pro) (Dark Gray)-50963",
-    "ean": "6941812751978",
-    "sourceCategory": "XIA-Toothbrush",
+    "name": "Xiaomi Smart Electric Toothbrush T501 Replacement Heads(White Pro) (Dark Gray)",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "بهداشت دهان و دندان",
     "familyId": "xiaomi-xiaomi-smart-electric-toothbrush-t501-replacemen",
-    "familyName": "Xiaomi Smart Electric Toothbrush T501 Replacement Heads",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Electric Toothbrush T501 Replacement Heads"
   },
   {
-    "id": "xiaomi-6932554436070",
     "brand": "Xiaomi",
-    "name": "Xiaomi Oscillation Electric Toothbrush Pro GL (purple) 66113",
-    "ean": "6932554436070",
-    "sourceCategory": "XIA-Toothbrush",
+    "name": "Xiaomi Oscillation Electric Toothbrush Pro GL (purple)",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "بهداشت دهان و دندان",
     "familyId": "xiaomi-xiaomi-oscillation-electric-toothbrush-pro",
-    "familyName": "Xiaomi Oscillation Electric Toothbrush Pro",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Oscillation Electric Toothbrush Pro"
   },
   {
-    "id": "xiaomi-6941812745427",
     "brand": "Xiaomi",
-    "name": "Xiaomi Electric Toothbrush T302 (Dark Blue)-50058",
-    "ean": "6941812745427",
-    "sourceCategory": "XIA-Toothbrush",
+    "name": "Xiaomi Electric Toothbrush T302 (Dark Blue)",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "بهداشت دهان و دندان",
     "familyId": "xiaomi-xiaomi-electric-toothbrush-t302",
-    "familyName": "Xiaomi Electric Toothbrush T302",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Electric Toothbrush T302"
   },
   {
-    "id": "xiaomi-6932554450502",
     "brand": "Xiaomi",
     "name": "Mijia Smart Servo-oscillation Electric Toothbrush Pro GL White",
-    "ean": "6932554450502",
-    "sourceCategory": "XIA-Toothbrush",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "بهداشت دهان و دندان",
     "familyId": "xiaomi-mijia-smart-servo-oscillation-electric-toothbrus",
-    "familyName": "Mijia Smart Servo-oscillation Electric Toothbrush Pro",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Smart Servo-oscillation Electric Toothbrush Pro"
   },
   {
-    "id": "xiaomi-6932554450489",
     "brand": "Xiaomi",
     "name": "Mijia Smart Servo-oscillation Electric Toothbrush Pro GL Blue",
-    "ean": "6932554450489",
-    "sourceCategory": "XIA-Toothbrush",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "بهداشت دهان و دندان",
     "familyId": "xiaomi-mijia-smart-servo-oscillation-electric-toothbrus",
-    "familyName": "Mijia Smart Servo-oscillation Electric Toothbrush Pro",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Smart Servo-oscillation Electric Toothbrush Pro"
   },
   {
-    "id": "xiaomi-6934177717024",
     "brand": "Xiaomi",
     "name": "Mi Cordless Screwdriver",
-    "ean": "6934177717024",
-    "sourceCategory": "XIA-Tools",
     "group": "ابزار و لوازم جانبی",
     "category": "ابزار و تعمیرات",
     "familyId": "xiaomi-mi-cordless-screwdriver",
-    "familyName": "Mi Cordless Screwdriver",
-    "playbookStatus": "pending"
+    "familyName": "Mi Cordless Screwdriver"
   },
   {
-    "id": "xiaomi-6934177726361",
     "brand": "Xiaomi",
-    "name": "Mi 16-in-1 Ratchet Screwdriver 30436",
-    "ean": "6934177726361",
-    "sourceCategory": "XIA-Tools",
+    "name": "Mi 16-in-1 Ratchet Screwdriver",
     "group": "ابزار و لوازم جانبی",
     "category": "ابزار و تعمیرات",
     "familyId": "xiaomi-mi-16-in-1-ratchet-screwdriver",
-    "familyName": "Mi 16-in-1 Ratchet Screwdriver",
-    "playbookStatus": "pending"
+    "familyName": "Mi 16-in-1 Ratchet Screwdriver"
   },
   {
-    "id": "xiaomi-6934177756474",
     "brand": "Xiaomi",
-    "name": "Xiaomi Electric Precision Screwdriver -Grey- 36013",
-    "ean": "6934177756474",
-    "sourceCategory": "XIA-Tools",
+    "name": "Xiaomi Electric Precision Screwdriver -Grey",
     "group": "ابزار و لوازم جانبی",
     "category": "ابزار و تعمیرات",
     "familyId": "xiaomi-xiaomi-electric-precision-screwdriver",
-    "familyName": "Xiaomi Electric Precision Screwdriver",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Electric Precision Screwdriver"
   },
   {
-    "id": "xiaomi-6941812726792",
     "brand": "Xiaomi",
-    "name": "Mi LCD Writing Tablet 13.5\" (Color Edition)-47303",
-    "ean": "6941812726792",
-    "sourceCategory": "XIA-Tablet",
+    "name": "Mi LCD Writing Tablet 13.5\" (Color Edition)",
     "group": "ابزار و لوازم جانبی",
     "category": "لوازم نوشتاری و دیجیتال",
     "familyId": "xiaomi-mi-lcd-writing-tablet-13-5",
-    "familyName": "Mi LCD Writing Tablet 13.5\"",
-    "playbookStatus": "pending"
+    "familyName": "Mi LCD Writing Tablet 13.5\""
   },
   {
-    "id": "xiaomi-6934177710834",
     "brand": "Xiaomi",
-    "name": "Mi Wireless Switch -23952",
-    "ean": "6934177710834",
-    "sourceCategory": "XIA-Switch",
+    "name": "Mi Wireless Switch",
     "group": "خانه هوشمند و روشنایی",
     "category": "کنترل خانه هوشمند",
     "familyId": "xiaomi-mi-wireless-switch",
-    "familyName": "Mi Wireless Switch",
-    "playbookStatus": "pending"
+    "familyName": "Mi Wireless Switch"
   },
   {
-    "id": "xiaomi-6941812796696",
     "brand": "Xiaomi",
-    "name": "Xiaomi Handheld Steam Iron EK 58380",
-    "ean": "6941812796696",
-    "sourceCategory": "XIA-Steam",
+    "name": "Xiaomi Handheld Steam Iron EK",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
     "familyId": "xiaomi-xiaomi-handheld-steam-iron-ek",
-    "familyName": "Xiaomi Handheld Steam Iron EK",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Handheld Steam Iron EK"
   },
   {
-    "id": "xiaomi-6932554404086",
     "brand": "Xiaomi",
-    "name": "Xiaomi Sport Water Bottle-61337",
-    "ean": "6932554404086",
-    "sourceCategory": "XIA-Sport",
+    "name": "Xiaomi Sport Water Bottle",
     "group": "سفر، حرکت و فضای باز",
     "category": "ورزش و نوشیدنی",
     "familyId": "xiaomi-xiaomi-sport-water-bottle",
-    "familyName": "Xiaomi Sport Water Bottle",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Sport Water Bottle"
   },
   {
-    "id": "xiaomi-6941812708361",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Jump Rope-44578",
-    "ean": "6941812708361",
-    "sourceCategory": "XIA-Sport",
+    "name": "Xiaomi Smart Jump Rope",
     "group": "سفر، حرکت و فضای باز",
     "category": "ورزش و نوشیدنی",
     "familyId": "xiaomi-xiaomi-smart-jump-rope",
-    "familyName": "Xiaomi Smart Jump Rope",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Jump Rope"
   },
   {
-    "id": "xiaomi-6941812776933",
     "brand": "Xiaomi",
-    "name": "Xiaomi Straw Mug 60321",
-    "ean": "6941812776933",
-    "sourceCategory": "XIA-Sport",
+    "name": "Xiaomi Straw Mug",
     "group": "سفر، حرکت و فضای باز",
     "category": "ورزش و نوشیدنی",
     "familyId": "xiaomi-xiaomi-straw-mug",
-    "familyName": "Xiaomi Straw Mug",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Straw Mug"
   },
   {
-    "id": "xiaomi-6941948709164",
     "brand": "Xiaomi",
     "name": "Xiaomi Sound Outdoor S29H-GL -Gold",
-    "ean": "6941948709164",
-    "sourceCategory": "XIA-Speaker",
     "group": "دیجیتال و سرگرمی",
     "category": "اسپیکر",
     "familyId": "xiaomi-sound-outdoor",
-    "familyName": "Xiaomi Sound Outdoor",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Sound Outdoor"
   },
   {
-    "id": "xiaomi-6934177789281",
     "brand": "Xiaomi",
     "name": "Xiaomi Smart Speaker Lite",
-    "ean": "6934177789281",
-    "sourceCategory": "XIA-Speaker",
     "group": "دیجیتال و سرگرمی",
     "category": "اسپیکر",
     "familyId": "xiaomi-xiaomi-smart-speaker-lite",
-    "familyName": "Xiaomi Smart Speaker Lite",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Speaker Lite"
   },
   {
-    "id": "xiaomi-6941948702042",
     "brand": "Xiaomi",
     "name": "S29D Xiaomi Sound Outdoor 30W (Blue)",
-    "ean": "6941948702042",
-    "sourceCategory": "XIA-Speaker",
     "group": "دیجیتال و سرگرمی",
     "category": "اسپیکر",
     "familyId": "xiaomi-sound-outdoor",
-    "familyName": "Xiaomi Sound Outdoor",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Sound Outdoor"
   },
   {
-    "id": "xiaomi-6934177723179",
     "brand": "Xiaomi",
-    "name": "Mi Automatic Foaming Soap Dispenser-29349",
-    "ean": "6934177723179",
-    "sourceCategory": "XIA-Soap",
+    "name": "Mi Automatic Foaming Soap Dispenser",
     "group": "لوازم خانه",
     "category": "بهداشت و نظافت خانگی",
     "familyId": "xiaomi-mi-automatic-foaming-soap-dispenser",
-    "familyName": "Mi Automatic Foaming Soap Dispenser",
-    "playbookStatus": "pending"
+    "familyName": "Mi Automatic Foaming Soap Dispenser"
   },
   {
-    "id": "xiaomi-6941812737996",
     "brand": "Xiaomi",
-    "name": "Xiaomi Automatic Soap Dispenser (Blue) -59631",
-    "ean": "6941812737996",
-    "sourceCategory": "XIA-Soap",
+    "name": "Xiaomi Automatic Soap Dispenser (Blue)",
     "group": "لوازم خانه",
     "category": "بهداشت و نظافت خانگی",
     "familyId": "xiaomi-xiaomi-automatic-soap-dispenser",
-    "familyName": "Xiaomi Automatic Soap Dispenser",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Automatic Soap Dispenser"
   },
   {
-    "id": "xiaomi-6941812754450",
     "brand": "Xiaomi",
-    "name": "Xiaomi Automatic Soap Dispenser (Pink) - 59493",
-    "ean": "6941812754450",
-    "sourceCategory": "XIA-Soap",
+    "name": "Xiaomi Automatic Soap Dispenser (Pink)",
     "group": "لوازم خانه",
     "category": "بهداشت و نظافت خانگی",
     "familyId": "xiaomi-xiaomi-automatic-soap-dispenser",
-    "familyName": "Xiaomi Automatic Soap Dispenser",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Automatic Soap Dispenser"
   },
   {
-    "id": "xiaomi-6932554469870",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Camera C201 71380",
-    "ean": "6932554469870",
-    "sourceCategory": "XIA-Smart",
+    "name": "Xiaomi Smart Camera C201",
     "group": "خانه هوشمند و روشنایی",
     "category": "خانه هوشمند",
     "familyId": "xiaomi-camera-c201",
-    "familyName": "Xiaomi Smart Camera C201",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Camera C201"
   },
   {
-    "id": "xiaomi-6941812718599",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Doorbell 3S 46068",
-    "ean": "6941812718599",
-    "sourceCategory": "XIA-Smart",
+    "name": "Xiaomi Smart Doorbell 3S",
     "group": "خانه هوشمند و روشنایی",
     "category": "خانه هوشمند",
     "familyId": "xiaomi-xiaomi-smart-doorbell-3s",
-    "familyName": "Xiaomi Smart Doorbell 3S",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Doorbell 3S"
   },
   {
-    "id": "xiaomi-6941812788134",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Pet Fountain 2 -60137",
-    "ean": "6941812788134",
-    "sourceCategory": "XIA-Smart",
+    "name": "Xiaomi Smart Pet Fountain 2",
     "group": "خانه هوشمند و روشنایی",
     "category": "خانه هوشمند",
     "familyId": "xiaomi-xiaomi-smart-pet-fountain-2",
-    "familyName": "Xiaomi Smart Pet Fountain 2",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Pet Fountain 2"
   },
   {
-    "id": "xiaomi-6941812736654",
     "brand": "Xiaomi",
-    "name": "Xiaomi Electric Shaver S301 48654",
-    "ean": "6941812736654",
-    "sourceCategory": "XIA-Shaver",
+    "name": "Xiaomi Electric Shaver S301",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "اصلاح و مراقبت شخصی",
     "familyId": "xiaomi-xiaomi-electric-shaver-s301",
-    "familyName": "Xiaomi Electric Shaver S301",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Electric Shaver S301"
   },
   {
-    "id": "xiaomi-6941812736616",
     "brand": "Xiaomi",
-    "name": "Xiaomi Electric Shaver S101 48658",
-    "ean": "6941812736616",
-    "sourceCategory": "XIA-Shaver",
+    "name": "Xiaomi Electric Shaver S101",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "اصلاح و مراقبت شخصی",
     "familyId": "xiaomi-xiaomi-electric-shaver-s101",
-    "familyName": "Xiaomi Electric Shaver S101",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Electric Shaver S101"
   },
   {
-    "id": "xiaomi-6932554422271",
     "brand": "Xiaomi",
-    "name": "Mijia Electric Shaver Pro Portable (Silver) - 77873",
-    "ean": "6932554422271",
-    "sourceCategory": "XIA-Shaver",
+    "name": "Mijia Electric Shaver Pro Portable (Silver)",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "اصلاح و مراقبت شخصی",
     "familyId": "xiaomi-mijia-electric-shaver-pro-portable",
-    "familyName": "Mijia Electric Shaver Pro Portable",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Electric Shaver Pro Portable"
   },
   {
-    "id": "xiaomi-6932554422264",
     "brand": "Xiaomi",
-    "name": "Mijia Electric Shaver Pro Portable (Blue) - 77871",
-    "ean": "6932554422264",
-    "sourceCategory": "XIA-Shaver",
+    "name": "Mijia Electric Shaver Pro Portable (Blue)",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "اصلاح و مراقبت شخصی",
     "familyId": "xiaomi-mijia-electric-shaver-pro-portable",
-    "familyName": "Mijia Electric Shaver Pro Portable",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Electric Shaver Pro Portable"
   },
   {
-    "id": "xiaomi-6932554440596",
     "brand": "Xiaomi",
-    "name": "Xiaomi Zoom Floor Selfie Stick Tripod 62\" 66779",
-    "ean": "6932554440596",
-    "sourceCategory": "XIA-Selfie",
+    "name": "Xiaomi Zoom Floor Selfie Stick Tripod 62\"",
     "group": "دیجیتال و سرگرمی",
     "category": "عکاسی و تولید محتوا",
     "familyId": "xiaomi-xiaomi-zoom-floor-selfie-stick-tripod-62",
-    "familyName": "Xiaomi Zoom Floor Selfie Stick Tripod 62\"",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Zoom Floor Selfie Stick Tripod 62\""
   },
   {
-    "id": "xiaomi-6932554440435",
     "brand": "Xiaomi",
-    "name": "Xiaomi Selfie Stick Tripod Mini 66759",
-    "ean": "6932554440435",
-    "sourceCategory": "XIA-Selfie",
+    "name": "Xiaomi Selfie Stick Tripod Mini",
     "group": "دیجیتال و سرگرمی",
     "category": "عکاسی و تولید محتوا",
     "familyId": "xiaomi-xiaomi-selfie-stick-tripod-mini",
-    "familyName": "Xiaomi Selfie Stick Tripod Mini",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Selfie Stick Tripod Mini"
   },
   {
-    "id": "xiaomi-6932554486112",
     "brand": "Xiaomi",
-    "name": "Xiaomi Electric Scooter Fast Charger 2 73470",
-    "ean": "6932554486112",
-    "sourceCategory": "XIA-SCOOTERS-C",
+    "name": "Xiaomi Electric Scooter Fast Charger 2",
     "group": "سفر، حرکت و فضای باز",
     "category": "لوازم جانبی اسکوتر",
     "familyId": "xiaomi-xiaomi-electric-scooter-fast-charger-2",
-    "familyName": "Xiaomi Electric Scooter Fast Charger 2",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Electric Scooter Fast Charger 2"
   },
   {
-    "id": "xiaomi-6932554437107",
     "brand": "Xiaomi",
-    "name": "Xiaomi Electric Scooter 5 Plus GL 66227",
-    "ean": "6932554437107",
-    "sourceCategory": "XIA-SCOOTERS",
+    "name": "Xiaomi Electric Scooter 5 Plus GL",
     "group": "سفر، حرکت و فضای باز",
     "category": "اسکوتر برقی",
     "familyId": "xiaomi-xiaomi-electric-scooter-5-plus",
-    "familyName": "Xiaomi Electric Scooter 5 Plus",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Electric Scooter 5 Plus"
   },
   {
-    "id": "xiaomi-6934177714573",
     "brand": "Xiaomi",
-    "name": "Mi Electric Scooter Essential Black-25702-2025",
-    "ean": "6934177714573",
-    "sourceCategory": "XIA-SCOOTERS",
+    "name": "Mi Electric Scooter Essential Black-2025",
     "group": "سفر، حرکت و فضای باز",
     "category": "اسکوتر برقی",
     "familyId": "xiaomi-mi-electric-scooter-essential-25702",
-    "familyName": "Mi Electric Scooter Essential -25702",
-    "playbookStatus": "pending"
+    "familyName": "Mi Electric Scooter Essential"
   },
   {
-    "id": "xiaomi-6941812705537",
     "brand": "Xiaomi",
-    "name": "Mi Smart Scale S200 (White) 59203",
-    "ean": "6941812705537",
-    "sourceCategory": "XIA-Scale",
+    "name": "Mi Smart Scale S200 (White)",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ترازو و پایش سلامت",
     "familyId": "xiaomi-mi-smart-scale-s200",
-    "familyName": "Mi Smart Scale S200",
-    "playbookStatus": "pending"
+    "familyName": "Mi Smart Scale S200"
   },
   {
-    "id": "xiaomi-6941812707012",
     "brand": "Xiaomi",
-    "name": "Mi Smart Scale S200 (Dark Grey) 59212",
-    "ean": "6941812707012",
-    "sourceCategory": "XIA-Scale",
+    "name": "Mi Smart Scale S200 (Dark Grey)",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ترازو و پایش سلامت",
     "familyId": "xiaomi-mi-smart-scale-s200",
-    "familyName": "Mi Smart Scale S200",
-    "playbookStatus": "pending"
+    "familyName": "Mi Smart Scale S200"
   },
   {
-    "id": "xiaomi-6932554432485",
     "brand": "Xiaomi",
-    "name": "Xiaomi Self-Install Smart Lock EU 65462",
-    "ean": "6932554432485",
-    "sourceCategory": "XIA-S.LOCK",
+    "name": "Xiaomi Self-Install Smart Lock EU",
     "group": "خانه هوشمند و روشنایی",
     "category": "قفل هوشمند",
     "familyId": "xiaomi-xiaomi-self-install-smart-lock",
-    "familyName": "Xiaomi Self-Install Smart Lock",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Self-Install Smart Lock"
   },
   {
-    "id": "xiaomi-6932554440909",
     "brand": "Xiaomi",
-    "name": "Xiaomi Robot Vacuum S40 UK 66891",
-    "ean": "6932554440909",
-    "sourceCategory": "XIA-Robot Vacuum",
+    "name": "Xiaomi Robot Vacuum S40 UK",
     "group": "لوازم خانه",
     "category": "جارو رباتیک",
     "familyId": "xiaomi-robot-vacuum-s40",
-    "familyName": "Xiaomi Robot Vacuum S40",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Robot Vacuum S40"
   },
   {
-    "id": "xiaomi-6932554440893",
     "brand": "Xiaomi",
-    "name": "Xiaomi Robot Vacuum S40 EU 66892",
-    "ean": "6932554440893",
-    "sourceCategory": "XIA-Robot Vacuum",
+    "name": "Xiaomi Robot Vacuum S40 EU",
     "group": "لوازم خانه",
     "category": "جارو رباتیک",
     "familyId": "xiaomi-robot-vacuum-s40",
-    "familyName": "Xiaomi Robot Vacuum S40",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Robot Vacuum S40"
   },
   {
-    "id": "xiaomi-6932554487706",
     "brand": "Xiaomi",
-    "name": "Xiaomi Robot Vacuum 6Pro EU 73704",
-    "ean": "6932554487706",
-    "sourceCategory": "XIA-Robot Vacuum",
+    "name": "Xiaomi Robot Vacuum 6Pro EU",
     "group": "لوازم خانه",
     "category": "جارو رباتیک",
     "familyId": "xiaomi-robot-vacuum-6pro",
-    "familyName": "Xiaomi Robot Vacuum 6 Pro",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Robot Vacuum 6 Pro"
   },
   {
-    "id": "xiaomi-6932554446925",
     "brand": "Xiaomi",
-    "name": "Xiaomi Robot Vacuum H50 Pro UK - White -67950",
-    "ean": "6932554446925",
-    "sourceCategory": "XIA-Robot Vacuum",
+    "name": "Xiaomi Robot Vacuum H50 Pro UK - White",
     "group": "لوازم خانه",
     "category": "جارو رباتیک",
     "familyId": "xiaomi-robot-vacuum-h50-pro",
-    "familyName": "Xiaomi Robot Vacuum H50 Pro",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Robot Vacuum H50 Pro"
   },
   {
-    "id": "xiaomi-6932554494889",
     "brand": "Xiaomi",
-    "name": "Xiaomi Robot Vacuum 6 UK 74634",
-    "ean": "6932554494889",
-    "sourceCategory": "XIA-Robot Vacuum",
+    "name": "Xiaomi Robot Vacuum 6 UK",
     "group": "لوازم خانه",
     "category": "جارو رباتیک",
     "familyId": "xiaomi-robot-vacuum-6",
-    "familyName": "Xiaomi Robot Vacuum 6",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Robot Vacuum 6"
   },
   {
-    "id": "xiaomi-6932554487713",
     "brand": "Xiaomi",
-    "name": "Xiaomi Robot Vacuum 6Pro UK - 73703",
-    "ean": "6932554487713",
-    "sourceCategory": "XIA-Robot Vacuum",
+    "name": "Xiaomi Robot Vacuum 6Pro UK",
     "group": "لوازم خانه",
     "category": "جارو رباتیک",
     "familyId": "xiaomi-robot-vacuum-6pro",
-    "familyName": "Xiaomi Robot Vacuum 6 Pro",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Robot Vacuum 6 Pro"
   },
   {
-    "id": "xiaomi-6941812758489",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Multifunctional Rice Cooker UK 52777",
-    "ean": "6941812758489",
-    "sourceCategory": "XIA-Rice Cooker",
+    "name": "Xiaomi Smart Multifunctional Rice Cooker UK",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
     "familyId": "xiaomi-xiaomi-smart-multifunctional-rice-cooker",
-    "familyName": "Xiaomi Smart Multifunctional Rice Cooker",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Multifunctional Rice Cooker"
   },
   {
-    "id": "xiaomi-6932554439675",
     "brand": "Xiaomi",
-    "name": "Xiaomi Portable Photo Printer Pro 66646",
-    "ean": "6932554439675",
-    "sourceCategory": "XIA-Photo",
+    "name": "Xiaomi Portable Photo Printer Pro",
     "group": "دیجیتال و سرگرمی",
     "category": "عکاسی و چاپ همراه",
     "familyId": "xiaomi-xiaomi-portable-photo-printer-pro",
-    "familyName": "Xiaomi Portable Photo Printer Pro",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Portable Photo Printer Pro"
   },
   {
-    "id": "xiaomi-6941812792421",
     "brand": "Xiaomi",
-    "name": "Xiaomi Gaming Mouse Lite GL 57884",
-    "ean": "6941812792421",
-    "sourceCategory": "XIA-Mouse",
+    "name": "Xiaomi Gaming Mouse Lite GL",
     "group": "دیجیتال و سرگرمی",
     "category": "ماوس و لوازم جانبی کامپیوتر",
     "familyId": "xiaomi-xiaomi-gaming-mouse-lite",
-    "familyName": "Xiaomi Gaming Mouse Lite",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Gaming Mouse Lite"
   },
   {
-    "id": "xiaomi-6941812746042",
     "brand": "Xiaomi",
-    "name": "Xiaomi Wireless Mouse Comfort Edition (Black)-59628",
-    "ean": "6941812746042",
-    "sourceCategory": "XIA-Mouse",
+    "name": "Xiaomi Wireless Mouse Comfort Edition (Black)",
     "group": "دیجیتال و سرگرمی",
     "category": "ماوس و لوازم جانبی کامپیوتر",
     "familyId": "xiaomi-xiaomi-wireless-mouse-comfort-edition",
-    "familyName": "Xiaomi Wireless Mouse Comfort Edition",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Wireless Mouse Comfort Edition"
   },
   {
-    "id": "xiaomi-6941812792834",
     "brand": "Xiaomi",
-    "name": "Xiaomi Wireless Mouse 3 Black GL 57944",
-    "ean": "6941812792834",
-    "sourceCategory": "XIA-Mouse",
+    "name": "Xiaomi Wireless Mouse 3 Black GL",
     "group": "دیجیتال و سرگرمی",
     "category": "ماوس و لوازم جانبی کامپیوتر",
     "familyId": "xiaomi-xiaomi-wireless-mouse-3",
-    "familyName": "Xiaomi Wireless Mouse 3",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Wireless Mouse 3"
   },
   {
-    "id": "xiaomi-6941812792827",
     "brand": "Xiaomi",
-    "name": "Xiaomi Wireless Mouse 3 Blue GL 57945",
-    "ean": "6941812792827",
-    "sourceCategory": "XIA-Mouse",
+    "name": "Xiaomi Wireless Mouse 3 Blue GL",
     "group": "دیجیتال و سرگرمی",
     "category": "ماوس و لوازم جانبی کامپیوتر",
     "familyId": "xiaomi-xiaomi-wireless-mouse-3",
-    "familyName": "Xiaomi Wireless Mouse 3",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Wireless Mouse 3"
   },
   {
-    "id": "xiaomi-6941812792841",
     "brand": "Xiaomi",
-    "name": "Xiaomi Wireless Mouse 3 White GL 57943",
-    "ean": "6941812792841",
-    "sourceCategory": "XIA-Mouse",
+    "name": "Xiaomi Wireless Mouse 3 White GL",
     "group": "دیجیتال و سرگرمی",
     "category": "ماوس و لوازم جانبی کامپیوتر",
     "familyId": "xiaomi-xiaomi-wireless-mouse-3",
-    "familyName": "Xiaomi Wireless Mouse 3",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Wireless Mouse 3"
   },
   {
-    "id": "xiaomi-6941812755549",
     "brand": "Xiaomi",
-    "name": "Xiaomi Wireless Mouse Comfort Edition (White)-59623",
-    "ean": "6941812755549",
-    "sourceCategory": "XIA-Mouse",
+    "name": "Xiaomi Wireless Mouse Comfort Edition (White)",
     "group": "دیجیتال و سرگرمی",
     "category": "ماوس و لوازم جانبی کامپیوتر",
     "familyId": "xiaomi-xiaomi-wireless-mouse-comfort-edition",
-    "familyName": "Xiaomi Wireless Mouse Comfort Edition",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Wireless Mouse Comfort Edition"
   },
   {
-    "id": "xiaomi-57449",
     "brand": "Xiaomi",
     "name": "Xiaomi Mini LED Gaming Monitor G Pro 27i EU",
-    "ean": "57449",
-    "sourceCategory": "XIA-Montier",
     "group": "دیجیتال و سرگرمی",
     "category": "مانیتور",
     "familyId": "xiaomi-xiaomi-mini-led-gaming-monitor-g-pro-27i",
-    "familyName": "Xiaomi Mini LED Gaming Monitor G Pro 27i",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Mini LED Gaming Monitor G Pro 27i"
   },
   {
-    "id": "xiaomi-6941812758038",
     "brand": "Xiaomi",
-    "name": "Xiaomi Massage Gun mini 2 GL 60074",
-    "ean": "6941812758038",
-    "sourceCategory": "XIA-Massage",
+    "name": "Xiaomi Massage Gun mini 2 GL",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "ماساژ و ریکاوری",
     "familyId": "xiaomi-xiaomi-massage-gun-mini-2",
-    "familyName": "Xiaomi Massage Gun mini 2",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Massage Gun mini 2"
   },
   {
-    "id": "xiaomi-6941812785904",
     "brand": "Xiaomi",
-    "name": "Xiaomi Luggage Classic Pro 24\" (Grey) 56889",
-    "ean": "6941812785904",
-    "sourceCategory": "XIA-Luggage",
+    "name": "Xiaomi Luggage Classic Pro 24\" (Grey)",
     "group": "سفر، حرکت و فضای باز",
     "category": "چمدان و سفر",
     "familyId": "xiaomi-xiaomi-luggage-classic-pro-24",
-    "familyName": "Xiaomi Luggage Classic Pro 24\"",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Luggage Classic Pro 24\""
   },
   {
-    "id": "xiaomi-6941812785881",
     "brand": "Xiaomi",
-    "name": "Xiaomi Luggage Classic Pro 24\" (Black) 56890",
-    "ean": "6941812785881",
-    "sourceCategory": "XIA-Luggage",
+    "name": "Xiaomi Luggage Classic Pro 24\" (Black)",
     "group": "سفر، حرکت و فضای باز",
     "category": "چمدان و سفر",
     "familyId": "xiaomi-xiaomi-luggage-classic-pro-24",
-    "familyName": "Xiaomi Luggage Classic Pro 24\"",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Luggage Classic Pro 24\""
   },
   {
-    "id": "xiaomi-6941812785843",
     "brand": "Xiaomi",
-    "name": "Xiaomi Luggage Classic Pro 20\" (Grey) 56871",
-    "ean": "6941812785843",
-    "sourceCategory": "XIA-Luggage",
+    "name": "Xiaomi Luggage Classic Pro 20\" (Grey)",
     "group": "سفر، حرکت و فضای باز",
     "category": "چمدان و سفر",
     "familyId": "xiaomi-xiaomi-luggage-classic-pro-20",
-    "familyName": "Xiaomi Luggage Classic Pro 20\"",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Luggage Classic Pro 20\""
   },
   {
-    "id": "xiaomi-6941812793060",
     "brand": "Xiaomi",
-    "name": "Xiaomi Front Opening Luggage 20\" 57626",
-    "ean": "6941812793060",
-    "sourceCategory": "XIA-Luggage",
+    "name": "Xiaomi Front Opening Luggage 20\"",
     "group": "سفر، حرکت و فضای باز",
     "category": "چمدان و سفر",
     "familyId": "xiaomi-xiaomi-front-opening-luggage-20",
-    "familyName": "Xiaomi Front Opening Luggage 20\"",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Front Opening Luggage 20\""
   },
   {
-    "id": "xiaomi-6941812785898",
     "brand": "Xiaomi",
-    "name": "Xiaomi Luggage Classic Pro 28\" (Black) 56886",
-    "ean": "6941812785898",
-    "sourceCategory": "XIA-Luggage",
+    "name": "Xiaomi Luggage Classic Pro 28\" (Black)",
     "group": "سفر، حرکت و فضای باز",
     "category": "چمدان و سفر",
     "familyId": "xiaomi-xiaomi-luggage-classic-pro-28",
-    "familyName": "Xiaomi Luggage Classic Pro 28\"",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Luggage Classic Pro 28\""
   },
   {
-    "id": "xiaomi-6941812785911",
     "brand": "Xiaomi",
-    "name": "Xiaomi Luggage Classic Pro 28\" (Grey) 56872",
-    "ean": "6941812785911",
-    "sourceCategory": "XIA-Luggage",
+    "name": "Xiaomi Luggage Classic Pro 28\" (Grey)",
     "group": "سفر، حرکت و فضای باز",
     "category": "چمدان و سفر",
     "familyId": "xiaomi-xiaomi-luggage-classic-pro-28",
-    "familyName": "Xiaomi Luggage Classic Pro 28\"",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Luggage Classic Pro 28\""
   },
   {
-    "id": "xiaomi-6932554479695",
     "brand": "Xiaomi",
-    "name": "Mijia Lint Remover 2 GL 72643",
-    "ean": "6932554479695",
-    "sourceCategory": "XIA-Lint",
+    "name": "Mijia Lint Remover 2 GL",
     "group": "لوازم خانه",
     "category": "مراقبت لباس",
     "familyId": "xiaomi-mijia-lint-remover-2",
-    "familyName": "Mijia Lint Remover 2",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Lint Remover 2"
   },
   {
-    "id": "xiaomi-6934177795312",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Lightstrip Pro-41939",
-    "ean": "6934177795312",
-    "sourceCategory": "XIA-LIGHT",
+    "name": "Xiaomi Smart Lightstrip Pro",
     "group": "خانه هوشمند و روشنایی",
     "category": "روشنایی هوشمند",
     "familyId": "xiaomi-xiaomi-smart-lightstrip-pro",
-    "familyName": "Xiaomi Smart Lightstrip Pro",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Lightstrip Pro"
   },
   {
-    "id": "xiaomi-6941812795903",
     "brand": "Xiaomi",
-    "name": "Xiaomi Night Light 3 GL58251",
-    "ean": "6941812795903",
-    "sourceCategory": "XIA-LIGHT",
+    "name": "Xiaomi Night Light 3 GL",
     "group": "خانه هوشمند و روشنایی",
     "category": "روشنایی هوشمند",
     "familyId": "xiaomi-xiaomi-night-light-3-gl58251",
-    "familyName": "Xiaomi Night Light 3 GL58251",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Night Light 3 GL"
   },
   {
-    "id": "xiaomi-6934177761218",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Laser Measure Black -36764",
-    "ean": "6934177761218",
-    "sourceCategory": "XIA-Laser",
+    "name": "Xiaomi Smart Laser Measure Black",
     "group": "ابزار و لوازم جانبی",
     "category": "ابزار اندازه‌گیری",
     "familyId": "xiaomi-xiaomi-smart-laser-measure",
-    "familyName": "Xiaomi Smart Laser Measure",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Laser Measure"
   },
   {
-    "id": "xiaomi-6934177778278",
     "brand": "Xiaomi",
-    "name": "Xiaomi Electric Kettle 2 UK 39192",
-    "ean": "6934177778278",
-    "sourceCategory": "XIA-Kettle",
+    "name": "Xiaomi Electric Kettle 2 UK",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
     "familyId": "xiaomi-xiaomi-electric-kettle-2",
-    "familyName": "Xiaomi Electric Kettle 2",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Electric Kettle 2"
   },
   {
-    "id": "xiaomi-6941812797907",
     "brand": "Xiaomi",
-    "name": "Xiaomi Electric Kettle 2 Lite UK 58528",
-    "ean": "6941812797907",
-    "sourceCategory": "XIA-Kettle",
+    "name": "Xiaomi Electric Kettle 2 Lite UK",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
     "familyId": "xiaomi-xiaomi-electric-kettle-2-lite",
-    "familyName": "Xiaomi Electric Kettle 2 Lite",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Electric Kettle 2 Lite"
   },
   {
-    "id": "xiaomi-6932554419233",
     "brand": "Xiaomi",
-    "name": "Mijia Smart Air Purifier with Humidification Pro EU - 78321",
-    "ean": "6932554419233",
-    "sourceCategory": "XIA-Humidification",
+    "name": "Mijia Smart Air Purifier with Humidification Pro EU",
     "group": "لوازم خانه",
     "category": "تصفیه و رطوبت هوا",
     "familyId": "xiaomi-mijia-smart-air-purifier-with-humidification-pro",
-    "familyName": "Mijia Smart Air Purifier with Humidification Pro",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Smart Air Purifier with Humidification Pro"
   },
   {
-    "id": "xiaomi-6934177756016",
     "brand": "Xiaomi",
-    "name": "Xiaomi Temperature and Humidity Monitor Clock35911",
-    "ean": "6934177756016",
-    "sourceCategory": "XIA-Huimidity",
+    "name": "Xiaomi Temperature and Humidity Monitor Clock",
     "group": "خانه هوشمند و روشنایی",
     "category": "پایش محیط",
     "familyId": "xiaomi-xiaomi-temperature-and-humidity-monitor-clock359",
-    "familyName": "Xiaomi Temperature and Humidity Monitor Clock35911",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Temperature and Humidity Monitor Clock"
   },
   {
-    "id": "xiaomi-6932554487430",
     "brand": "Xiaomi",
-    "name": "REDMI Headphones Neo Obsidian Black 73670",
-    "ean": "6932554487430",
-    "sourceCategory": "XIA-Headphone",
+    "name": "REDMI Headphones Neo Obsidian Black",
     "group": "دیجیتال و سرگرمی",
     "category": "هدفون",
     "familyId": "redmi-headphones-neo",
-    "familyName": "REDMI Headphones Neo",
-    "playbookStatus": "pending"
+    "familyName": "REDMI Headphones Neo"
   },
   {
-    "id": "xiaomi-6932554487461",
     "brand": "Xiaomi",
-    "name": "REDMI Headphones Neo Sand White 73667",
-    "ean": "6932554487461",
-    "sourceCategory": "XIA-Headphone",
+    "name": "REDMI Headphones Neo Sand White",
     "group": "دیجیتال و سرگرمی",
     "category": "هدفون",
     "familyId": "redmi-headphones-neo",
-    "familyName": "REDMI Headphones Neo",
-    "playbookStatus": "pending"
+    "familyName": "REDMI Headphones Neo"
   },
   {
-    "id": "xiaomi-6932554487478",
     "brand": "Xiaomi",
-    "name": "Redmi Headphones Neo Mist Blue 73671",
-    "ean": "6932554487478",
-    "sourceCategory": "XIA-Headphone",
+    "name": "Redmi Headphones Neo Mist Blue",
     "group": "دیجیتال و سرگرمی",
     "category": "هدفون",
     "familyId": "redmi-headphones-neo",
-    "familyName": "REDMI Headphones Neo",
-    "playbookStatus": "pending"
+    "familyName": "REDMI Headphones Neo"
   },
   {
-    "id": "xiaomi-6934177723162",
     "brand": "Xiaomi",
     "name": "Mi x Simpleway Foaming Hand Soap",
-    "ean": "6934177723162",
-    "sourceCategory": "XIA-Hand Soap",
     "group": "لوازم خانه",
     "category": "بهداشت و نظافت خانگی",
     "familyId": "xiaomi-mi-x-simpleway-foaming-hand-soap",
-    "familyName": "Mi x Simpleway Foaming Hand Soap",
-    "playbookStatus": "pending"
+    "familyName": "Mi x Simpleway Foaming Hand Soap"
   },
   {
-    "id": "xiaomi-6932554422080",
     "brand": "Xiaomi",
-    "name": "Xiaomi Cordless Hair Straightener Brush 63602",
-    "ean": "6932554422080",
-    "sourceCategory": "XIA-Hair Dryer",
+    "name": "Xiaomi Cordless Hair Straightener Brush",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "مراقبت مو",
     "familyId": "xiaomi-xiaomi-cordless-hair-straightener-brush",
-    "familyName": "Xiaomi Cordless Hair Straightener Brush",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Cordless Hair Straightener Brush"
   },
   {
-    "id": "xiaomi-6941812736722",
     "brand": "Xiaomi",
-    "name": "Xiaomi Compact Hair Dryer H101 (White) EU 48668",
-    "ean": "6941812736722",
-    "sourceCategory": "XIA-Hair Dryer",
+    "name": "Xiaomi Compact Hair Dryer H101 (White) EU",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "مراقبت مو",
     "familyId": "xiaomi-xiaomi-compact-hair-dryer-h101",
-    "familyName": "Xiaomi Compact Hair Dryer H101",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Compact Hair Dryer H101"
   },
   {
-    "id": "xiaomi-6941812736739",
     "brand": "Xiaomi",
-    "name": "Xiaomi Compact Hair Dryer H101 (Pink) EU 48667",
-    "ean": "6941812736739",
-    "sourceCategory": "XIA-Hair Dryer",
+    "name": "Xiaomi Compact Hair Dryer H101 (Pink) EU",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "مراقبت مو",
     "familyId": "xiaomi-xiaomi-compact-hair-dryer-h101",
-    "familyName": "Xiaomi Compact Hair Dryer H101",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Compact Hair Dryer H101"
   },
   {
-    "id": "xiaomi-6941812796450",
     "brand": "Xiaomi",
-    "name": "Xiaomi Hair Clipper 2-58351",
-    "ean": "6941812796450",
-    "sourceCategory": "XIA-Hair Clipper",
+    "name": "Xiaomi Hair Clipper 2",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "اصلاح و مراقبت شخصی",
     "familyId": "xiaomi-xiaomi-hair-clipper-2",
-    "familyName": "Xiaomi Hair Clipper 2",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Hair Clipper 2"
   },
   {
-    "id": "xiaomi-6932554487133",
     "brand": "Xiaomi",
-    "name": "Mijia Smart Audio Glasses Aviator 73608",
-    "ean": "6932554487133",
-    "sourceCategory": "XIA-Glasses",
+    "name": "Mijia Smart Audio Glasses Aviator",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "عینک صوتی",
     "familyId": "xiaomi-mijia-smart-audio-glasses-aviator",
-    "familyName": "Mijia Smart Audio Glasses Aviator",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Smart Audio Glasses Aviator"
   },
   {
-    "id": "xiaomi-6932554417505",
     "brand": "Xiaomi",
-    "name": "Xiaomi Water Flosser Replacement Tips 62939",
-    "ean": "6932554417505",
-    "sourceCategory": "XIA-Flosser",
+    "name": "Xiaomi Water Flosser Replacement Tips",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "بهداشت دهان و دندان",
     "familyId": "xiaomi-xiaomi-water-flosser-replacement-tips",
-    "familyName": "Xiaomi Water Flosser Replacement Tips",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Water Flosser Replacement Tips"
   },
   {
-    "id": "xiaomi-6941812792360",
     "brand": "Xiaomi",
     "name": "Xiaomi Smart Tower Fan 2 UK",
-    "ean": "6941812792360",
-    "sourceCategory": "XIA-Fan",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
     "familyId": "xiaomi-xiaomi-smart-tower-fan-2",
-    "familyName": "Xiaomi Smart Tower Fan 2",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Tower Fan 2"
   },
   {
-    "id": "xiaomi-6934177765667",
     "brand": "Xiaomi",
     "name": "Xiaomi Smart Standing Fan 2 UK",
-    "ean": "6934177765667",
-    "sourceCategory": "XIA-Fan",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
     "familyId": "xiaomi-xiaomi-smart-standing-fan-2",
-    "familyName": "Xiaomi Smart Standing Fan 2",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Standing Fan 2"
   },
   {
-    "id": "xiaomi-6934177775383",
     "brand": "Xiaomi",
     "name": "Xiaomi Smart Standing Fan 2 Pro UK",
-    "ean": "6934177775383",
-    "sourceCategory": "XIA-Fan",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
     "familyId": "xiaomi-xiaomi-smart-standing-fan-2-pro",
-    "familyName": "Xiaomi Smart Standing Fan 2 Pro",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Standing Fan 2 Pro"
   },
   {
-    "id": "xiaomi-6932554413057",
     "brand": "Xiaomi",
     "name": "Xiaomi Smart Standing Air Circulation Fan UK",
-    "ean": "6932554413057",
-    "sourceCategory": "XIA-Fan",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
     "familyId": "xiaomi-xiaomi-smart-standing-air-circulation-fan",
-    "familyName": "Xiaomi Smart Standing Air Circulation Fan",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Standing Air Circulation Fan"
   },
   {
-    "id": "xiaomi-6934177786150",
     "brand": "Xiaomi",
     "name": "Xiaomi Rechargeable Mini Fan GL",
-    "ean": "6934177786150",
-    "sourceCategory": "XIA-Fan",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
     "familyId": "xiaomi-xiaomi-rechargeable-mini-fan",
-    "familyName": "Xiaomi Rechargeable Mini Fan",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Rechargeable Mini Fan"
   },
   {
-    "id": "xiaomi-6932554413187",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Desktop Air Circulation Fan GB 62471",
-    "ean": "6932554413187",
-    "sourceCategory": "XIA-Fan",
+    "name": "Xiaomi Smart Desktop Air Circulation Fan GB",
     "group": "لوازم خانه",
     "category": "پنکه و گردش هوا",
     "familyId": "xiaomi-xiaomi-smart-desktop-air-circulation-fan",
-    "familyName": "Xiaomi Smart Desktop Air Circulation Fan",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Desktop Air Circulation Fan"
   },
   {
-    "id": "xiaomi-6932554483425",
     "brand": "Xiaomi",
-    "name": "Mijia Semi-automatic Espresso Machine UK 73113",
-    "ean": "6932554483425",
-    "sourceCategory": "XIA-Espresso",
+    "name": "Mijia Semi-automatic Espresso Machine UK",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
     "familyId": "xiaomi-mijia-semi-automatic-espresso-machine",
-    "familyName": "Mijia Semi-automatic Espresso Machine",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Semi-automatic Espresso Machine"
   },
   {
-    "id": "xiaomi-6941812798645",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Water Dispenser (Hot and Cold) GB 58627",
-    "ean": "6941812798645",
-    "sourceCategory": "XIA-Dispenser",
+    "name": "Xiaomi Smart Water Dispenser (Hot and Cold) GB",
     "group": "لوازم خانه",
     "category": "آب‌سردکن و آب‌ریز",
     "familyId": "xiaomi-xiaomi-smart-water-dispenser",
-    "familyName": "Xiaomi Smart Water Dispenser",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Water Dispenser"
   },
   {
-    "id": "xiaomi-6941812761366",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Scent Diffuser Refill ( Rose and Iychee)  60069",
-    "ean": "6941812761366",
-    "sourceCategory": "XIA-Diffuser",
+    "name": "Xiaomi Smart Scent Diffuser Refill ( Rose and Iychee)",
     "group": "لوازم خانه",
     "category": "رایحه و خوشبوکننده",
     "familyId": "xiaomi-xiaomi-smart-scent-diffuser-refill",
-    "familyName": "Xiaomi Smart Scent Diffuser Refill",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Scent Diffuser Refill"
   },
   {
-    "id": "xiaomi-6941812795491",
     "brand": "Xiaomi",
-    "name": "Xiaomi Electric Pressure Cooker 4.8L UK 58225",
-    "ean": "6941812795491",
-    "sourceCategory": "XIA-Cooker",
+    "name": "Xiaomi Electric Pressure Cooker 4.8L UK",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
     "familyId": "xiaomi-xiaomi-electric-pressure-cooker-4-8l",
-    "familyName": "Xiaomi Electric Pressure Cooker 4.8L",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Electric Pressure Cooker 4.8L"
   },
   {
-    "id": "xiaomi-6941812797853",
     "brand": "Xiaomi",
     "name": "Xiaomi Portable Electric Air Compressor 2 Pro",
-    "ean": "6941812797853",
-    "sourceCategory": "XIA-Compresor",
     "group": "سفر، حرکت و فضای باز",
     "category": "کمپرسور و ابزار خودرو",
     "familyId": "xiaomi-xiaomi-portable-electric-air-compressor-2-pro",
-    "familyName": "Xiaomi Portable Electric Air Compressor 2 Pro",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Portable Electric Air Compressor 2 Pro"
   },
   {
-    "id": "xiaomi-6941812720974",
     "brand": "Xiaomi",
-    "name": "Xiaomi Portable Electric Air Compressor 2 46422",
-    "ean": "6941812720974",
-    "sourceCategory": "XIA-Compresor",
+    "name": "Xiaomi Portable Electric Air Compressor 2",
     "group": "سفر، حرکت و فضای باز",
     "category": "کمپرسور و ابزار خودرو",
     "familyId": "xiaomi-xiaomi-portable-electric-air-compressor-2",
-    "familyName": "Xiaomi Portable Electric Air Compressor 2",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Portable Electric Air Compressor 2"
   },
   {
-    "id": "xiaomi-6932554485580",
     "brand": "Xiaomi",
-    "name": "Mijia Compact Portable Electric Air Compressor 73359",
-    "ean": "6932554485580",
-    "sourceCategory": "XIA-Compresor",
+    "name": "Mijia Compact Portable Electric Air Compressor",
     "group": "سفر، حرکت و فضای باز",
     "category": "کمپرسور و ابزار خودرو",
     "familyId": "xiaomi-mijia-compact-portable-electric-air-compressor",
-    "familyName": "Mijia Compact Portable Electric Air Compressor",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Compact Portable Electric Air Compressor"
   },
   {
-    "id": "xiaomi-6934177786884",
     "brand": "Xiaomi",
-    "name": "Xiaomi 50W Wireless Charging Stand-40460",
-    "ean": "6934177786884",
-    "sourceCategory": "XIA-Charger",
+    "name": "Xiaomi 50W Wireless Charging Stand",
     "group": "ابزار و لوازم جانبی",
     "category": "شارژر و برق‌رسانی",
     "familyId": "xiaomi-xiaomi-50w-wireless-charging-stand",
-    "familyName": "Xiaomi 50W Wireless Charging Stand",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi 50W Wireless Charging Stand"
   },
   {
-    "id": "xiaomi-6932554428860",
     "brand": "Xiaomi",
-    "name": "Xiaomi 20W Power Strip(2C1A)UK 64875",
-    "ean": "6932554428860",
-    "sourceCategory": "XIA-Charger",
+    "name": "Xiaomi 20W Power Strip(2C1A)UK",
     "group": "ابزار و لوازم جانبی",
     "category": "شارژر و برق‌رسانی",
     "familyId": "xiaomi-xiaomi-20w-power-strip",
-    "familyName": "Xiaomi 20W Power Strip",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi 20W Power Strip"
   },
   {
-    "id": "xiaomi-6941812790885",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Camera C500 Dual UK 57612",
-    "ean": "6941812790885",
-    "sourceCategory": "XIA-Camera",
+    "name": "Xiaomi Smart Camera C500 Dual UK",
     "group": "خانه هوشمند و روشنایی",
     "category": "دوربین و نظارت هوشمند",
     "familyId": "xiaomi-camera-c500-dual",
-    "familyName": "Xiaomi Smart Camera C500 Dual",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Smart Camera C500 Dual"
   },
   {
-    "id": "xiaomi-6932554429775",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Camera C100 65013",
-    "ean": "6932554429775",
-    "sourceCategory": "XIA-Camera",
+    "name": "Xiaomi Smart Camera C100",
     "group": "خانه هوشمند و روشنایی",
     "category": "دوربین و نظارت هوشمند",
     "familyId": "xiaomi-camera-c100",
-    "familyName": "Xiaomi Smart Camera C100",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Camera C100"
   },
   {
-    "id": "xiaomi-6932554428884",
     "brand": "Xiaomi",
-    "name": "Xiaomi Outdoor Camera CW100 Dual UK 64873",
-    "ean": "6932554428884",
-    "sourceCategory": "XIA-Camera",
+    "name": "Xiaomi Outdoor Camera CW100 Dual UK",
     "group": "خانه هوشمند و روشنایی",
     "category": "دوربین و نظارت هوشمند",
     "familyId": "xiaomi-outdoor-camera-cw100-dual",
-    "familyName": "Xiaomi Outdoor Camera CW100 Dual",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Outdoor Camera CW100 Dual"
   },
   {
-    "id": "xiaomi-6941812774984",
     "brand": "Xiaomi",
-    "name": "Xiaomi Outdoor Camera BW500 55302",
-    "ean": "6941812774984",
-    "sourceCategory": "XIA-Camera",
+    "name": "Xiaomi Outdoor Camera BW500",
     "group": "خانه هوشمند و روشنایی",
     "category": "دوربین و نظارت هوشمند",
     "familyId": "xiaomi-outdoor-camera-bw500",
-    "familyName": "Xiaomi Outdoor Camera BW500",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Outdoor Camera BW500"
   },
   {
-    "id": "xiaomi-6941812775004",
     "brand": "Xiaomi",
-    "name": "Xiaomi Outdoor Camera BW300 55304",
-    "ean": "6941812775004",
-    "sourceCategory": "XIA-Camera",
+    "name": "Xiaomi Outdoor Camera BW300",
     "group": "خانه هوشمند و روشنایی",
     "category": "دوربین و نظارت هوشمند",
     "familyId": "xiaomi-outdoor-camera-bw300",
-    "familyName": "Xiaomi Outdoor Camera BW300",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Outdoor Camera BW300"
   },
   {
-    "id": "xiaomi-6941812704226",
     "brand": "Xiaomi",
-    "name": "Xiaomi 67W Car Charger (USB-A + Type-C)-43907",
-    "ean": "6941812704226",
-    "sourceCategory": "XIA-Cable",
+    "name": "Xiaomi 67W Car Charger (USB-A + Type-C)",
     "group": "ابزار و لوازم جانبی",
     "category": "شارژر و برق‌رسانی",
     "familyId": "xiaomi-xiaomi-67w-car-charger",
-    "familyName": "Xiaomi 67W Car Charger",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi 67W Car Charger"
   },
   {
-    "id": "xiaomi-6941812768471",
     "brand": "Xiaomi",
-    "name": "Xiaomi Buds 5-Graphite Black  54399",
-    "ean": "6941812768471",
-    "sourceCategory": "XIA-BUDS",
+    "name": "Xiaomi Buds 5-Graphite Black",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "xiaomi-xiaomi-buds-5",
-    "familyName": "Xiaomi Buds 5",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Buds 5"
   },
   {
-    "id": "xiaomi-6941812772256",
     "brand": "Xiaomi",
-    "name": "Xiaomi Buds 5 Pro BT-White 61091",
-    "ean": "6941812772256",
-    "sourceCategory": "XIA-BUDS",
+    "name": "Xiaomi Buds 5 Pro BT-White",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "xiaomi-xiaomi-buds-5-pro-bt",
-    "familyName": "Xiaomi Buds 5 Pro BT",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Buds 5 Pro BT"
   },
   {
-    "id": "xiaomi-6932554471880",
     "brand": "Xiaomi",
-    "name": "REDMI Buds 8 Lite (White) 71619",
-    "ean": "6932554471880",
-    "sourceCategory": "XIA-BUDS",
+    "name": "REDMI Buds 8 Lite (White)",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "redmi-buds-8-lite",
-    "familyName": "REDMI Buds 8 Lite",
-    "playbookStatus": "pending"
+    "familyName": "REDMI Buds 8 Lite"
   },
   {
-    "id": "xiaomi-6932554471927",
     "brand": "Xiaomi",
-    "name": "REDMI Buds 8 Lite (Blue) 71617",
-    "ean": "6932554471927",
-    "sourceCategory": "XIA-BUDS",
+    "name": "REDMI Buds 8 Lite (Blue)",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "redmi-buds-8-lite",
-    "familyName": "REDMI Buds 8 Lite",
-    "playbookStatus": "pending"
+    "familyName": "REDMI Buds 8 Lite"
   },
   {
-    "id": "xiaomi-6932554471897",
     "brand": "Xiaomi",
-    "name": "REDMI Buds 8 Lite (Black) 71620",
-    "ean": "6932554471897",
-    "sourceCategory": "XIA-BUDS",
+    "name": "REDMI Buds 8 Lite (Black)",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "redmi-buds-8-lite",
-    "familyName": "REDMI Buds 8 Lite",
-    "playbookStatus": "pending"
+    "familyName": "REDMI Buds 8 Lite"
   },
   {
-    "id": "xiaomi-6941812746110",
     "brand": "Xiaomi",
-    "name": "Redmi Buds 5 Pro Moonlight White-50140",
-    "ean": "6941812746110",
-    "sourceCategory": "XIA-BUDS",
+    "name": "Redmi Buds 5 Pro Moonlight White",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "xiaomi-redmi-buds-5-pro",
-    "familyName": "Redmi Buds 5 Pro",
-    "playbookStatus": "pending"
+    "familyName": "Redmi Buds 5 Pro"
   },
   {
-    "id": "xiaomi-6941812752067",
     "brand": "Xiaomi",
-    "name": "Redmi Buds 5 Pro Aurora Purple- 50977",
-    "ean": "6941812752067",
-    "sourceCategory": "XIA-BUDS",
+    "name": "Redmi Buds 5 Pro Aurora Purple",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "xiaomi-redmi-buds-5-pro",
-    "familyName": "Redmi Buds 5 Pro",
-    "playbookStatus": "pending"
+    "familyName": "Redmi Buds 5 Pro"
   },
   {
-    "id": "xiaomi-6932554458157",
     "brand": "Xiaomi",
-    "name": "REDMI Buds 8 Pro Glacier Blue 69547",
-    "ean": "6932554458157",
-    "sourceCategory": "XIA-BUDS",
+    "name": "REDMI Buds 8 Pro Glacier Blue",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "redmi-buds-8-pro",
-    "familyName": "REDMI Buds 8 Pro",
-    "playbookStatus": "pending"
+    "familyName": "REDMI Buds 8 Pro"
   },
   {
-    "id": "xiaomi-6932554471811",
     "brand": "Xiaomi",
-    "name": "Xiaomi Buds 6 Graphite Black - 71608",
-    "ean": "6932554471811",
-    "sourceCategory": "XIA-BUDS",
+    "name": "Xiaomi Buds 6 Graphite Black",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "xiaomi-buds-6",
-    "familyName": "Xiaomi Buds 6",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Buds 6"
   },
   {
-    "id": "xiaomi-6932554471842",
     "brand": "Xiaomi",
-    "name": "Xiaomi Buds 6 Ceramic White - 71611",
-    "ean": "6932554471842",
-    "sourceCategory": "XIA-BUDS",
+    "name": "Xiaomi Buds 6 Ceramic White",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "xiaomi-buds-6",
-    "familyName": "Xiaomi Buds 6",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Buds 6"
   },
   {
-    "id": "xiaomi-6932554471859",
     "brand": "Xiaomi",
-    "name": "Xiaomi Buds 6 Titan Gray - 71612",
-    "ean": "6932554471859",
-    "sourceCategory": "XIA-BUDS",
+    "name": "Xiaomi Buds 6 Titan Gray",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "xiaomi-buds-6",
-    "familyName": "Xiaomi Buds 6",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Buds 6"
   },
   {
-    "id": "xiaomi-6932554470692",
     "brand": "Xiaomi",
-    "name": "Xiaomi Buds 6 Nebula Purple - 79113",
-    "ean": "6932554470692",
-    "sourceCategory": "XIA-BUDS",
+    "name": "Xiaomi Buds 6 Nebula Purple",
     "group": "دیجیتال و سرگرمی",
     "category": "ایرباد بی‌سیم",
     "familyId": "xiaomi-buds-6",
-    "familyName": "Xiaomi Buds 6",
-    "playbookStatus": "verified"
+    "familyName": "Xiaomi Buds 6"
   },
   {
-    "id": "xiaomi-6932554465797",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Band 9 Active Purple 70785",
-    "ean": "6932554465797",
-    "sourceCategory": "XIA-BAND",
+    "name": "Xiaomi Smart Band 9 Active Purple",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "دستبند هوشمند",
     "familyId": "xiaomi-xiaomi-smart-band-9-active",
-    "familyName": "Xiaomi Smart Band 9 Active",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Band 9 Active"
   },
   {
-    "id": "xiaomi-6932554400712",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Band 11 Active Black - 77971",
-    "ean": "6932554400712",
-    "sourceCategory": "XIA-BAND",
+    "name": "Xiaomi Smart Band 11 Active Black",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "دستبند هوشمند",
     "familyId": "xiaomi-xiaomi-smart-band-11-active",
-    "familyName": "Xiaomi Smart Band 11 Active",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Band 11 Active"
   },
   {
-    "id": "xiaomi-6932554434205",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Band 10 Ceramic Edition Pearl White - 65687",
-    "ean": "6932554434205",
-    "sourceCategory": "XIA-BAND",
+    "name": "Xiaomi Smart Band 10 Ceramic Edition Pearl White",
     "group": "پوشیدنی و مراقبت شخصی",
     "category": "دستبند هوشمند",
     "familyId": "xiaomi-xiaomi-smart-band-10-ceramic-edition",
-    "familyName": "Xiaomi Smart Band 10 Ceramic Edition",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Band 10 Ceramic Edition"
   },
   {
-    "id": "xiaomi-6934177743658",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Air Purifier 4 Pro White -UK 33666",
-    "ean": "6934177743658",
-    "sourceCategory": "XIA-Air Purifer",
+    "name": "Xiaomi Smart Air Purifier 4 Pro White -UK",
     "group": "لوازم خانه",
     "category": "تصفیه هوا",
     "familyId": "xiaomi-air-purifier-4-pro",
-    "familyName": "Xiaomi Smart Air Purifier 4 Pro",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Air Purifier 4 Pro"
   },
   {
-    "id": "xiaomi-6932554469016",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Air Purifier 6 UK 71307",
-    "ean": "6932554469016",
-    "sourceCategory": "XIA-Air Purifer",
+    "name": "Xiaomi Smart Air Purifier 6 UK",
     "group": "لوازم خانه",
     "category": "تصفیه هوا",
     "familyId": "xiaomi-air-purifier-6",
-    "familyName": "Xiaomi Smart Air Purifier 6",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Air Purifier 6"
   },
   {
-    "id": "xiaomi-6934177793370",
     "brand": "Xiaomi",
-    "name": "Xiaomi Smart Air Purifier Elite UK -41588",
-    "ean": "6934177793370",
-    "sourceCategory": "XIA-Air Purifer",
+    "name": "Xiaomi Smart Air Purifier Elite UK",
     "group": "لوازم خانه",
     "category": "تصفیه هوا",
     "familyId": "xiaomi-air-purifier-elite",
-    "familyName": "Xiaomi Smart Air Purifier Elite",
-    "playbookStatus": "pending"
+    "familyName": "Xiaomi Smart Air Purifier Elite"
   },
   {
-    "id": "xiaomi-6932554400866",
     "brand": "Xiaomi",
-    "name": "Mijia Smart Air Purifier 6 Plus UK 79101",
-    "ean": "6932554400866",
-    "sourceCategory": "XIA-Air Purifer",
+    "name": "Mijia Smart Air Purifier 6 Plus UK",
     "group": "لوازم خانه",
     "category": "تصفیه هوا",
     "familyId": "mijia-air-purifier-6-plus",
-    "familyName": "Mijia Smart Air Purifier 6 Plus",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Smart Air Purifier 6 Plus"
   },
   {
-    "id": "xiaomi-6932554490805",
     "brand": "Xiaomi",
-    "name": "Mijia Smart Air Purifier Max EU 73997",
-    "ean": "6932554490805",
-    "sourceCategory": "XIA-Air Purifer",
+    "name": "Mijia Smart Air Purifier Max EU",
     "group": "لوازم خانه",
     "category": "تصفیه هوا",
     "familyId": "mijia-air-purifier-max",
-    "familyName": "Mijia Smart Air Purifier Max",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Smart Air Purifier Max"
   },
   {
-    "id": "xiaomi-6932554485528",
     "brand": "Xiaomi",
-    "name": "Mijia Smart Steam Air Fryer 7L UK - 73366",
-    "ean": "6932554485528",
-    "sourceCategory": "XIA-Air Fryer",
+    "name": "Mijia Smart Steam Air Fryer 7L UK",
     "group": "لوازم خانه",
     "category": "لوازم آشپزخانه",
     "familyId": "xiaomi-mijia-smart-steam-air-fryer-7l",
-    "familyName": "Mijia Smart Steam Air Fryer 7L",
-    "playbookStatus": "pending"
+    "familyName": "Mijia Smart Steam Air Fryer 7L"
   },
   {
-    "id": "yeelight-6924922252047",
     "brand": "Yeelight",
-    "name": "Yeelight Yeetag  YLYAI-0018",
-    "ean": "6924922252047",
-    "sourceCategory": "Smart Light",
+    "name": "Yeelight Yeetag",
     "group": "خانه هوشمند و روشنایی",
     "category": "روشنایی و خانه هوشمند",
     "familyId": "yeelight-yeelight-yeetag-ylyai",
-    "familyName": "Yeelight Yeetag YLYAI",
-    "playbookStatus": "pending"
+    "familyName": "Yeelight Yeetag YLYAI"
   },
   {
-    "id": "yeelight-6971906060198",
     "brand": "Yeelight",
     "name": "Yeelight wireless charging nightlight",
-    "ean": "6971906060198",
-    "sourceCategory": "Smart Light",
     "group": "خانه هوشمند و روشنایی",
     "category": "چراغ شب و سنسوردار",
     "familyId": "yeelight-yeelight-wireless-charging-nightlight",
-    "familyName": "Yeelight wireless charging nightlight",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922243731",
-    "brand": "Yeelight",
-    "name": "Yeelight Ultra-Thin Induction Cabinet Light A50-15115",
-    "ean": "6924922243731",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "familyId": "yeelight-yeelight-ultra-thin-induction-cabinet-light-a50",
-    "familyName": "Yeelight Ultra-Thin Induction Cabinet Light A50",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922243724",
-    "brand": "Yeelight",
-    "name": "Yeelight Ultra-Thin Induction Cabinet Light A30 (15114)",
-    "ean": "6924922243724",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "familyId": "yeelight-yeelight-ultra-thin-induction-cabinet-light-a30",
-    "familyName": "Yeelight Ultra-Thin Induction Cabinet Light A30",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922259145",
-    "brand": "Yeelight",
-    "name": "Yeelight Ultra-Thin IL Cabinet Light -Gray (17043)",
-    "ean": "6924922259145",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "familyId": "yeelight-yeelight-ultra-thin-il-cabinet-light",
-    "familyName": "Yeelight Ultra-Thin IL Cabinet Light",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922222187",
-    "brand": "Yeelight",
-    "name": "Yeelight Smart Light Panels Extension White (90010)",
-    "ean": "6924922222187",
-    "sourceCategory": "Smart Light",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "familyId": "yeelight-yeelight-smart-light-panels-extension",
-    "familyName": "Yeelight Smart Light Panels Extension",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-608887786514",
-    "brand": "Yeelight",
-    "name": "Yeelight Smart LED Filament Bulb-DP231-Golden",
-    "ean": "608887786514",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "لامپ هوشمند",
-    "familyId": "yeelight-yeelight-smart-led-filament-bulb-dp231-golden",
-    "familyName": "Yeelight Smart LED Filament Bulb-DP231-Golden",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922202172",
-    "brand": "Yeelight",
-    "name": "Yeelight Smart LED Filament Bulb-DP1201-White",
-    "ean": "6924922202172",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "لامپ هوشمند",
-    "familyId": "yeelight-yeelight-smart-led-filament-bulb-dp1201",
-    "familyName": "Yeelight Smart LED Filament Bulb-DP1201",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922224051",
-    "brand": "Yeelight",
-    "name": "Yeelight Smart LED Bulb W4L (Multicolor) White (13085)",
-    "ean": "6924922224051",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "لامپ هوشمند",
-    "familyId": "yeelight-yeelight-smart-led-bulb-w4l",
-    "familyName": "Yeelight Smart LED Bulb W4L",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922255536",
-    "brand": "Yeelight",
-    "name": "Yeelight RGBIC LED Basic Strip Lights 6metres",
-    "ean": "6924922255536",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "familyId": "yeelight-yeelight-rgbic-led-basic-strip-lights-6metres",
-    "familyName": "Yeelight RGBIC LED Basic Strip Lights 6metres",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922255543",
-    "brand": "Yeelight",
-    "name": "Yeelight RGBIC LED Basic Strip Lights 12metres",
-    "ean": "6924922255543",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "familyId": "yeelight-yeelight-rgbic-led-basic-strip-lights-12metres",
-    "familyName": "Yeelight RGBIC LED Basic Strip Lights 12metres",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922202141",
-    "brand": "Yeelight",
-    "name": "Yeelight Remote Control White (YLYK0101)",
-    "ean": "6924922202141",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "روشنایی و خانه هوشمند",
-    "familyId": "yeelight-yeelight-remote-control",
-    "familyName": "Yeelight Remote Control",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922224181",
-    "brand": "Yeelight",
-    "name": "Yeelight Rechargeble Atmosphere Lamp Gray (13102)",
-    "ean": "6924922224181",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "familyId": "yeelight-yeelight-rechargeble-atmosphere-lamp",
-    "familyName": "Yeelight Rechargeble Atmosphere Lamp",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922224174",
-    "brand": "Yeelight",
-    "name": "Yeelight Rechargeable Atmosphere light-white",
-    "ean": "6924922224174",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "روشنایی و خانه هوشمند",
-    "familyId": "yeelight-yeelight-rechargeable-atmosphere-light",
-    "familyName": "Yeelight Rechargeable Atmosphere light",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922216650",
-    "brand": "Yeelight",
-    "name": "Yeelight Razer LED Smart Lamp D2 White -12355",
-    "ean": "6924922216650",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "familyId": "yeelight-yeelight-razer-led-smart-lamp-d2",
-    "familyName": "Yeelight Razer LED Smart Lamp D2",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922256830",
-    "brand": "Yeelight",
-    "name": "Yeelight Pura Monitor Light Bar Pro (Black) - 16773",
-    "ean": "6924922256830",
-    "sourceCategory": "Smart Light",
-    "group": "دیجیتال و سرگرمی",
-    "category": "چراغ مانیتور",
-    "familyId": "yeelight-yeelight-pura-monitor-light-bar-pro",
-    "familyName": "Yeelight Pura Monitor Light Bar Pro",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922256823",
-    "brand": "Yeelight",
-    "name": "Yeelight Pura Monitor Light Bar (Black) - 16772",
-    "ean": "6924922256823",
-    "sourceCategory": "Smart Light",
-    "group": "دیجیتال و سرگرمی",
-    "category": "چراغ مانیتور",
-    "familyId": "yeelight-yeelight-pura-monitor-light-bar",
-    "familyName": "Yeelight Pura Monitor Light Bar",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922256816",
-    "brand": "Yeelight",
-    "name": "Yeelight Pura Lite Monitor Light Bar Lite (Black) - 16774",
-    "ean": "6924922256816",
-    "sourceCategory": "Smart Light",
-    "group": "دیجیتال و سرگرمی",
-    "category": "چراغ مانیتور",
-    "familyId": "yeelight-yeelight-pura-lite-monitor-light-bar-lite",
-    "familyName": "Yeelight Pura Lite Monitor Light Bar Lite",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922235569",
-    "brand": "Yeelight",
-    "name": "Yeelight Obsid RGBIC Lightstrip Black (14217)",
-    "ean": "6924922235569",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "familyId": "yeelight-yeelight-obsid-rgbic-lightstrip",
-    "familyName": "Yeelight Obsid RGBIC Lightstrip",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922243755",
-    "brand": "Yeelight",
-    "name": "Yeelight Motion Sensor Night Light White (15117)",
-    "ean": "6924922243755",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ شب و سنسوردار",
-    "familyId": "yeelight-yeelight-motion-sensor-night-light",
-    "familyName": "Yeelight Motion Sensor Night Light",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922217114",
-    "brand": "Yeelight",
-    "name": "Yeelight Motion Sensor Night Light- 12379",
-    "ean": "6924922217114",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ شب و سنسوردار",
-    "familyId": "yeelight-yeelight-motion-sensor-night-light",
-    "familyName": "Yeelight Motion Sensor Night Light",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922209546",
-    "brand": "Yeelight",
-    "name": "Yeelight Motion Sensor Closet Light A60 Black-YDQA1520007BKGL",
-    "ean": "6924922209546",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "familyId": "yeelight-yeelight-motion-sensor-closet-light-a60-ydqa1520",
-    "familyName": "Yeelight Motion Sensor Closet Light A60 -YDQA1520007BKGL",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922214731",
-    "brand": "Yeelight",
-    "name": "Yeelight Motion Sensor Closet Light A60 Black (11975)",
-    "ean": "6924922214731",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "familyId": "yeelight-yeelight-motion-sensor-closet-light-a60",
-    "familyName": "Yeelight Motion Sensor Closet Light A60",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922214755",
-    "brand": "Yeelight",
-    "name": "Yeelight Motion Sensor Closet Light A40 Black (11974)",
-    "ean": "6924922214755",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "familyId": "yeelight-yeelight-motion-sensor-closet-light-a40",
-    "familyName": "Yeelight Motion Sensor Closet Light A40",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922209584",
-    "brand": "Yeelight",
-    "name": "Yeelight Motion Sensor Closet Light A20 Black-YDQA1720007BKGL",
-    "ean": "6924922209584",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "familyId": "yeelight-yeelight-motion-sensor-closet-light-a20-ydqa1720",
-    "familyName": "Yeelight Motion Sensor Closet Light A20 -YDQA1720007BKGL",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922204435",
-    "brand": "Yeelight",
-    "name": "Yeelight Mosquito Repellant Lamp-GJ044-White",
-    "ean": "6924922204435",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "familyId": "yeelight-yeelight-mosquito-repellant-lamp-gj044",
-    "familyName": "Yeelight Mosquito Repellant Lamp-GJ044",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922259800",
-    "brand": "Yeelight",
-    "name": "Yeelight Mercury E Sensor Ceiling Light C300 White-17118",
-    "ean": "6924922259800",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سقفی",
-    "familyId": "yeelight-yeelight-mercury-e-sensor-ceiling-light-c300",
-    "familyName": "Yeelight Mercury E Sensor Ceiling Light C300",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922212560",
-    "brand": "Yeelight",
-    "name": "Yeelight Lightstrip Pro White- 12256",
-    "ean": "6924922212560",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "familyId": "yeelight-yeelight-lightstrip-pro",
-    "familyName": "Yeelight Lightstrip Pro",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922212874",
-    "brand": "Yeelight",
-    "name": "Yeelight LED Sensor Drawer Light (00168)",
-    "ean": "6924922212874",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "familyId": "yeelight-yeelight-led-sensor-drawer-light",
-    "familyName": "Yeelight LED Sensor Drawer Light",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922212782",
-    "brand": "Yeelight",
-    "name": "Yeelight LED Sensor Drawer Light (00163)",
-    "ean": "6924922212782",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سنسوردار کابینت و کمد",
-    "familyId": "yeelight-yeelight-led-sensor-drawer-light",
-    "familyName": "Yeelight LED Sensor Drawer Light",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922218128",
-    "brand": "Yeelight",
-    "name": "Yeelight LED Screen Light bar Pro Grey-12278",
-    "ean": "6924922218128",
-    "sourceCategory": "Smart Light",
-    "group": "دیجیتال و سرگرمی",
-    "category": "چراغ مانیتور",
-    "familyId": "yeelight-yeelight-led-screen-light-bar-pro",
-    "familyName": "Yeelight LED Screen Light bar Pro",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-608887787023",
-    "brand": "Yeelight",
-    "name": "Yeelight LED Screen Light bar Pro -Grey- 00409",
-    "ean": "608887787023",
-    "sourceCategory": "Smart Light",
-    "group": "دیجیتال و سرگرمی",
-    "category": "چراغ مانیتور",
-    "familyId": "yeelight-yeelight-led-screen-light-bar-pro",
-    "familyName": "Yeelight LED Screen Light bar Pro",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922235576",
-    "brand": "Yeelight",
-    "name": "Yeelight LED Obsid RGBIC Striplight Extension Cable",
-    "ean": "6924922235576",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "familyId": "yeelight-yeelight-led-obsid-rgbic-striplight-extension-ca",
-    "familyName": "Yeelight LED Obsid RGBIC Striplight Extension Cable",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922257059",
-    "brand": "Yeelight",
-    "name": "Yeelight LED Neck Book Light Black  (16797)",
-    "ean": "6924922257059",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "familyId": "yeelight-yeelight-led-neck-book-light",
-    "familyName": "Yeelight LED Neck Book Light",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922212577",
-    "brand": "Yeelight",
-    "name": "Yeelight LED Lightstrip Pro Extension White-12257",
-    "ean": "6924922212577",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "ریسه و نورپردازی خطی",
-    "familyId": "yeelight-yeelight-led-lightstrip-pro-extension",
-    "familyName": "Yeelight LED Lightstrip Pro Extension",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922206606",
-    "brand": "Yeelight",
-    "name": "Yeelight GU10 Smart Bulb W1 (Multicolor)4-Pack White (00306)",
-    "ean": "6924922206606",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "لامپ هوشمند",
-    "familyId": "yeelight-yeelight-gu10-smart-bulb-w1-4-pack",
-    "familyName": "Yeelight GU10 Smart Bulb W1 4-Pack",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-608887786668",
-    "brand": "Yeelight",
-    "name": "Yeelight folding table lamp white",
-    "ean": "608887786668",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "familyId": "yeelight-yeelight-folding-table-lamp",
-    "familyName": "Yeelight folding table lamp",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-608887786675",
-    "brand": "Yeelight",
-    "name": "Yeelight Folding Desk Lamp Z1 Red",
-    "ean": "608887786675",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "familyId": "yeelight-yeelight-folding-desk-lamp-z1",
-    "familyName": "Yeelight Folding Desk Lamp Z1",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-608887786934",
-    "brand": "Yeelight",
-    "name": "Yeelight Folding Desk Lamp Z1 Pro White- YLTD141",
-    "ean": "608887786934",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "familyId": "yeelight-yeelight-folding-desk-lamp-z1-pro-yltd141",
-    "familyName": "Yeelight Folding Desk Lamp Z1 Pro - YLTD141",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922259640",
-    "brand": "Yeelight",
-    "name": "Yeelight Curtain Lights (1.5*2 metres)",
-    "ean": "6924922259640",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "نورپردازی مناسبتی و پرده‌ای",
-    "familyId": "yeelight-yeelight-curtain-lights",
-    "familyName": "Yeelight Curtain Lights",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922216971",
-    "brand": "Yeelight",
-    "name": "Yeelight Cube Smart Lamp Spot Extention Black-12282",
-    "ean": "6924922216971",
-    "sourceCategory": "Smart Light",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "familyId": "yeelight-yeelight-cube-smart-lamp-spot-extention",
-    "familyName": "Yeelight Cube Smart Lamp Spot Extention",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922224853",
-    "brand": "Yeelight",
-    "name": "Yeelight Cube Smart Lamp Spot -Black -13225",
-    "ean": "6924922224853",
-    "sourceCategory": "Smart Light",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "familyId": "yeelight-yeelight-cube-smart-lamp-spot",
-    "familyName": "Yeelight Cube Smart Lamp Spot",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922224846",
-    "brand": "Yeelight",
-    "name": "Yeelight Cube Smart Lamp Panel -Black -13224",
-    "ean": "6924922224846",
-    "sourceCategory": "Smart Light",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "familyId": "yeelight-yeelight-cube-smart-lamp-panel",
-    "familyName": "Yeelight Cube Smart Lamp Panel",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922216933",
-    "brand": "Yeelight",
-    "name": "Yeelight Cube Smart Lamp Matrix Extension Black-12284",
-    "ean": "6924922216933",
-    "sourceCategory": "Smart Light",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "familyId": "yeelight-yeelight-cube-smart-lamp-matrix-extension",
-    "familyName": "Yeelight Cube Smart Lamp Matrix Extension",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922256724",
-    "brand": "Yeelight",
-    "name": "Yeelight Cube Smart Lamp Lite-Black-16758",
-    "ean": "6924922256724",
-    "sourceCategory": "Smart Light",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "familyId": "yeelight-yeelight-cube-smart-lamp-lite",
-    "familyName": "Yeelight Cube Smart Lamp Lite",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922255093",
-    "brand": "Yeelight",
-    "name": "Yeelight Cube Smart Lamp ( 4-Matrix Pack) - 16577",
-    "ean": "6924922255093",
-    "sourceCategory": "Smart Light",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "familyId": "yeelight-yeelight-cube-smart-lamp",
-    "familyName": "Yeelight Cube Smart Lamp",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922259688",
-    "brand": "Yeelight",
-    "name": "Yeelight Christmas String Lights 20metres",
-    "ean": "6924922259688",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "نورپردازی مناسبتی و پرده‌ای",
-    "familyId": "yeelight-yeelight-christmas-string-lights-20metres",
-    "familyName": "Yeelight Christmas String Lights 20metres",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922259671",
-    "brand": "Yeelight",
-    "name": "Yeelight Christmas String Lights 10metres",
-    "ean": "6924922259671",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "نورپردازی مناسبتی و پرده‌ای",
-    "familyId": "yeelight-yeelight-christmas-string-lights-10metres",
-    "familyName": "Yeelight Christmas String Lights 10metres",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922237723",
-    "brand": "Yeelight",
-    "name": "Yeelight Charging Table Lamp White (14459)",
-    "ean": "6924922237723",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "familyId": "yeelight-yeelight-charging-table-lamp",
-    "familyName": "Yeelight Charging Table Lamp",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922260776",
-    "brand": "Yeelight",
-    "name": "Yeelight Ceiling Fan Light C480- White (17232)",
-    "ean": "6924922260776",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ سقفی",
-    "familyId": "yeelight-yeelight-ceiling-fan-light-c480",
-    "familyName": "Yeelight Ceiling Fan Light C480",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922226727",
-    "brand": "Yeelight",
-    "name": "Yeelight Candela Lamp Champagne Gold--13391",
-    "ean": "6924922226727",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "familyId": "yeelight-yeelight-candela-lamp-champagne",
-    "familyName": "Yeelight Candela Lamp Champagne",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922253655",
-    "brand": "Yeelight",
-    "name": "Yeelight Camping Lamp With Speaker-Golden (16118)",
-    "ean": "6924922253655",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "familyId": "yeelight-yeelight-camping-lamp-with-speaker-golden",
-    "familyName": "Yeelight Camping Lamp With Speaker-Golden",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922253662",
-    "brand": "Yeelight",
-    "name": "Yeelight Camping Lamp With Speaker-Black (16119)",
-    "ean": "6924922253662",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ دکوراتیو",
-    "familyId": "yeelight-yeelight-camping-lamp-with-speaker",
-    "familyName": "Yeelight Camping Lamp With Speaker",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922232261",
-    "brand": "Yeelight",
-    "name": "Yeelight Beam RGBIC Light Bar Black (13877)",
-    "ean": "6924922232261",
-    "sourceCategory": "Smart Light",
-    "group": "سایر محصولات",
-    "category": "نورپردازی دکوراتیو",
-    "familyId": "yeelight-yeelight-beam-rgbic-light-bar",
-    "familyName": "Yeelight Beam RGBIC Light Bar",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922228899",
-    "brand": "Yeelight",
-    "name": "Yeelight Automatic Curtain Opener 2O  White (12752)",
-    "ean": "6924922228899",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "موتور پرده هوشمند",
-    "familyId": "yeelight-yeelight-automatic-curtain-opener-2o",
-    "familyName": "Yeelight Automatic Curtain Opener 2O",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922223542",
-    "brand": "Yeelight",
-    "name": "Yeelight Automatic Curtain Opener 2C  White (12754)",
-    "ean": "6924922223542",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "موتور پرده هوشمند",
-    "familyId": "yeelight-yeelight-automatic-curtain-opener-2c",
-    "familyName": "Yeelight Automatic Curtain Opener 2C",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922228882",
-    "brand": "Yeelight",
-    "name": "Yeelight Automatic Curtain Opener 1O White (12751)",
-    "ean": "6924922228882",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "موتور پرده هوشمند",
-    "familyId": "yeelight-yeelight-automatic-curtain-opener-1o",
-    "familyName": "Yeelight Automatic Curtain Opener 1O",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922253815",
-    "brand": "Yeelight",
-    "name": "Yeelight Arwen Celling light D600 White- 16032",
-    "ean": "6924922253815",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "روشنایی و خانه هوشمند",
-    "familyId": "yeelight-yeelight-arwen-celling-light-d600",
-    "familyName": "Yeelight Arwen Celling light D600",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922253808",
-    "brand": "Yeelight",
-    "name": "Yeelight Arwen Celling Light D500 White - 16031",
-    "ean": "6924922253808",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "روشنایی و خانه هوشمند",
-    "familyId": "yeelight-yeelight-arwen-celling-light-d500",
-    "familyName": "Yeelight Arwen Celling Light D500",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922259374",
-    "brand": "Yeelight",
-    "name": "Yeelight Aries Monitor Light Bar-Dark Grey-17071",
-    "ean": "6924922259374",
-    "sourceCategory": "Smart Light",
-    "group": "دیجیتال و سرگرمی",
-    "category": "چراغ مانیتور",
-    "familyId": "yeelight-yeelight-aries-monitor-light-bar",
-    "familyName": "Yeelight Aries Monitor Light Bar",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "yeelight-6924922224143",
-    "brand": "Yeelight",
-    "name": "Yeelight 4-in-1 Rechargeable Desk Lamp BlackGold-1",
-    "ean": "6924922224143",
-    "sourceCategory": "Smart Light",
-    "group": "خانه هوشمند و روشنایی",
-    "category": "چراغ مطالعه و رومیزی",
-    "familyId": "yeelight-yeelight-4-in-1-rechargeable-desk-lamp-blackgold",
-    "familyName": "Yeelight 4-in-1 Rechargeable Desk Lamp BlackGold-1",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "kingsmith-6977806880102",
-    "brand": "Kingsmith",
-    "name": "KINGSMITH WalkingPad Treadmill/Z3 Hybrid+ WP400Q42 -Black",
-    "ean": "6977806880102",
-    "sourceCategory": "OTHER-WalkingPad",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "familyId": "kingsmith-kingsmith-walkingpad-treadmill-z3-hybrid-wp400q4",
-    "familyName": "KINGSMITH WalkingPad Treadmill/Z3 Hybrid+ WP400Q42",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "kingsmith-6970492719596",
-    "brand": "Kingsmith",
-    "name": "KINGSMITH NECK MASSAGE -MSK1A",
-    "ean": "6970492719596",
-    "sourceCategory": "OTHER-WalkingPad",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "familyId": "kingsmith-kingsmith-neck-massage-msk1a",
-    "familyName": "KINGSMITH NECK MASSAGE -MSK1A",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "kingsmith-6970492719947",
-    "brand": "Kingsmith",
-    "name": "ETSFI21 White Color Table",
-    "ean": "6970492719947",
-    "sourceCategory": "Table",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "familyId": "kingsmith-etsfi21-color-table",
-    "familyName": "ETSFI21 Color Table",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "kingsmith-6970492719954",
-    "brand": "Kingsmith",
-    "name": "ETSFI21 Antique wood color Table",
-    "ean": "6970492719954",
-    "sourceCategory": "Table",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "familyId": "kingsmith-etsfi21-antique-wood-color-table",
-    "familyName": "ETSFI21 Antique wood color Table",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "kingsmith-6977806880317",
-    "brand": "Kingsmith",
-    "name": "ETD2 White Color Table",
-    "ean": "6977806880317",
-    "sourceCategory": "Table",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "familyId": "kingsmith-etd2-color-table",
-    "familyName": "ETD2 Color Table",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "kingsmith-6977806880324",
-    "brand": "Kingsmith",
-    "name": "ETD2  Walnut color Table",
-    "ean": "6977806880324",
-    "sourceCategory": "Table",
-    "group": "سفر، حرکت و فضای باز",
-    "category": "تجهیزات ورزشی خانگی",
-    "familyId": "kingsmith-etd2-walnut-color-table",
-    "familyName": "ETD2 Walnut color Table",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "dreo-810181280661",
-    "brand": "DREO",
-    "name": "DREO Humidifier 420S DR-HHM010S",
-    "ean": "810181280661",
-    "sourceCategory": "DREO-Humidifier",
-    "group": "لوازم خانه",
-    "category": "رطوبت‌ساز",
-    "familyId": "dreo-dreo-humidifier-420s-dr-hhm010s",
-    "familyName": "DREO Humidifier 420S DR-HHM010S",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "dreo-810181282672",
-    "brand": "DREO",
-    "name": "DREO Smart Ultimate TurboPolyFan with RGB Light DR-HPF025S",
-    "ean": "810181282672",
-    "sourceCategory": "DREO-FAN",
-    "group": "لوازم خانه",
-    "category": "پنکه و گردش هوا",
-    "familyId": "dreo-dreo-smart-ultimate-turbopolyfan-with-rgb-light-",
-    "familyName": "DREO Smart Ultimate TurboPolyFan with RGB Light DR-HPF025S",
-    "playbookStatus": "pending"
-  },
-  {
-    "id": "dreo-810181280647",
-    "brand": "DREO",
-    "name": "Filter for HAP005S(1pc/box) DR-HPA025",
-    "ean": "810181280647",
-    "sourceCategory": "DREO-Air Purifer-F",
-    "group": "لوازم خانه",
-    "category": "تصفیه هوا",
-    "familyId": "dreo-filter-for-hap005s-dr-hpa025",
-    "familyName": "Filter for HAP005S DR-HPA025",
-    "playbookStatus": "pending"
+    "familyName": "Yeelight wireless charging nightlight"
   }
 ]
