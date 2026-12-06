@@ -45,7 +45,23 @@ function galleryHtml(f){
  const urls=Array.isArray(f.imageUrls)&&f.imageUrls.length?f.imageUrls:(f.imageUrl?[f.imageUrl]:[]);
  const query=encodeURIComponent('Xiaomi '+f.name+' product photos');
  if(!urls.length)return '<div class="product-gallery empty-gallery">تصویری برای این محصول ثبت نشده است.</div>';
- return '<section class="product-gallery"><div class="gallery-main"><img id="galleryMain" src="'+esc(urls[0])+'" alt="'+esc(f.name)+'" onerror="this.alt=\'تصویر در دسترس نیست\';this.parentElement.classList.add(\'image-missing\')"></div><div class="gallery-tools"><span>'+num(urls.length)+' تصویر ثبت‌شده</span><a href="https://www.google.com/search?tbm=isch&q='+query+'" target="_blank" rel="noopener">جستجوی تصاویر بیشتر در گوگل ↗</a></div>'+(urls.length>1?'<div class="gallery-thumbs">'+urls.map((u,i)=>'<button type="button" class="gallery-thumb '+(i===0?'active':'')+'" data-gallery-index="'+i+'"><img src="'+esc(u)+'" alt="نمای '+(i+1)+'" loading="lazy"></button>').join('')+'</div>':'')+'</section>';
+ return '<section class="product-gallery"><div class="gallery-main"><img id="galleryMain" data-current-index="0" src="'+esc(urls[0])+'" alt="'+esc(f.name)+'" onerror="galleryMainError(this)"></div><div class="gallery-tools"><span>'+num(urls.length)+' تصویر ثبت‌شده</span><a href="https://www.google.com/search?tbm=isch&q='+query+'" target="_blank" rel="noopener">جستجوی تصاویر بیشتر در گوگل ↗</a></div>'+(urls.length>1?'<div class="gallery-thumbs">'+urls.map((u,i)=>'<button type="button" class="gallery-thumb '+(i===0?'active':'')+'" data-gallery-index="'+i+'" data-image-url="'+esc(u)+'"><img src="'+esc(u)+'" alt="نمای '+(i+1)+'" loading="lazy" onerror="this.parentElement.remove()"></button>').join('')+'</div>':'')+'</section>';
+}
+function galleryMainError(img){
+ const wrap=img.closest('.product-gallery');
+ if(!wrap)return;
+ const failed=img.dataset.currentIndex;
+ const candidates=[...wrap.querySelectorAll('.gallery-thumb')].filter(b=>b.dataset.galleryIndex!==failed);
+ if(candidates.length){
+  const next=candidates[0],idx=next.dataset.galleryIndex;
+  wrap.querySelectorAll('.gallery-thumb').forEach(b=>b.classList.toggle('active',b===next));
+  img.dataset.currentIndex=idx;
+  img.src=next.dataset.imageUrl;
+ }else{
+  img.remove();
+  const holder=wrap.querySelector('.gallery-main');
+  if(holder){holder.classList.add('image-missing');holder.textContent='تصویر محصول در دسترس نیست';}
+ }
 }
 function playbookHtml(pb){
  const features=Array.isArray(pb.features)?pb.features:[];
@@ -62,6 +78,6 @@ function playbookHtml(pb){
 }
 $('#search').addEventListener('input',e=>{state.query=e.target.value;render()});$('#sort').addEventListener('change',e=>{state.sort=e.target.value;render()});$('#categoryFilter').addEventListener('change',e=>{state.category=e.target.value;render()});
 $('#clearFilters').addEventListener('click',()=>{state={brand:'Xiaomi',group:'همه',category:'همه',status:'همه',query:'',sort:'ready'};$('#search').value='';$('#sort').value='ready';renderFilters();render()});
-document.addEventListener('click',e=>{const thumb=e.target.closest('[data-gallery-index]');if(thumb){const wrap=thumb.closest('.product-gallery');const imgs=wrap.querySelectorAll('.gallery-thumb');imgs.forEach(x=>x.classList.remove('active'));thumb.classList.add('active');const chosen=thumb.querySelector('img');const main=wrap.querySelector('#galleryMain');if(main&&chosen)main.src=chosen.src;return}const b=e.target.closest('[data-brand]');if(b){state.brand=b.dataset.brand;state.group='همه';state.category='همه';renderFilters();render();return}const g=e.target.closest('[data-group]');if(g){state.group=g.dataset.group;state.category='همه';renderFilters();render();return}const st=e.target.closest('[data-status]');if(st){state.status=st.dataset.status;renderFilters();render();return}const f=e.target.closest('[data-family]');if(f){openFamily(f.dataset.family);return}if(e.target.closest('[data-close]'))closeModal()});
+document.addEventListener('click',e=>{const thumb=e.target.closest('[data-gallery-index]');if(thumb){const wrap=thumb.closest('.product-gallery');const imgs=wrap.querySelectorAll('.gallery-thumb');imgs.forEach(x=>x.classList.remove('active'));thumb.classList.add('active');const main=wrap.querySelector('#galleryMain');if(main){main.dataset.currentIndex=thumb.dataset.galleryIndex;main.src=thumb.dataset.imageUrl; }return}const b=e.target.closest('[data-brand]');if(b){state.brand=b.dataset.brand;state.group='همه';state.category='همه';renderFilters();render();return}const g=e.target.closest('[data-group]');if(g){state.group=g.dataset.group;state.category='همه';renderFilters();render();return}const st=e.target.closest('[data-status]');if(st){state.status=st.dataset.status;renderFilters();render();return}const f=e.target.closest('[data-family]');if(f){openFamily(f.dataset.family);return}if(e.target.closest('[data-close]'))closeModal()});
 function closeModal(){$('#modal').classList.add('hidden');$('#modal').setAttribute('aria-hidden','true');document.body.classList.remove('modal-open')}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
