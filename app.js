@@ -49,7 +49,7 @@ function playbookHtml(pb){
  '<section class="content-section"><h3>ویژگی و منفعت برای مشتری</h3><div class="feature-list">'+features.map(x=>'<article class="feature"><strong>'+esc(x.feature)+'</strong><p>'+esc(x.benefit)+'</p></article>').join('')+'</div></section>'+
  (pb.modelDifferences?'<section class="content-section"><h3>تفاوت گزینه‌ها</h3><div class="feature-list">'+pb.modelDifferences.map(x=>'<article class="feature"><strong>'+esc(x.model)+'</strong><p>'+esc(x.detail)+'</p></article>').join('')+'</div></section>':'')+
  '<section class="content-section"><h3>سؤالات کشف نیاز</h3><ol>'+(pb.questions||[]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol></section>'+
- '<section class="content-section"><h3>سناریوی دمو در فروشگاه</h3><ol>'+(pb.demo||[]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol></section>'+
+ '<section class="content-section"><h3>سناریوی دمو در فروشگاه (در صورت در دسترس بودن نسخه دمو)</h3><ol>'+(pb.demo||[]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol></section>'+
  '<section class="content-section"><h3>سؤالات متداول</h3><div class="objections">'+(pb.objections||[]).map(x=>'<article><strong>«'+esc(x.q)+'»</strong><p>'+esc(x.a)+'</p></article>').join('')+'</div></section>'+
  '<section class="content-section"><h3>فروش مکمل</h3><ul>'+(pb.crossSell||[]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></section>'+
  '<section class="guardrails"><h3>خط قرمزهای فروشنده</h3><ul>'+(pb.guardrails||[]).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></section>';
