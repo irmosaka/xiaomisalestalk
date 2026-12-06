@@ -1,33 +1,13 @@
 # GitHub Pages — Branch deployment
 
-This repository publishes a public static site from the root of the `main` branch. A custom GitHub Actions workflow is not required.
+Public site: https://irmosaka.github.io/xiaomisalestalk/
 
-## Required Pages settings
-Open **Settings → Pages** and set:
-- Source: **Deploy from a branch**
-- Branch: **main**
-- Folder: **/(root)**
-- Click **Save**
+Source: Deploy from a branch  
+Branch: `main`  
+Folder: `/(root)`
 
-## Public URL
-https://irmosaka.github.io/xiaomisalestalk/
+Current release scope: source rows 1–150, 150 SKU records, 120 distinct product families, and 120 Sales Talk playbooks.
 
-## Files required in the publishing root
-- `index.html`
-- `app.js`
-- `styles.css`
-- `products.json`
-- `families.json`
-- `playbooks.json`
-- `.nojekyll`
+Images are included for families where an exact family-level product image was identified. A neutral placeholder is used where an exact image was not found.
 
-All required files are currently in the repository root.
-
-## Updates
-Every new commit pushed to `main` is published by GitHub Pages. After saving the publishing source, check the repository's **Actions** tab for the `pages build and deployment` run. The site URL is shown under Settings → Pages after the first successful deployment.
-
-## Public content
-The website is public and does not have login or access control. Only commit information approved for public release. The current `products.json` excludes purchase price, market price, and inventory.
-
-## Current content scope
-The current release contains 185 product families and 11 documented Xiaomi playbooks. Families without a verified playbook remain marked as pending rather than displaying guessed specifications.
+Published catalogue data excludes EANs, model identifiers, prices, cost and stock fields. Eleven previous playbooks retain their verified status; other family guides are initial sales guides and do not invent unverified technical claims.
