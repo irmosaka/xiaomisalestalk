@@ -29,7 +29,7 @@ function render(){
  $('#familyGrid').innerHTML=list.length?list.map(card).join(''):'<div class="empty">موردی با این فیلترها پیدا نشد.</div>';
 }
 function photoBlock(f,cls='family-photo'){
- if(f.imageUrl)return '<div class="'+cls+'"><img src="'+esc(f.imageUrl)+'" alt="'+esc(f.name)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add(\'image-missing\');this.remove();this.parentElement.insertAdjacentHTML(\'beforeend\',\'<span>تصویر در دسترس نیست</span>\')"></div>';
+ if(f.imageUrl)return '<div class="'+cls+'"><img src="'+esc(f.imageUrl)+'" alt="'+esc(f.name)+'" loading="lazy" onerror="this.parentElement.classList.add(\'image-missing\');this.remove();this.parentElement.insertAdjacentHTML(\'beforeend\',\'<span>تصویر در دسترس نیست</span>\')"></div>';
  return '<div class="'+cls+' image-missing" aria-label="تصویر محصول در دسترس نیست"><span>تصویر محصول</span></div>';
 }
 function card(f){
