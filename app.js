@@ -38,8 +38,14 @@ function card(f){
 }
 function openFamily(id){
  const f=families.find(x=>x.id===id);if(!f)return;const pb=playbooks.find(x=>x.id===id),ps=products.filter(x=>x.familyId===id),verified=pb?.contentLevel==='verified';
- $('#modalContent').innerHTML='<div class="modal-heading">'+photoBlock(f,'product-hero-photo')+'<div><span class="category-tag">'+esc(f.category)+'</span><h2>'+esc(f.name)+'</h2><p>'+esc(f.brand)+' · '+num(ps.length)+' تنوع در فهرست</p><span class="status '+(verified?'ready':'pending')+'">'+(verified?'محتوای مستند':'راهنمای فروش اولیه')+'</span></div></div>'+(pb?playbookHtml(pb):'<div class="pending-panel">راهنمای این خانواده در حال تکمیل است.</div>');
+ $('#modalContent').innerHTML+='<div class="modal-heading"><div><span class="category-tag">'+esc(f.category)+'</span><h2>'+esc(f.name)+'</h2><p>'+esc(f.brand)+' · '+num(ps.length)+' تنوع در فهرست</p><span class="status '+(verified?'ready':'pending')+'">'+(verified?'محتوای مستند':'راهنمای فروش اولیه')+'</span></div></div>'+galleryHtml(f)+(pb?playbookHtml(pb):'<div class="pending-panel">راهنمای این خانواده در حال تکمیل است.</div>');
  $('#modal').classList.remove('hidden');$('#modal').setAttribute('aria-hidden','false');document.body.classList.add('modal-open');
+}
+function galleryHtml(f){
+ const urls=Array.isArray(f.imageUrls)&&f.imageUrls.length?f.imageUrls:(f.imageUrl?[f.imageUrl]:[]);
+ const query=encodeURIComponent('Xiaomi '+f.name+' product photos');
+ if(!urls.length)return '<div class="product-gallery empty-gallery">تصویری برای این محصول ثبت نشده است.</div>';
+ return '<section class="product-gallery"><div class="gallery-main"><img id="galleryMain" src="'+esc(urls[0])+'" alt="'+esc(f.name)+'" onerror="this.alt=\'تصویر در دسترس نیست\';this.parentElement.classList.add(\'image-missing\')"></div><div class="gallery-tools"><span>'+num(urls.length)+' تصویر ثبت‌شده</span><a href="https://www.google.com/search?tbm=isch&q='+query+'" target="_blank" rel="noopener">جستجوی تصاویر بیشتر در گوگل ↗</a></div>'+(urls.length>1?'<div class="gallery-thumbs">'+urls.map((u,i)=>'<button type="button" class="gallery-thumb '+(i===0?'active':'')+'" data-gallery-index="'+i+'"><img src="'+esc(u)+'" alt="نمای '+(i+1)+'" loading="lazy"></button>').join('')+'</div>':'')+'</section>';
 }
 function playbookHtml(pb){
  const features=Array.isArray(pb.features)?pb.features:[];
@@ -56,6 +62,6 @@ function playbookHtml(pb){
 }
 $('#search').addEventListener('input',e=>{state.query=e.target.value;render()});$('#sort').addEventListener('change',e=>{state.sort=e.target.value;render()});$('#categoryFilter').addEventListener('change',e=>{state.category=e.target.value;render()});
 $('#clearFilters').addEventListener('click',()=>{state={brand:'Xiaomi',group:'همه',category:'همه',status:'همه',query:'',sort:'ready'};$('#search').value='';$('#sort').value='ready';renderFilters();render()});
-document.addEventListener('click',e=>{const b=e.target.closest('[data-brand]');if(b){state.brand=b.dataset.brand;state.group='همه';state.category='همه';renderFilters();render();return}const g=e.target.closest('[data-group]');if(g){state.group=g.dataset.group;state.category='همه';renderFilters();render();return}const st=e.target.closest('[data-status]');if(st){state.status=st.dataset.status;renderFilters();render();return}const f=e.target.closest('[data-family]');if(f){openFamily(f.dataset.family);return}if(e.target.closest('[data-close]'))closeModal()});
+document.addEventListener('click',e=>{const thumb=e.target.closest('[data-gallery-index]');if(thumb){const wrap=thumb.closest('.product-gallery');const imgs=wrap.querySelectorAll('.gallery-thumb');imgs.forEach(x=>x.classList.remove('active'));thumb.classList.add('active');const chosen=thumb.querySelector('img');const main=wrap.querySelector('#galleryMain');if(main&&chosen)main.src=chosen.src;return}const b=e.target.closest('[data-brand]');if(b){state.brand=b.dataset.brand;state.group='همه';state.category='همه';renderFilters();render();return}const g=e.target.closest('[data-group]');if(g){state.group=g.dataset.group;state.category='همه';renderFilters();render();return}const st=e.target.closest('[data-status]');if(st){state.status=st.dataset.status;renderFilters();render();return}const f=e.target.closest('[data-family]');if(f){openFamily(f.dataset.family);return}if(e.target.closest('[data-close]'))closeModal()});
 function closeModal(){$('#modal').classList.add('hidden');$('#modal').setAttribute('aria-hidden','true');document.body.classList.remove('modal-open')}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
