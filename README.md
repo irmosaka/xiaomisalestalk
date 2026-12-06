@@ -1,22 +1,37 @@
-# Xiaomi Sales Talk — Internal Retail Product Playbook
+# Xiaomi Sales Talk — Public Retail Product Playbook
 
-نسخه توسعه‌ای 0.2 برای آموزش محصول و کمک به مکالمه فروش در نقطه فروش. رابط فارسی و واکنش‌گراست و خانواده‌های محصول را به‌جای تکرار محتوا برای هر رنگ/EAN نمایش می‌دهد.
+نسخه عمومی و واکنش‌گرای راهنمای دانش محصول و مکالمه فروش. این وب‌اپلیکیشن خانواده‌های محصول را نمایش می‌دهد تا محتوای مشترک میان رنگ‌ها و EANهای مختلف تکرار نشود.
 
 ## محتویات
-- `products.json`: شناسه و نام SKU، برند، EAN و دسته‌بندی پاک‌سازی‌شده؛ فاقد قیمت، بهای تمام‌شده و موجودی است.
+- `products.json`: شناسه SKU، نام، برند، EAN و دسته‌بندی؛ بدون قیمت خرید، قیمت بازار و موجودی.
 - `families.json`: گروه‌بندی محصول در سطح خانواده و مدل.
 - `playbooks.json`: راهنمای فروش مستند برای 11 خانواده منتخب Xiaomi.
-- `sources.md`: منابع رسمی استفاده‌شده و یادداشت راستی‌آزمایی.
+- `sources.md`: فهرست منابع و یادداشت‌های راستی‌آزمایی.
 
-## راه‌اندازی محلی
-فایل‌ها را در یک وب‌سرور استاتیک اجرا کنید؛ به دلیل استفاده از `fetch()`، باز کردن مستقیم `index.html` با `file://` مناسب نیست. برای تست، از یک HTTP server محلی استفاده کنید.
+## وب‌سایت
+[مشاهده Xiaomi Sales Talk](https://irmosaka.github.io/xiaomisalestalk/)
 
-## امنیت و انتشار داخلی — مهم
-این برنامه احراز هویت داخلی ندارد و عمداً هیچ رمز عبور ثابت یا کنترل دسترسی سمت مرورگر در آن تعبیه نشده است؛ چنین روشی امنیت واقعی ایجاد نمی‌کند. آن را فقط پشت VPN/SSO یا reverse proxy سازمانی منتشر کنید. اطلاعات قیمت خرید، قیمت بازار و موجودی از داده منتشرشده حذف شده‌اند.
+## انتشار با GitHub Pages
+مخزن Public است و فایل ورودی `index.html` در ریشه شاخه `main` قرار دارد.
 
-مخزن فعلی `irmosaka/xiaomisalestalk` باید Private شود؛ اما Private شدن مخزن به‌تنهایی، GitHub Pages را در همه پلن‌ها به سایت داخلی تبدیل نمی‌کند. انتشار خصوصی Pages برای اعضای سازمان به GitHub Enterprise Cloud نیاز دارد. در پلن‌های عادی، Pages ممکن است عمومی بماند یا هنگام تبدیل مخزن به Private از انتشار خارج شود.
+در مخزن GitHub از مسیر **Settings → Pages**:
+1. در بخش **Build and deployment**، گزینه **Deploy from a branch** را انتخاب کنید.
+2. Branch را روی `main` قرار دهید.
+3. Folder را روی `/ (root)` بگذارید و Save کنید.
+4. پس از تکمیل اجرای Pages، از همان صفحه روی **Visit site** بزنید.
 
-مستندات رسمی: [Repository visibility](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility) · [Privately published GitHub Pages](https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/about-privately-published-github-pages-sites) · [GitHub Pages availability](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+هر بار که نسخه جدیدی از فایل‌ها به شاخه `main` برسد، GitHub Pages باید سایت را مجدداً Build و Deploy کند.
 
-## محدوده محتوای این نسخه
-راهنماهای مستند فعلاً برای 11 خانواده منتخب Xiaomi تهیه شده‌اند. برای بقیه مدل‌ها، محتوا عمداً Pending باقی مانده تا پس از بررسی صفحه رسمی همان مدل و نسخه منطقه‌ای تکمیل شود. مشخصات بازارهای مختلف ممکن است تفاوت داشته باشند؛ نسخه روی جعبه و منبع رسمی همان SKU باید کنترل شود.
+## اجرای محلی
+به دلیل استفاده از `fetch()`، فایل `index.html` را مستقیماً با `file://` باز نکنید. برای اجرای محلی:
+
+```bash
+python -m http.server 8000
+```
+
+سپس `http://localhost:8000` را باز کنید.
+
+## محدوده و دقت محتوا
+راهنماهای مستند فعلاً برای 11 خانواده منتخب Xiaomi تهیه شده‌اند. برای سایر خانواده‌ها، محتوا در وضعیت تکمیل‌نشده باقی می‌ماند تا پس از بررسی صفحه رسمی همان مدل و نسخه منطقه‌ای تکمیل شود. مشخصات بازارهای مختلف ممکن است متفاوت باشد؛ مدل دقیق و منبع رسمی همان SKU باید کنترل شود.
+
+این وب‌سایت عمومی است؛ فقط اطلاعاتی را در مخزن قرار دهید که انتشار عمومی آن مجاز است. در نسخه فعلی، قیمت، بهای تمام‌شده و موجودی در فایل کاتالوگ وجود ندارد.
