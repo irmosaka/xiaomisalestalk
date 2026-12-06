@@ -7,7 +7,10 @@
     "category": "ساعت هوشمند",
     "skuCount": 3,
     "imageUrl": "https://technave.com/data/files/article/202608211033054488.jpg",
-    "contentLevel": "verified"
+    "contentLevel": "verified",
+    "imageUrls": [
+      "https://technave.com/data/files/article/202608211033054488.jpg"
+    ]
   },
   {
     "id": "xiaomi-redmi-watch-6-lite-steel",
@@ -17,7 +20,10 @@
     "category": "ساعت هوشمند",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-watch-6-lite/pc/bg-screen12.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-watch-6-lite/pc/bg-screen12.png"
+    ]
   },
   {
     "id": "xiaomi-redmi-watch-5-lite",
@@ -27,7 +33,10 @@
     "category": "ساعت هوشمند",
     "skuCount": 1,
     "imageUrl": "https://buketomnisportpweb.s3.us-east-2.amazonaws.com/products-images/d7c7NiQILNGLYX7MxSlzCiI5SzDG8dPkqZdaJZGo.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://buketomnisportpweb.s3.us-east-2.amazonaws.com/products-images/d7c7NiQILNGLYX7MxSlzCiI5SzDG8dPkqZdaJZGo.png"
+    ]
   },
   {
     "id": "xiaomi-redmi-watch-6",
@@ -37,7 +46,10 @@
     "category": "ساعت هوشمند",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-watch-6/pc/screen01-bg.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-watch-6/pc/screen01-bg.jpg"
+    ]
   },
   {
     "id": "xiaomi-watch-s5-46",
@@ -47,7 +59,10 @@
     "category": "ساعت هوشمند",
     "skuCount": 3,
     "imageUrl": "https://image.rakuten.co.jp/xiaomiofficial/cabinet/13183530/13261742/main.jpg",
-    "contentLevel": "verified"
+    "contentLevel": "verified",
+    "imageUrls": [
+      "https://image.rakuten.co.jp/xiaomiofficial/cabinet/13183530/13261742/main.jpg"
+    ]
   },
   {
     "id": "xiaomi-redmi-watch-6-lite",
@@ -57,7 +72,10 @@
     "category": "ساعت هوشمند",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-watch-6-lite/pc/bg-screen12.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-watch-6-lite/pc/bg-screen12.png"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-truclean-w30-pro-wet-dry-vacuum-brush",
@@ -67,7 +85,10 @@
     "category": "جارو و زمین‌شوی",
     "skuCount": 1,
     "imageUrl": "https://mi-store.ch/media/e0/4d/c6/1770042548/pn104927-xiaomi-truclean-w30-pro-15.webp",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://mi-store.ch/media/e0/4d/c6/1770042548/pn104927-xiaomi-truclean-w30-pro-15.webp"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-dust-mite-vacuum-cleaner",
@@ -77,7 +98,10 @@
     "category": "جاروبرقی و جارو شارژی",
     "skuCount": 1,
     "imageUrl": "https://www.futurama.co.za/media/catalog/product/cache/ecd08c998766ed656774fbfdfeece653/x/i/xiaomi_dust_mite_vacuum_cleaner.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.futurama.co.za/media/catalog/product/cache/ecd08c998766ed656774fbfdfeece653/x/i/xiaomi_dust_mite_vacuum_cleaner.jpg"
+    ]
   },
   {
     "id": "xiaomi-mijia-vacuum-cleaner-4-pro",
@@ -87,7 +111,10 @@
     "category": "جاروبرقی و جارو شارژی",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-vacuum-cleaner-4-pro/pc/bg-screen01.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-vacuum-cleaner-4-pro/pc/bg-screen01.png"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-dust-mite-vacuum-cleaner-pro",
@@ -97,7 +124,10 @@
     "category": "جاروبرقی و جارو شارژی",
     "skuCount": 1,
     "imageUrl": "https://cdn1.sgliteasset.com/imt/images/product/product-6129669/PDhWz7L367b59a83ac358_1739954819.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cdn1.sgliteasset.com/imt/images/product/product-6129669/PDhWz7L367b59a83ac358_1739954819.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-dust-mite-vacuum-cleaner-2-pro",
@@ -107,7 +137,10 @@
     "category": "جاروبرقی و جارو شارژی",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-dust-mite-vacuum-cleaner-2-pro/pc/xiaomcleaner2pro_pc1.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-dust-mite-vacuum-cleaner-2-pro/pc/xiaomcleaner2pro_pc1.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-truclean-w20-wet-dry-vacuum",
@@ -117,7 +150,10 @@
     "category": "جاروبرقی و جارو شارژی",
     "skuCount": 1,
     "imageUrl": "https://i5.walmartimages.com/asr/ac94552f-ff28-4dd5-8380-b0da1118ff51.66d4180323143b7fd367efe4101a78ac.jpeg?odnBg=FFFFFF&odnHeight=612&odnWidth=612",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i5.walmartimages.com/asr/ac94552f-ff28-4dd5-8380-b0da1118ff51.66d4180323143b7fd367efe4101a78ac.jpeg?odnBg=FFFFFF&odnHeight=612&odnWidth=612"
+    ]
   },
   {
     "id": "xiaomi-mijia-vacuum-cleaner-4-c",
@@ -127,7 +163,10 @@
     "category": "جاروبرقی و جارو شارژی",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-vacuum-cleaner-4c/pc/bg-screen01.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-vacuum-cleaner-4c/pc/bg-screen01.png"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-65w-gan-charger",
@@ -137,7 +176,10 @@
     "category": "شارژر و برق‌رسانی",
     "skuCount": 1,
     "imageUrl": "https://imgaz.staticbg.com/thumb/large/oaupload/banggood/images/05/92/ea76661c-6149-4144-8c15-5aa24df9fafc.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://imgaz.staticbg.com/thumb/large/oaupload/banggood/images/05/92/ea76661c-6149-4144-8c15-5aa24df9fafc.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-4k-tv-stick-ob6",
@@ -147,7 +189,10 @@
     "category": "استریمینگ و TV Stick",
     "skuCount": 2,
     "imageUrl": "https://resource.ewe.rs/products/TVT00192_4.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://resource.ewe.rs/products/TVT00192_4.jpg"
+    ]
   },
   {
     "id": "xiaomi-tv-stick-2k",
@@ -157,7 +202,10 @@
     "category": "استریمینگ و TV Stick",
     "skuCount": 1,
     "imageUrl": "https://cimg.cowave.kr/image/vendor_inventory/fca8/c1002a19ded6cff0b07d613cf5c34696ebd4bafa08c750698ebafa94b4fe.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cimg.cowave.kr/image/vendor_inventory/fca8/c1002a19ded6cff0b07d613cf5c34696ebd4bafa08c750698ebafa94b4fe.jpg"
+    ]
   },
   {
     "id": "xiaomi-tv-box-s-3rd-gen",
@@ -167,7 +215,10 @@
     "category": "TV Box و پخش‌کننده",
     "skuCount": 2,
     "imageUrl": "https://ae01.alicdn.com/kf/Sf9bb4f9237414b1392843bdae98387beY.jpg",
-    "contentLevel": "verified"
+    "contentLevel": "verified",
+    "imageUrls": [
+      "https://ae01.alicdn.com/kf/Sf9bb4f9237414b1392843bdae98387beY.jpg"
+    ]
   },
   {
     "id": "xiaomi-tv-a-pro-32-2026",
@@ -177,7 +228,10 @@
     "category": "تلویزیون",
     "skuCount": 1,
     "imageUrl": "https://i05.appmifile.com/198_item_hu/04/11/2025/b9c70a60718915731b2beb7725601486.png?q=85&thumb=1",
-    "contentLevel": "verified"
+    "contentLevel": "verified",
+    "imageUrls": [
+      "https://i05.appmifile.com/198_item_hu/04/11/2025/b9c70a60718915731b2beb7725601486.png?q=85&thumb=1"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-tv-a-pro-75-2026",
@@ -187,7 +241,10 @@
     "category": "تلویزیون",
     "skuCount": 1,
     "imageUrl": "https://i05.appmifile.com/16_item_at/21/09/2025/c345e460b220e0c4ade7890cffe07041.png?q=85&thumb=1",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i05.appmifile.com/16_item_at/21/09/2025/c345e460b220e0c4ade7890cffe07041.png?q=85&thumb=1"
+    ]
   },
   {
     "id": "xiaomi-tv-max-100-2025",
@@ -197,7 +254,10 @@
     "category": "تلویزیون",
     "skuCount": 1,
     "imageUrl": "https://www.andreashop.sk/files/Xiaomi%20TV%20Max%20100%202025%201.png",
-    "contentLevel": "verified"
+    "contentLevel": "verified",
+    "imageUrls": [
+      "https://www.andreashop.sk/files/Xiaomi%20TV%20Max%20100%202025%201.png"
+    ]
   },
   {
     "id": "xiaomi-tv-s-mini-led-2026",
@@ -207,7 +267,10 @@
     "category": "تلویزیون",
     "skuCount": 4,
     "imageUrl": "https://media.nedigital.sg/fairprice/90251067_XL1_20260611123849_118c5314003932966a4d5b654e76867c.jpg",
-    "contentLevel": "verified"
+    "contentLevel": "verified",
+    "imageUrls": [
+      "https://media.nedigital.sg/fairprice/90251067_XL1_20260611123849_118c5314003932966a4d5b654e76867c.jpg"
+    ]
   },
   {
     "id": "xiaomi-tv-a-43-2026",
@@ -217,7 +280,10 @@
     "category": "تلویزیون",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-tv-a-43-2026/pc/xiaomitva-pc1.jpg",
-    "contentLevel": "verified"
+    "contentLevel": "verified",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-tv-a-43-2026/pc/xiaomitva-pc1.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-electric-toothbrush-t501-replacemen",
@@ -227,7 +293,10 @@
     "category": "بهداشت دهان و دندان",
     "skuCount": 1,
     "imageUrl": "https://www.bishopmi.com/Uploads/pro/66a21cd89bfc6.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.bishopmi.com/Uploads/pro/66a21cd89bfc6.png"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-oscillation-electric-toothbrush-pro",
@@ -237,7 +306,10 @@
     "category": "بهداشت دهان و دندان",
     "skuCount": 1,
     "imageUrl": "https://enation.com.my/images/com_hikashop/upload/12_1194246539.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://enation.com.my/images/com_hikashop/upload/12_1194246539.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-electric-toothbrush-t302",
@@ -247,7 +319,10 @@
     "category": "بهداشت دهان و دندان",
     "skuCount": 1,
     "imageUrl": "https://cdn.webshopapp.com/shops/285679/files/451204681/xiaomi-electric-toothbrush-t302-blue.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cdn.webshopapp.com/shops/285679/files/451204681/xiaomi-electric-toothbrush-t302-blue.jpg"
+    ]
   },
   {
     "id": "xiaomi-mijia-smart-servo-oscillation-electric-toothbrus",
@@ -257,7 +332,10 @@
     "category": "بهداشت دهان و دندان",
     "skuCount": 2,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-smart-servo-oscillation-electric-toothbrush-pro/pc/screen01-bg-new1-pc.jpg?q=100",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-smart-servo-oscillation-electric-toothbrush-pro/pc/screen01-bg-new1-pc.jpg?q=100"
+    ]
   },
   {
     "id": "xiaomi-mi-cordless-screwdriver",
@@ -267,7 +345,10 @@
     "category": "ابزار و تعمیرات",
     "skuCount": 1,
     "imageUrl": "https://down-my.img.susercontent.com/file/my-11134207-7rasl-m5d3pp0wbbzd59",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://down-my.img.susercontent.com/file/my-11134207-7rasl-m5d3pp0wbbzd59"
+    ]
   },
   {
     "id": "xiaomi-mi-16-in-1-ratchet-screwdriver",
@@ -277,7 +358,10 @@
     "category": "ابزار و تعمیرات",
     "skuCount": 1,
     "imageUrl": "https://a.allegroimg.com/original/118d7c/0af6877147f0a247bded6154f5c9/WKRETAK-PRECYZYJNY-Xiaomi-Mi-16-in-1-Ratchet-Screwdriver-GRZECHOTKA-BITY",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://a.allegroimg.com/original/118d7c/0af6877147f0a247bded6154f5c9/WKRETAK-PRECYZYJNY-Xiaomi-Mi-16-in-1-Ratchet-Screwdriver-GRZECHOTKA-BITY"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-electric-precision-screwdriver",
@@ -287,7 +371,10 @@
     "category": "ابزار و تعمیرات",
     "skuCount": 1,
     "imageUrl": "https://img.joomcdn.net/e54e29aa5fdd0076a267c704abe0b68aa68a7d9b_original.jpeg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://img.joomcdn.net/e54e29aa5fdd0076a267c704abe0b68aa68a7d9b_original.jpeg"
+    ]
   },
   {
     "id": "xiaomi-mi-lcd-writing-tablet-13-5",
@@ -297,7 +384,10 @@
     "category": "لوازم نوشتاری و دیجیتال",
     "skuCount": 1,
     "imageUrl": "https://salt.tikicdn.com/ts/product/5d/9d/8d/fdfef444956b117871d95544475446bd.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://salt.tikicdn.com/ts/product/5d/9d/8d/fdfef444956b117871d95544475446bd.png"
+    ]
   },
   {
     "id": "xiaomi-mi-wireless-switch",
@@ -307,7 +397,10 @@
     "category": "کنترل خانه هوشمند",
     "skuCount": 1,
     "imageUrl": "https://xiaomistoreph.com/cdn/shop/products/MiWebsite-MiWirelessSwitch_2400x2400.png?v=1598249523",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://xiaomistoreph.com/cdn/shop/products/MiWebsite-MiWirelessSwitch_2400x2400.png?v=1598249523"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-handheld-steam-iron-ek",
@@ -317,7 +410,10 @@
     "category": "لوازم آشپزخانه",
     "skuCount": 1,
     "imageUrl": "https://i03.appmifile.com/338_item_in/23/04/2024/9fc06e1625dc7d2f5d50460dc9857d9b.png?q=85&thumb=1&w=400",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i03.appmifile.com/338_item_in/23/04/2024/9fc06e1625dc7d2f5d50460dc9857d9b.png?q=85&thumb=1&w=400"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-sport-water-bottle",
@@ -327,7 +423,10 @@
     "category": "ورزش و نوشیدنی",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/200_item_au/19/09/2025/e3b2924ed7b13c4167e5d6d5de652b2a.png?q=85&thumb=1",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/200_item_au/19/09/2025/e3b2924ed7b13c4167e5d6d5de652b2a.png?q=85&thumb=1"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-jump-rope",
@@ -337,7 +436,10 @@
     "category": "ورزش و نوشیدنی",
     "skuCount": 1,
     "imageUrl": "https://www.cdiscount.com/pdt2/3/4/3/2/700x700/aaapr94343/rw/xiaomi-smart-jump-rope.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.cdiscount.com/pdt2/3/4/3/2/700x700/aaapr94343/rw/xiaomi-smart-jump-rope.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-straw-mug",
@@ -347,7 +449,10 @@
     "category": "ورزش و نوشیدنی",
     "skuCount": 1,
     "imageUrl": "https://cdn.atacadoconnect.com/produtos/1197082/copo-xiaomi-straw-mug-bhr9540gl-1l-branco-1197082-79982.webp",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cdn.atacadoconnect.com/produtos/1197082/copo-xiaomi-straw-mug-bhr9540gl-1l-branco-1197082-79982.webp"
+    ]
   },
   {
     "id": "xiaomi-sound-outdoor",
@@ -357,7 +462,10 @@
     "category": "اسپیکر",
     "skuCount": 2,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-sound-outdoor/PC/4e9a2f8c1d6b0a5f3e7c2098b12d45e1.jpeg",
-    "contentLevel": "verified"
+    "contentLevel": "verified",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-sound-outdoor/PC/4e9a2f8c1d6b0a5f3e7c2098b12d45e1.jpeg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-speaker-lite",
@@ -367,7 +475,10 @@
     "category": "اسپیکر",
     "skuCount": 1,
     "imageUrl": "https://i05.appmifile.com/888_item_de/26/04/2023/9f575ebb225154df5b82323e4c94c94f.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i05.appmifile.com/888_item_de/26/04/2023/9f575ebb225154df5b82323e4c94c94f.png"
+    ]
   },
   {
     "id": "xiaomi-mi-automatic-foaming-soap-dispenser",
@@ -377,7 +488,10 @@
     "category": "بهداشت و نظافت خانگی",
     "skuCount": 1,
     "imageUrl": "https://i0.wp.com/mstore.ie/wp-content/uploads/2023/11/330610_155936.webp?fit=1000%2C1000&ssl=1",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i0.wp.com/mstore.ie/wp-content/uploads/2023/11/330610_155936.webp?fit=1000%2C1000&ssl=1"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-automatic-soap-dispenser",
@@ -387,7 +501,10 @@
     "category": "بهداشت و نظافت خانگی",
     "skuCount": 2,
     "imageUrl": "https://simlimsquare.com.sg/image/images/img_68d156b4742b5.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://simlimsquare.com.sg/image/images/img_68d156b4742b5.jpg"
+    ]
   },
   {
     "id": "xiaomi-camera-c201",
@@ -397,7 +514,10 @@
     "category": "خانه هوشمند",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/637_item_ph/14/04/2026/e64c5bb3fb4456d2080ea3f3b0925c14.png?q=85&thumb=1",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/637_item_ph/14/04/2026/e64c5bb3fb4456d2080ea3f3b0925c14.png?q=85&thumb=1"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-doorbell-3s",
@@ -407,7 +527,10 @@
     "category": "خانه هوشمند",
     "skuCount": 1,
     "imageUrl": "https://down-id.img.susercontent.com/file/sg-11134301-7rd6e-m6qq765wvouyfc",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://down-id.img.susercontent.com/file/sg-11134301-7rd6e-m6qq765wvouyfc"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-pet-fountain-2",
@@ -417,7 +540,10 @@
     "category": "خانه هوشمند",
     "skuCount": 1,
     "imageUrl": "https://www.mi-il.co.il/images/site/products/cf0a8102-ab64-4995-b737-96cf567e8f95.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.mi-il.co.il/images/site/products/cf0a8102-ab64-4995-b737-96cf567e8f95.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-electric-shaver-s301",
@@ -427,7 +553,10 @@
     "category": "اصلاح و مراقبت شخصی",
     "skuCount": 1,
     "imageUrl": "https://cdn.wasserman.eu/generated/images/s240/3837173/xiaomi-electric-shaver-s301",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cdn.wasserman.eu/generated/images/s240/3837173/xiaomi-electric-shaver-s301"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-electric-shaver-s101",
@@ -437,7 +566,10 @@
     "category": "اصلاح و مراقبت شخصی",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/230_item_my/07/05/2024/63171b528b14c594a9094adaaef155c6.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/230_item_my/07/05/2024/63171b528b14c594a9094adaaef155c6.png"
+    ]
   },
   {
     "id": "xiaomi-mijia-electric-shaver-pro-portable",
@@ -447,7 +579,10 @@
     "category": "اصلاح و مراقبت شخصی",
     "skuCount": 2,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-electric-shaver-pro/pc/kv-first-img.webp?q=100",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-electric-shaver-pro/pc/kv-first-img.webp?q=100"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-zoom-floor-selfie-stick-tripod-62",
@@ -457,7 +592,10 @@
     "category": "عکاسی و تولید محتوا",
     "skuCount": 1,
     "imageUrl": "https://down-th.img.susercontent.com/file/th-11134207-81ztc-mhzyupu83rwg06",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://down-th.img.susercontent.com/file/th-11134207-81ztc-mhzyupu83rwg06"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-selfie-stick-tripod-mini",
@@ -467,7 +605,10 @@
     "category": "عکاسی و تولید محتوا",
     "skuCount": 1,
     "imageUrl": "https://mi-srbija.rs/storage/media/thumbs/2026/01/37313/772a3c2d-a6d9-470a-b985-07b63513480f-2000x.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://mi-srbija.rs/storage/media/thumbs/2026/01/37313/772a3c2d-a6d9-470a-b985-07b63513480f-2000x.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-electric-scooter-fast-charger-2",
@@ -477,7 +618,10 @@
     "category": "لوازم جانبی اسکوتر",
     "skuCount": 1,
     "imageUrl": "https://www.notebookcheck.biz/fileadmin/Notebooks/News/_nc5/Xiaomi-Electric-Scooter-Fast-Charger-2-Bild.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.notebookcheck.biz/fileadmin/Notebooks/News/_nc5/Xiaomi-Electric-Scooter-Fast-Charger-2-Bild.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-electric-scooter-5-plus",
@@ -487,7 +631,10 @@
     "category": "اسکوتر برقی",
     "skuCount": 1,
     "imageUrl": "https://www.e-scooteruaehub.com/cdn/shop/files/25.12.2025_18.42.59_REC_1200x1200.png?v=1766674102",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.e-scooteruaehub.com/cdn/shop/files/25.12.2025_18.42.59_REC_1200x1200.png?v=1766674102"
+    ]
   },
   {
     "id": "xiaomi-mi-electric-scooter-essential-25702",
@@ -497,7 +644,10 @@
     "category": "اسکوتر برقی",
     "skuCount": 1,
     "imageUrl": "https://cdn.ksyru0-fusion.fds.api.mi-img.com/b2c-mishop-pms-ru/pms_1595318898.66775354.png?height=400&width=400",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cdn.ksyru0-fusion.fds.api.mi-img.com/b2c-mishop-pms-ru/pms_1595318898.66775354.png?height=400&width=400"
+    ]
   },
   {
     "id": "xiaomi-mi-smart-scale-s200",
@@ -507,7 +657,10 @@
     "category": "ترازو و پایش سلامت",
     "skuCount": 2,
     "imageUrl": "https://i05.appmifile.com/969_item_de/22/07/2025/7c7b9ba720fffb439ca1f5f5f4eab0cf.png?q=85&thumb=1",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i05.appmifile.com/969_item_de/22/07/2025/7c7b9ba720fffb439ca1f5f5f4eab0cf.png?q=85&thumb=1"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-self-install-smart-lock",
@@ -517,7 +670,10 @@
     "category": "قفل هوشمند",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-self-install-smart-lock/pc/pc1_kv_lock.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-self-install-smart-lock/pc/pc1_kv_lock.jpg"
+    ]
   },
   {
     "id": "xiaomi-robot-vacuum-s40",
@@ -527,7 +683,10 @@
     "category": "جارو رباتیک",
     "skuCount": 2,
     "imageUrl": "https://smartbuy-me.com/cdn/shop/files/XiaomiRobotVacuumS40-topback.png?v=1764161289",
-    "contentLevel": "verified"
+    "contentLevel": "verified",
+    "imageUrls": [
+      "https://smartbuy-me.com/cdn/shop/files/XiaomiRobotVacuumS40-topback.png?v=1764161289"
+    ]
   },
   {
     "id": "xiaomi-robot-vacuum-6pro",
@@ -537,7 +696,10 @@
     "category": "جارو رباتیک",
     "skuCount": 2,
     "imageUrl": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cfit%3Dpad%2Cformat%3Dwebp%2Cquality%3D70/images/S600983008_1?1790083512%3Fg=0",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cfit%3Dpad%2Cformat%3Dwebp%2Cquality%3D70/images/S600983008_1?1790083512%3Fg=0"
+    ]
   },
   {
     "id": "xiaomi-robot-vacuum-h50-pro",
@@ -547,7 +709,10 @@
     "category": "جارو رباتیک",
     "skuCount": 1,
     "imageUrl": "https://precosnoparaguai.s3.amazonaws.com/product_images/1762588c-fcb8-4d1b-8a26-b5f8241439aa.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://precosnoparaguai.s3.amazonaws.com/product_images/1762588c-fcb8-4d1b-8a26-b5f8241439aa.png"
+    ]
   },
   {
     "id": "xiaomi-robot-vacuum-6",
@@ -557,7 +722,10 @@
     "category": "جارو رباتیک",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/pc1_name_bg.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/pc1_name_bg.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-multifunctional-rice-cooker",
@@ -567,7 +735,10 @@
     "category": "لوازم آشپزخانه",
     "skuCount": 1,
     "imageUrl": "https://down-ph.img.susercontent.com/file/ph-11134208-7r98q-lv9rjpvig5xua4",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://down-ph.img.susercontent.com/file/ph-11134208-7r98q-lv9rjpvig5xua4"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-portable-photo-printer-pro",
@@ -577,7 +748,10 @@
     "category": "عکاسی و چاپ همراه",
     "skuCount": 1,
     "imageUrl": "https://img.beryko.cz/data/xiaomi/Xiaomi%20Portable%20Photo%20Printer%20Pro/hero.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://img.beryko.cz/data/xiaomi/Xiaomi%20Portable%20Photo%20Printer%20Pro/hero.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-gaming-mouse-lite",
@@ -587,7 +761,10 @@
     "category": "ماوس و لوازم جانبی کامپیوتر",
     "skuCount": 1,
     "imageUrl": "https://chiaki.vn/upload/news/content/2022/06/chuot-xiaomi-gaming-mouse-lite-yxsb01ym-chiaki-vn-2-png-1654226036-03062022101356.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://chiaki.vn/upload/news/content/2022/06/chuot-xiaomi-gaming-mouse-lite-yxsb01ym-chiaki-vn-2-png-1654226036-03062022101356.png"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-wireless-mouse-comfort-edition",
@@ -597,7 +774,10 @@
     "category": "ماوس و لوازم جانبی کامپیوتر",
     "skuCount": 2,
     "imageUrl": "https://down-id.img.susercontent.com/file/sg-11134201-822yc-mhwxpogs0lc59b",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://down-id.img.susercontent.com/file/sg-11134201-822yc-mhwxpogs0lc59b"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-wireless-mouse-3",
@@ -607,7 +787,10 @@
     "category": "ماوس و لوازم جانبی کامپیوتر",
     "skuCount": 3,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-wireless-mouse-3/pc/237b43ba65769ef92cd42de4ca775973.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-wireless-mouse-3/pc/237b43ba65769ef92cd42de4ca775973.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-mini-led-gaming-monitor-g-pro-27i",
@@ -617,7 +800,10 @@
     "category": "مانیتور",
     "skuCount": 1,
     "imageUrl": "https://xiaomiexclusive.ru/files/item/AnyConv.com__1%20%2823%29.jpeg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://xiaomiexclusive.ru/files/item/AnyConv.com__1%20%2823%29.jpeg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-massage-gun-mini-2",
@@ -627,7 +813,10 @@
     "category": "ماساژ و ریکاوری",
     "skuCount": 1,
     "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/107/MTA-182670892/xiaomi_xiaomi_alat_pijat_elektrik_pundak_punggung_massage_gun_mini_2_with_3_head_full03_i0qsuu4u.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/107/MTA-182670892/xiaomi_xiaomi_alat_pijat_elektrik_pundak_punggung_massage_gun_mini_2_with_3_head_full03_i0qsuu4u.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-luggage-classic-pro-24",
@@ -637,7 +826,10 @@
     "category": "چمدان و سفر",
     "skuCount": 2,
     "imageUrl": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/6941812785904_1.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/6941812785904_1.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-luggage-classic-pro-20",
@@ -647,7 +839,10 @@
     "category": "چمدان و سفر",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/789_item_ae/06/06/2025/6d0f09a697be11878a914d8bdf9f7cf7.png?q=85&thumb=1",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/789_item_ae/06/06/2025/6d0f09a697be11878a914d8bdf9f7cf7.png?q=85&thumb=1"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-front-opening-luggage-20",
@@ -657,7 +852,10 @@
     "category": "چمدان و سفر",
     "skuCount": 1,
     "imageUrl": "https://img1.mydrivers.com/img/20240523/904e9405-d481-44fb-b682-6a796ec86919.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://img1.mydrivers.com/img/20240523/904e9405-d481-44fb-b682-6a796ec86919.png"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-luggage-classic-pro-28",
@@ -667,7 +865,10 @@
     "category": "چمدان و سفر",
     "skuCount": 2,
     "imageUrl": "https://thumb.pccomponentes.com/w-530-530/articles/1087/10875243/1514-xiaomi-luggage-classic-pro-28-maleta-de-viaje-rigida-104l-gris-opiniones.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://thumb.pccomponentes.com/w-530-530/articles/1087/10875243/1514-xiaomi-luggage-classic-pro-28-maleta-de-viaje-rigida-104l-gris-opiniones.jpg"
+    ]
   },
   {
     "id": "xiaomi-mijia-lint-remover-2",
@@ -677,7 +878,10 @@
     "category": "مراقبت لباس",
     "skuCount": 1,
     "imageUrl": "https://cdn.othoba.com/images/thumbs/1215545_xiaomi-mijia-lint-remover-2-clothes-fuzz-pellet-sweater-triimmer-machine-6-leaf-blade_400.jpeg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cdn.othoba.com/images/thumbs/1215545_xiaomi-mijia-lint-remover-2-clothes-fuzz-pellet-sweater-triimmer-machine-6-leaf-blade_400.jpeg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-lightstrip-pro",
@@ -687,7 +891,10 @@
     "category": "روشنایی هوشمند",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/858_operatorx_operatorx_xm/02/09/2022/b18a3d8d035f75be96a81f313948d4c6.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/858_operatorx_operatorx_xm/02/09/2022/b18a3d8d035f75be96a81f313948d4c6.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-night-light-3-gl58251",
@@ -697,7 +904,10 @@
     "category": "روشنایی هوشمند",
     "skuCount": 1,
     "imageUrl": "https://ph-live-01.slatic.net/p/0feb4477fa57f4b1967d837f1f8adf50.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://ph-live-01.slatic.net/p/0feb4477fa57f4b1967d837f1f8adf50.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-laser-measure",
@@ -707,7 +917,10 @@
     "category": "ابزار اندازه‌گیری",
     "skuCount": 1,
     "imageUrl": "https://tiendaselectron.com/107603-large_default/xiaomi-smart-laser-measure-bhr5596gl.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://tiendaselectron.com/107603-large_default/xiaomi-smart-laser-measure-bhr5596gl.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-electric-kettle-2",
@@ -717,7 +930,10 @@
     "category": "لوازم آشپزخانه",
     "skuCount": 1,
     "imageUrl": "https://data.planeo.sk/planeo/41/xiaomi/41016522/kanvica-xiaomi_1697723833.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://data.planeo.sk/planeo/41/xiaomi/41016522/kanvica-xiaomi_1697723833.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-electric-kettle-2-lite",
@@ -727,7 +943,10 @@
     "category": "لوازم آشپزخانه",
     "skuCount": 1,
     "imageUrl": "https://i05.appmifile.com/186_item_rs/10/12/2025/c7842b253d5817c097b8f22b5f344300.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i05.appmifile.com/186_item_rs/10/12/2025/c7842b253d5817c097b8f22b5f344300.png"
+    ]
   },
   {
     "id": "xiaomi-mijia-smart-air-purifier-with-humidification-pro",
@@ -737,7 +956,10 @@
     "category": "تصفیه و رطوبت هوا",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-smart-air-purifier-with-humidification-pro/pc/bg-screen01.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-smart-air-purifier-with-humidification-pro/pc/bg-screen01.png"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-temperature-and-humidity-monitor-clock359",
@@ -747,7 +969,10 @@
     "category": "پایش محیط",
     "skuCount": 1,
     "imageUrl": "https://www.tutiendaexperta.com/4326-large_default_2x/reloj-monitor-xiaomi-temperatura-y-humedad.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.tutiendaexperta.com/4326-large_default_2x/reloj-monitor-xiaomi-temperatura-y-humedad.jpg"
+    ]
   },
   {
     "id": "redmi-headphones-neo",
@@ -757,7 +982,10 @@
     "category": "هدفون",
     "skuCount": 3,
     "imageUrl": "https://thumbnail.image.rakuten.co.jp/%400_mall/xiaomiofficial/cabinet/13183530/13240940/main.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://thumbnail.image.rakuten.co.jp/%400_mall/xiaomiofficial/cabinet/13183530/13240940/main.jpg"
+    ]
   },
   {
     "id": "xiaomi-mi-x-simpleway-foaming-hand-soap",
@@ -767,7 +995,10 @@
     "category": "بهداشت و نظافت خانگی",
     "skuCount": 1,
     "imageUrl": "https://home-xiaomi.ru/d/xiaomi-simpleway-automatic-soap-dispenser-2-800x800.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://home-xiaomi.ru/d/xiaomi-simpleway-automatic-soap-dispenser-2-800x800.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-cordless-hair-straightener-brush",
@@ -777,7 +1008,10 @@
     "category": "مراقبت مو",
     "skuCount": 1,
     "imageUrl": "https://cdn1.sgliteasset.com/imt/images/product/product-6679224/A15pGb1O686778293dc06_1751611433.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cdn1.sgliteasset.com/imt/images/product/product-6679224/A15pGb1O686778293dc06_1751611433.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-compact-hair-dryer-h101",
@@ -787,7 +1021,10 @@
     "category": "مراقبت مو",
     "skuCount": 2,
     "imageUrl": "https://cdnpro.eraspace.com/pub/media/wysiwyg/Deskripsi_PDP/ImagePDP2023/Xiaomi_Compact_Hair_Dryera.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cdnpro.eraspace.com/pub/media/wysiwyg/Deskripsi_PDP/ImagePDP2023/Xiaomi_Compact_Hair_Dryera.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-hair-clipper-2",
@@ -797,7 +1034,10 @@
     "category": "اصلاح و مراقبت شخصی",
     "skuCount": 1,
     "imageUrl": "https://down-sg.img.susercontent.com/file/sg-11134207-7rdyd-mbns1kshnqxoc0",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://down-sg.img.susercontent.com/file/sg-11134207-7rdyd-mbns1kshnqxoc0"
+    ]
   },
   {
     "id": "xiaomi-mijia-smart-audio-glasses-aviator",
@@ -807,7 +1047,10 @@
     "category": "عینک صوتی",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-smart-audio-glasses/pc/aygcygfyuagfluyayufgyugfayugfyuwgfwgfgwyufgy1.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-smart-audio-glasses/pc/aygcygfyuagfluyayufgyugfayugfyuwgfwgfgwyufgy1.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-water-flosser-replacement-tips",
@@ -817,7 +1060,10 @@
     "category": "بهداشت دهان و دندان",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/405_item_th/25/02/2025/eaec06667f9d8c2eef09301a1486866e.png?q=85&thumb=1",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/405_item_th/25/02/2025/eaec06667f9d8c2eef09301a1486866e.png?q=85&thumb=1"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-tower-fan-2",
@@ -827,7 +1073,10 @@
     "category": "پنکه و گردش هوا",
     "skuCount": 1,
     "imageUrl": "https://data.electroline.cy/uploads/product-images/6a0d6f6f3fb38_1779265391.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://data.electroline.cy/uploads/product-images/6a0d6f6f3fb38_1779265391.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-standing-fan-2",
@@ -837,7 +1086,10 @@
     "category": "پنکه و گردش هوا",
     "skuCount": 1,
     "imageUrl": "https://cellphones.com.vn/media/catalog/product/_/0/_0005_2020-xiaomi-mijia-smart-ng-2-pro_1_.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cellphones.com.vn/media/catalog/product/_/0/_0005_2020-xiaomi-mijia-smart-ng-2-pro_1_.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-standing-fan-2-pro",
@@ -847,7 +1099,10 @@
     "category": "پنکه و گردش هوا",
     "skuCount": 1,
     "imageUrl": "https://www.grover.com/_next/image?q=75&url=https%3A%2F%2Fres.cloudinary.com%2Fgrover%2Fimage%2Fupload%2Fe_trim%2Fb_white%2Cc_pad%2Cdpr_2.0%2Ch_500%2Cw_520%2Ff_auto%2Cq_auto%2Fv1685720410%2Fae7pv7v0ua5c1h60vfg8.png&w=3840",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.grover.com/_next/image?q=75&url=https%3A%2F%2Fres.cloudinary.com%2Fgrover%2Fimage%2Fupload%2Fe_trim%2Fb_white%2Cc_pad%2Cdpr_2.0%2Ch_500%2Cw_520%2Ff_auto%2Cq_auto%2Fv1685720410%2Fae7pv7v0ua5c1h60vfg8.png&w=3840"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-standing-air-circulation-fan",
@@ -857,7 +1112,10 @@
     "category": "پنکه و گردش هوا",
     "skuCount": 1,
     "imageUrl": "https://www.comx.co.za/i/xiaomi/265647_IMG2.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.comx.co.za/i/xiaomi/265647_IMG2.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-rechargeable-mini-fan",
@@ -867,7 +1125,10 @@
     "category": "پنکه و گردش هوا",
     "skuCount": 1,
     "imageUrl": "https://erp-image.sgliteasset.com/_next/image?q=100&url=https%3A%2F%2Fcdn1.sgliteasset.com%2Fimt%2Fimages%2Fproduct%2Fproduct-6279987%2FMUA4Acoo67dd2482d0916_1742546050.jpg&w=3840",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://erp-image.sgliteasset.com/_next/image?q=100&url=https%3A%2F%2Fcdn1.sgliteasset.com%2Fimt%2Fimages%2Fproduct%2Fproduct-6279987%2FMUA4Acoo67dd2482d0916_1742546050.jpg&w=3840"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-desktop-air-circulation-fan",
@@ -877,7 +1138,10 @@
     "category": "پنکه و گردش هوا",
     "skuCount": 1,
     "imageUrl": "https://i05.appmifile.com/871_item_es/16/07/2025/3e143f22f37236df45a13ed675515bb3.png?q=85&thumb=1&w=500",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i05.appmifile.com/871_item_es/16/07/2025/3e143f22f37236df45a13ed675515bb3.png?q=85&thumb=1&w=500"
+    ]
   },
   {
     "id": "xiaomi-mijia-semi-automatic-espresso-machine",
@@ -887,7 +1151,10 @@
     "category": "لوازم آشپزخانه",
     "skuCount": 1,
     "imageUrl": "https://i05.appmifile.com/710_item_uk/12/12/2025/bb8dde7548cccab29996c4952c64b131.png?q=85&thumb=1",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i05.appmifile.com/710_item_uk/12/12/2025/bb8dde7548cccab29996c4952c64b131.png?q=85&thumb=1"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-water-dispenser",
@@ -897,7 +1164,10 @@
     "category": "آب‌سردکن و آب‌ریز",
     "skuCount": 1,
     "imageUrl": "https://down-sg.img.susercontent.com/file/sg-11134201-7rcc7-ltf3ouj3mkub2a",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://down-sg.img.susercontent.com/file/sg-11134201-7rcc7-ltf3ouj3mkub2a"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-scent-diffuser-refill",
@@ -907,7 +1177,10 @@
     "category": "رایحه و خوشبوکننده",
     "skuCount": 1,
     "imageUrl": "https://down-ph.img.susercontent.com/file/cn-11134207-7ras8-m81obzpjwib6d7",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://down-ph.img.susercontent.com/file/cn-11134207-7ras8-m81obzpjwib6d7"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-electric-pressure-cooker-4-8l",
@@ -917,7 +1190,10 @@
     "category": "لوازم آشپزخانه",
     "skuCount": 1,
     "imageUrl": "https://www.xiaomishop.hu/img/52931/TF00169774/TF00169774.webp",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.xiaomishop.hu/img/52931/TF00169774/TF00169774.webp"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-portable-electric-air-compressor-2-pro",
@@ -927,7 +1203,10 @@
     "category": "کمپرسور و ابزار خودرو",
     "skuCount": 1,
     "imageUrl": "https://down-ph.img.susercontent.com/file/ph-11134208-7rasi-m2qge2gdfe9e80",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://down-ph.img.susercontent.com/file/ph-11134208-7rasi-m2qge2gdfe9e80"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-portable-electric-air-compressor-2",
@@ -937,7 +1216,10 @@
     "category": "کمپرسور و ابزار خودرو",
     "skuCount": 1,
     "imageUrl": "https://down-my.img.susercontent.com/file/my-11134207-7rasi-m659xvo8iuawc0",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://down-my.img.susercontent.com/file/my-11134207-7rasi-m659xvo8iuawc0"
+    ]
   },
   {
     "id": "xiaomi-mijia-compact-portable-electric-air-compressor",
@@ -947,7 +1229,10 @@
     "category": "کمپرسور و ابزار خودرو",
     "skuCount": 1,
     "imageUrl": "https://www.transitionvelo.com/content/uploads/2026/03/Test-Mijia-Compact-Electric-Compressor-1-1536x864.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.transitionvelo.com/content/uploads/2026/03/Test-Mijia-Compact-Electric-Compressor-1-1536x864.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-50w-wireless-charging-stand",
@@ -957,7 +1242,10 @@
     "category": "شارژر و برق‌رسانی",
     "skuCount": 1,
     "imageUrl": "https://img.gsmnet.ro/800x800/products/198890/incarcator-retea-wireless-xiaomi-1-1734015414.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://img.gsmnet.ro/800x800/products/198890/incarcator-retea-wireless-xiaomi-1-1734015414.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-20w-power-strip",
@@ -967,7 +1255,10 @@
     "category": "شارژر و برق‌رسانی",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/591_operator_sg/04/06/2025/aef4a32641c9c261ba383f84b747efe6.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/591_operator_sg/04/06/2025/aef4a32641c9c261ba383f84b747efe6.jpg"
+    ]
   },
   {
     "id": "xiaomi-camera-c500-dual",
@@ -977,7 +1268,10 @@
     "category": "دوربین و نظارت هوشمند",
     "skuCount": 1,
     "imageUrl": "https://bizweb.dktcdn.net/thumb/grande/100/450/414/products/camera-quan-sat-xiaomi-c500-dual-eu-2.jpg?v=1753001598833",
-    "contentLevel": "verified"
+    "contentLevel": "verified",
+    "imageUrls": [
+      "https://bizweb.dktcdn.net/thumb/grande/100/450/414/products/camera-quan-sat-xiaomi-c500-dual-eu-2.jpg?v=1753001598833"
+    ]
   },
   {
     "id": "xiaomi-camera-c100",
@@ -987,7 +1281,10 @@
     "category": "دوربین و نظارت هوشمند",
     "skuCount": 1,
     "imageUrl": "https://i05.appmifile.com/13_item_be/04/12/2025/32f001724b0bd86d2b390044de661395.png?q=85&thumb=1",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i05.appmifile.com/13_item_be/04/12/2025/32f001724b0bd86d2b390044de661395.png?q=85&thumb=1"
+    ]
   },
   {
     "id": "xiaomi-outdoor-camera-cw100-dual",
@@ -997,7 +1294,10 @@
     "category": "دوربین و نظارت هوشمند",
     "skuCount": 1,
     "imageUrl": "https://erp-image.sgliteasset.com/_next/image?q=100&url=https%3A%2F%2Fcdn1.sgliteasset.com%2Fimt%2Fimages%2Fproduct%2Fproduct-6895899%2FL4Vg4ELr68a0380822b09_1755330568.jpg&w=3840",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://erp-image.sgliteasset.com/_next/image?q=100&url=https%3A%2F%2Fcdn1.sgliteasset.com%2Fimt%2Fimages%2Fproduct%2Fproduct-6895899%2FL4Vg4ELr68a0380822b09_1755330568.jpg&w=3840"
+    ]
   },
   {
     "id": "xiaomi-outdoor-camera-bw500",
@@ -1007,7 +1307,10 @@
     "category": "دوربین و نظارت هوشمند",
     "skuCount": 1,
     "imageUrl": "https://www.castroelectronica.pt/Imgs/produtos/product_283853/BHR8301GL.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.castroelectronica.pt/Imgs/produtos/product_283853/BHR8301GL.jpg"
+    ]
   },
   {
     "id": "xiaomi-outdoor-camera-bw300",
@@ -1017,7 +1320,10 @@
     "category": "دوربین و نظارت هوشمند",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/350_item_ae/06/06/2025/9919b4151ffc6f8cbe433da0a8ad78b7.png?q=85&thumb=1",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/350_item_ae/06/06/2025/9919b4151ffc6f8cbe433da0a8ad78b7.png?q=85&thumb=1"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-67w-car-charger",
@@ -1027,7 +1333,10 @@
     "category": "شارژر و برق‌رسانی",
     "skuCount": 1,
     "imageUrl": "https://media.veli.store/media/product/6941812704226.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://media.veli.store/media/product/6941812704226.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-buds-5",
@@ -1037,7 +1346,10 @@
     "category": "ایرباد بی‌سیم",
     "skuCount": 1,
     "imageUrl": "https://crecos2.vtexassets.com/arquivos/ids/184130/Buds-5-1.jpg?v=639070714888830000",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://crecos2.vtexassets.com/arquivos/ids/184130/Buds-5-1.jpg?v=639070714888830000"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-buds-5-pro-bt",
@@ -1047,7 +1359,10 @@
     "category": "ایرباد بی‌سیم",
     "skuCount": 1,
     "imageUrl": "https://static2.pisapapeles.net/uploads/2025/02/image-140.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://static2.pisapapeles.net/uploads/2025/02/image-140.png"
+    ]
   },
   {
     "id": "redmi-buds-8-lite",
@@ -1057,7 +1372,10 @@
     "category": "ایرباد بی‌سیم",
     "skuCount": 3,
     "imageUrl": "https://cdn1.sgliteasset.com/imt/images/product/product-7376104/VsCLhvFG6979bd09cb2cf_1769585929.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cdn1.sgliteasset.com/imt/images/product/product-7376104/VsCLhvFG6979bd09cb2cf_1769585929.jpg"
+    ]
   },
   {
     "id": "xiaomi-redmi-buds-5-pro",
@@ -1067,7 +1385,10 @@
     "category": "ایرباد بی‌سیم",
     "skuCount": 2,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-buds-5-pro/PC/3418ee2546ebf4ba427b6b06e7586e25.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-buds-5-pro/PC/3418ee2546ebf4ba427b6b06e7586e25.jpg"
+    ]
   },
   {
     "id": "redmi-buds-8-pro",
@@ -1077,7 +1398,10 @@
     "category": "ایرباد بی‌سیم",
     "skuCount": 1,
     "imageUrl": "https://mistore.se/cdn/shop/files/69547_cda2faea-1a9c-485e-9acf-4a4cc3225888.png?v=1779256691&width=1500",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://mistore.se/cdn/shop/files/69547_cda2faea-1a9c-485e-9acf-4a4cc3225888.png?v=1779256691&width=1500"
+    ]
   },
   {
     "id": "xiaomi-buds-6",
@@ -1087,7 +1411,24 @@
     "category": "ایرباد بی‌سیم",
     "skuCount": 4,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-buds-6/pc/screen01-kv.jpg",
-    "contentLevel": "verified"
+    "contentLevel": "verified",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-buds-6/pc/screen01-kv.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-1-639177252293175506.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-2-639177252299698726.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-3-639177252312513454.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-4-639177252319080629.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-5-639177252331656361.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-6-639177252339504311.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-7-639177252353973429.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-8-639177252367912342.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-9-639177252378005955.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-10-639177252386031219.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-11-639177252393719092.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-12-639177252400902170.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-13-639177252414303451.jpg",
+      "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/367481/tai-nghe-bluetooth-true-wireless-xiaomi-buds-6-trang-14-639177252428383350.jpg"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-band-9-active",
@@ -1097,7 +1438,10 @@
     "category": "دستبند هوشمند",
     "skuCount": 1,
     "imageUrl": "https://item-shopping.c.yimg.jp/i/n/mobile-fan-outlet_bhr9441gl_1_d_20241114213734",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://item-shopping.c.yimg.jp/i/n/mobile-fan-outlet_bhr9441gl_1_d_20241114213734"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-band-11-active",
@@ -1107,7 +1451,10 @@
     "category": "دستبند هوشمند",
     "skuCount": 1,
     "imageUrl": "https://item-shopping.c.yimg.jp/i/n/xiaomijapanofficial_779710_1_d_20260827005156",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://item-shopping.c.yimg.jp/i/n/xiaomijapanofficial_779710_1_d_20260827005156"
+    ]
   },
   {
     "id": "xiaomi-xiaomi-smart-band-10-ceramic-edition",
@@ -1117,7 +1464,10 @@
     "category": "دستبند هوشمند",
     "skuCount": 1,
     "imageUrl": "https://item-shopping.c.yimg.jp/i/n/mobile-fan-outlet_bhr07y5gl_5_d_20250629133342",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://item-shopping.c.yimg.jp/i/n/mobile-fan-outlet_bhr07y5gl_5_d_20250629133342"
+    ]
   },
   {
     "id": "xiaomi-air-purifier-4-pro",
@@ -1127,7 +1477,10 @@
     "category": "تصفیه هوا",
     "skuCount": 1,
     "imageUrl": "https://texnohome.az/image/catalog/Xiaomi%20Smart%20Air%20Purifier%204%20PRO/tm-mt-bmt-1198-ag-0058_2.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://texnohome.az/image/catalog/Xiaomi%20Smart%20Air%20Purifier%204%20PRO/tm-mt-bmt-1198-ag-0058_2.png"
+    ]
   },
   {
     "id": "xiaomi-air-purifier-6",
@@ -1137,7 +1490,10 @@
     "category": "تصفیه هوا",
     "skuCount": 1,
     "imageUrl": "https://a.allegroimg.com/s720/29437d/3cfa5bf94e84bd27ea5c2c7a8b09/Oczyszczacz-powietrza-Xiaomi-Smart-Air-Purifier-6-bialy",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://a.allegroimg.com/s720/29437d/3cfa5bf94e84bd27ea5c2c7a8b09/Oczyszczacz-powietrza-Xiaomi-Smart-Air-Purifier-6-bialy"
+    ]
   },
   {
     "id": "xiaomi-air-purifier-elite",
@@ -1147,7 +1503,10 @@
     "category": "تصفیه هوا",
     "skuCount": 1,
     "imageUrl": "https://www.ixbt.com/img/n1/news/2023/2/1/pms_1678086844.18327731_large.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.ixbt.com/img/n1/news/2023/2/1/pms_1678086844.18327731_large.png"
+    ]
   },
   {
     "id": "mijia-air-purifier-6-plus",
@@ -1157,7 +1516,10 @@
     "category": "تصفیه هوا",
     "skuCount": 1,
     "imageUrl": "https://erp-image.sgliteasset.com/_next/image?q=85&url=https%3A%2F%2Fcdn1.sgliteasset.com%2Fimt%2Fimages%2Fproduct%2Fproduct-8103772%2FD1eObdSV6abf853d01ad0_1790936381.jpg&w=640",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://erp-image.sgliteasset.com/_next/image?q=85&url=https%3A%2F%2Fcdn1.sgliteasset.com%2Fimt%2Fimages%2Fproduct%2Fproduct-8103772%2FD1eObdSV6abf853d01ad0_1790936381.jpg&w=640"
+    ]
   },
   {
     "id": "mijia-air-purifier-max",
@@ -1167,7 +1529,10 @@
     "category": "تصفیه هوا",
     "skuCount": 1,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0540/1762/2189/files/Screenshot_2026-03-20_at_16.37.46.png?v=1773996020",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://cdn.shopify.com/s/files/1/0540/1762/2189/files/Screenshot_2026-03-20_at_16.37.46.png?v=1773996020"
+    ]
   },
   {
     "id": "xiaomi-mijia-smart-steam-air-fryer-7l",
@@ -1177,7 +1542,10 @@
     "category": "لوازم آشپزخانه",
     "skuCount": 1,
     "imageUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-smart-steam-air-fryer-7l/pc/screen01-name.png",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://i02.appmifile.com/mi-com-product/fly-birds/mijia-smart-steam-air-fryer-7l/pc/screen01-name.png"
+    ]
   },
   {
     "id": "yeelight-yeelight-yeetag-ylyai",
@@ -1187,7 +1555,10 @@
     "category": "روشنایی و خانه هوشمند",
     "skuCount": 1,
     "imageUrl": "https://store.yeelight.com/cdn/shop/files/yeetag_9.jpg?v=1718349000",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://store.yeelight.com/cdn/shop/files/yeetag_9.jpg?v=1718349000"
+    ]
   },
   {
     "id": "yeelight-yeelight-wireless-charging-nightlight",
@@ -1197,6 +1568,9 @@
     "category": "چراغ شب و سنسوردار",
     "skuCount": 1,
     "imageUrl": "https://www.yeelight.com/yeelight201904/i/image/fuji/en-02.jpg",
-    "contentLevel": "starter"
+    "contentLevel": "starter",
+    "imageUrls": [
+      "https://www.yeelight.com/yeelight201904/i/image/fuji/en-02.jpg"
+    ]
   }
 ]
